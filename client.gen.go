@@ -35538,7 +35538,10 @@ type ListParamsSkip = int32
 
 // BankAccountsListParams defines parameters for BankAccountsList.
 type BankAccountsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -35828,7 +35831,10 @@ type BankAccountsGet500JSONResponseBodyObject string
 
 // BoxesListParams defines parameters for BoxesList.
 type BoxesListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -36186,7 +36192,10 @@ type BoxesProgress500JSONResponseBodyObject string
 
 // CampaignsListParams defines parameters for CampaignsList.
 type CampaignsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -36260,6 +36269,11 @@ type CampaignsList500JSONResponseBodyObject string
 
 // CampaignsCreateParams defines parameters for CampaignsCreate.
 type CampaignsCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -36749,7 +36763,10 @@ type CampaignsSend500JSONResponseBodyObject string
 
 // ChequesListParams defines parameters for ChequesList.
 type ChequesListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -36823,6 +36840,11 @@ type ChequesList500JSONResponseBodyObject string
 
 // ChequesCreateParams defines parameters for ChequesCreate.
 type ChequesCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -37336,7 +37358,10 @@ type ChequesGetDepositReadyPDF500JSONResponseBodyObject string
 
 // ContactsListParams defines parameters for ContactsList.
 type ContactsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -37629,7 +37654,10 @@ type ContactsGet500JSONResponseBodyObject string
 
 // CustomEnvelopesListParams defines parameters for CustomEnvelopesList.
 type CustomEnvelopesListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -37703,6 +37731,11 @@ type CustomEnvelopesList500JSONResponseBodyObject string
 
 // CustomEnvelopesCreateJSONCustomEnvelopesCreateMultipartParams defines parameters for CustomEnvelopesCreateJSONCustomEnvelopesCreateMultipart.
 type CustomEnvelopesCreateJSONCustomEnvelopesCreateMultipartParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -37850,7 +37883,10 @@ type CustomEnvelopesGet500JSONResponseBodyObject string
 
 // CustomEnvelopesListOrdersParams defines parameters for CustomEnvelopesListOrders.
 type CustomEnvelopesListOrdersParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -37936,6 +37972,11 @@ type CustomEnvelopesCreateOrderJSONBody struct {
 
 // CustomEnvelopesCreateOrderParams defines parameters for CustomEnvelopesCreateOrder.
 type CustomEnvelopesCreateOrderParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -38515,6 +38556,11 @@ type CustomEnvelopesProgressTestOrder500JSONResponseBodyObject string
 
 // CustomEnvelopesClearThresholdParams defines parameters for CustomEnvelopesClearThreshold.
 type CustomEnvelopesClearThresholdParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -38588,6 +38634,11 @@ type CustomEnvelopesClearThreshold500JSONResponseBodyObject string
 
 // CustomEnvelopesSetThresholdParams defines parameters for CustomEnvelopesSetThreshold.
 type CustomEnvelopesSetThresholdParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -38667,7 +38718,10 @@ type CustomEnvelopesSetThreshold500JSONResponseBodyObject string
 
 // DocumentsListParams defines parameters for DocumentsList.
 type DocumentsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -38741,6 +38795,11 @@ type DocumentsList500JSONResponseBodyObject string
 
 // DocumentsCreateParams defines parameters for DocumentsCreate.
 type DocumentsCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -38889,9 +38948,13 @@ type DocumentsGet500JSONResponseBodyObject string
 // EventsListParams defines parameters for EventsList.
 type EventsListParams struct {
 	// Type An optional list of event types to filter the results by.
-	Type  *[]WebhookEventType `form:"type[],omitempty" json:"type[],omitempty"`
-	Skip  *ListParamsSkip     `form:"skip,omitempty" json:"skip,omitempty"`
-	Limit *ListParamsLimit    `form:"limit,omitempty" json:"limit,omitempty"`
+	Type *[]WebhookEventType `form:"type[],omitempty" json:"type[],omitempty"`
+
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
+	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 }
 
 // EventsList400JSONResponseBodyErrorType defines parameters for EventsList.
@@ -38961,7 +39024,10 @@ type EventsList500JSONResponseBodyObject string
 
 // LettersListParams defines parameters for LettersList.
 type LettersListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -39035,6 +39101,11 @@ type LettersList500JSONResponseBodyObject string
 
 // LettersCreateJSONLettersCreateMultipartParams defines parameters for LettersCreateJSONLettersCreateMultipart.
 type LettersCreateJSONLettersCreateMultipartParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -39471,7 +39542,10 @@ type LettersGetURL500JSONResponseBodyObject string
 
 // MailingListImportsListParams defines parameters for MailingListImportsList.
 type MailingListImportsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -39545,6 +39619,11 @@ type MailingListImportsList500JSONResponseBodyObject string
 
 // MailingListImportsCreateParams defines parameters for MailingListImportsCreate.
 type MailingListImportsCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -39960,7 +40039,10 @@ type MailingListImportsUpdate500JSONResponseBodyObject string
 
 // MailingListsListParams defines parameters for MailingListsList.
 type MailingListsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -40034,6 +40116,11 @@ type MailingListsList500JSONResponseBodyObject string
 
 // MailingListsCreateParams defines parameters for MailingListsCreate.
 type MailingListsCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -40647,7 +40734,10 @@ type MailingListsMailingListJobs500JSONResponseBodyObject string
 
 // PostcardsListParams defines parameters for PostcardsList.
 type PostcardsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -40721,6 +40811,11 @@ type PostcardsList500JSONResponseBodyObject string
 
 // PostcardsCreateJSONPostcardsCreateMultipartParams defines parameters for PostcardsCreateJSONPostcardsCreateMultipart.
 type PostcardsCreateJSONPostcardsCreateMultipartParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -41157,7 +41252,10 @@ type PostcardsGetURL500JSONResponseBodyObject string
 
 // ReportsListReportsParams defines parameters for ReportsListReports.
 type ReportsListReportsParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -41737,7 +41835,10 @@ type ReportsRunSavedReportSample500JSONResponseBodyObject string
 
 // ReportsListReportExportsParams defines parameters for ReportsListReportExports.
 type ReportsListReportExportsParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -42021,7 +42122,10 @@ type ReportsGetReportExport500JSONResponseBodyObject string
 
 // ReturnEnvelopesListParams defines parameters for ReturnEnvelopesList.
 type ReturnEnvelopesListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -42095,6 +42199,11 @@ type ReturnEnvelopesList500JSONResponseBodyObject string
 
 // ReturnEnvelopesCreateParams defines parameters for ReturnEnvelopesCreate.
 type ReturnEnvelopesCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -42283,7 +42392,10 @@ type ReturnEnvelopesGet500JSONResponseBodyObject string
 
 // ReturnEnvelopesListOrdersParams defines parameters for ReturnEnvelopesListOrders.
 type ReturnEnvelopesListOrdersParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -42776,7 +42888,10 @@ type ReturnEnvelopesFillTestOrder500JSONResponseBodyObject string
 
 // SelfMailersListParams defines parameters for SelfMailersList.
 type SelfMailersListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -42850,6 +42965,11 @@ type SelfMailersList500JSONResponseBodyObject string
 
 // SelfMailersCreateJSONSelfMailersCreateMultipartParams defines parameters for SelfMailersCreateJSONSelfMailersCreateMultipart.
 type SelfMailersCreateJSONSelfMailersCreateMultipartParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -43207,7 +43327,10 @@ type SelfMailersGetURL500JSONResponseBodyObject string
 
 // SnapPacksListParams defines parameters for SnapPacksList.
 type SnapPacksListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -43281,6 +43404,11 @@ type SnapPacksList500JSONResponseBodyObject string
 
 // SnapPacksCreateJSONSnapPacksCreateMultipartParams defines parameters for SnapPacksCreateJSONSnapPacksCreateMultipart.
 type SnapPacksCreateJSONSnapPacksCreateMultipartParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -43654,7 +43782,10 @@ type SnapPacksProgress500JSONResponseBodyObject string
 
 // SubOrganizationsListParams defines parameters for SubOrganizationsList.
 type SubOrganizationsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -43976,7 +44107,10 @@ type SubOrganizationsGet500JSONResponseBodyObject string
 
 // SubOrganizationsListUsersParams defines parameters for SubOrganizationsListUsers.
 type SubOrganizationsListUsersParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -43985,7 +44119,10 @@ type SubOrganizationsListUsersParams struct {
 
 // TargetedListBuildsListParams defines parameters for TargetedListBuildsList.
 type TargetedListBuildsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -44059,6 +44196,11 @@ type TargetedListBuildsList500JSONResponseBodyObject string
 
 // TargetedListBuildsCreateParams defines parameters for TargetedListBuildsCreate.
 type TargetedListBuildsCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -44828,7 +44970,10 @@ type TargetedListBuildsConfirm500JSONResponseBodyObject string
 
 // TemplateEditorSessionsListParams defines parameters for TemplateEditorSessionsList.
 type TemplateEditorSessionsListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -44902,6 +45047,11 @@ type TemplateEditorSessionsList500JSONResponseBodyObject string
 
 // TemplateEditorSessionsCreateParams defines parameters for TemplateEditorSessionsCreate.
 type TemplateEditorSessionsCreateParams struct {
+	// IdempotencyKey A unique value you generate (e.g. a UUID) to make this request safe to
+	// retry. If PostGrid already processed a request with the same key, it
+	// won't perform the action again and returns the original result instead.
+	// Keys are scoped to the endpoint, the user making the request and the mode
+	// (test or live), and are kept for at least 24 hours.
 	IdempotencyKey *string `json:"idempotency-key,omitempty"`
 }
 
@@ -45055,7 +45205,10 @@ type TemplateEditorSessionsDelete500JSONResponseBodyObject string
 
 // TemplatesListParams defines parameters for TemplatesList.
 type TemplatesListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -45587,7 +45740,10 @@ type ThumbnailsGet500JSONResponseBodyObject string
 
 // TrackersListParams defines parameters for TrackersList.
 type TrackersListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -45951,7 +46107,10 @@ type TrackersUpdate500JSONResponseBodyObject string
 
 // TrackersListVisitsParams defines parameters for TrackersListVisits.
 type TrackersListVisitsParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -46025,7 +46184,10 @@ type TrackersListVisits500JSONResponseBodyObject string
 
 // VirtualMailboxesListParams defines parameters for VirtualMailboxesList.
 type VirtualMailboxesListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -46321,7 +46483,10 @@ type VirtualMailboxesRetrieveAddress500JSONResponseBodyObject string
 
 // VirtualMailboxesListItemsParams defines parameters for VirtualMailboxesListItems.
 type VirtualMailboxesListItemsParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -46646,7 +46811,10 @@ type VirtualMailboxesRetrieveItem500JSONResponseBodyObject string
 
 // WebhooksListParams defines parameters for WebhooksList.
 type WebhooksListParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -47010,7 +47178,10 @@ type WebhooksUpdate500JSONResponseBodyObject string
 
 // WebhooksListInvocationsParams defines parameters for WebhooksListInvocations.
 type WebhooksListInvocationsParams struct {
-	Skip  *ListParamsSkip  `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of resources to skip past, for pagination. Defaults to 0.
+	Skip *ListParamsSkip `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of resources to return in one page. Defaults to 10.
 	Limit *ListParamsLimit `form:"limit,omitempty" json:"limit,omitempty"`
 
 	// Search You can supply any string to help narrow down the list of resources. For example, if you pass `"New York"` (quoted), it will return resources that have that string present somewhere in their response. Alternatively, you can supply a structured search query. See the documentation on `StructuredSearchQuery` for more details.
@@ -47084,7 +47255,10 @@ type WebhooksListInvocations500JSONResponseBodyObject string
 
 // AccuracyStatementsListParams defines parameters for AccuracyStatementsList.
 type AccuracyStatementsListParams struct {
-	Skip  *int `form:"skip,omitempty" json:"skip,omitempty"`
+	// Skip The number of statements to skip past, for pagination. Defaults to 0.
+	Skip *int `form:"skip,omitempty" json:"skip,omitempty"`
+
+	// Limit The maximum number of statements to return. Defaults to 100.
 	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
 }
 
@@ -47113,16 +47287,35 @@ type StandardAPILookupCityCounty200JSONResponseBodyStatus string
 
 // StandardAPIGetCompletionPreviewsParams defines parameters for StandardAPIGetCompletionPreviews.
 type StandardAPIGetCompletionPreviewsParams struct {
-	PartialStreet   string  `form:"partialStreet" json:"partialStreet"`
-	CityFilter      *string `form:"cityFilter,omitempty" json:"cityFilter,omitempty"`
-	StateFilter     *string `form:"stateFilter,omitempty" json:"stateFilter,omitempty"`
-	PcFilter        *string `form:"pcFilter,omitempty" json:"pcFilter,omitempty"`
-	CountryFilter   *string `form:"countryFilter,omitempty" json:"countryFilter,omitempty"`
-	ProperCase      *bool   `form:"properCase,omitempty" json:"properCase,omitempty"`
-	VerifiedOnly    *bool   `form:"verifiedOnly,omitempty" json:"verifiedOnly,omitempty"`
-	FilterExact     *bool   `form:"filterExact,omitempty" json:"filterExact,omitempty"`
-	Limit           *int    `form:"limit,omitempty" json:"limit,omitempty"`
-	ProvInsteadOfPC *bool   `form:"provInsteadOfPC,omitempty" json:"provInsteadOfPC,omitempty"`
+	// PartialStreet The partial street address typed so far (e.g. `22 Bay`).
+	PartialStreet string `form:"partialStreet" json:"partialStreet"`
+
+	// CityFilter Only suggest addresses in this city.
+	CityFilter *string `form:"cityFilter,omitempty" json:"cityFilter,omitempty"`
+
+	// StateFilter Only suggest addresses in this state or province (abbreviation, e.g. `NY`).
+	StateFilter *string `form:"stateFilter,omitempty" json:"stateFilter,omitempty"`
+
+	// PcFilter Only suggest addresses whose postal or ZIP code starts with this value.
+	PcFilter *string `form:"pcFilter,omitempty" json:"pcFilter,omitempty"`
+
+	// CountryFilter Only suggest addresses in this country: `US` or `CA`.
+	CountryFilter *string `form:"countryFilter,omitempty" json:"countryFilter,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `Los Angeles`) instead of the default upper case (`LOS ANGELES`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// VerifiedOnly If `true`, only return addresses that pass USPS or Canada Post verification.
+	VerifiedOnly *bool `form:"verifiedOnly,omitempty" json:"verifiedOnly,omitempty"`
+
+	// FilterExact If `true`, drop any result that does not match the `cityFilter`, `stateFilter`, `pcFilter` and `countryFilter` values (case-insensitive) instead of only using them to rank results.
+	FilterExact *bool `form:"filterExact,omitempty" json:"filterExact,omitempty"`
+
+	// Limit The maximum number of results to return. Defaults to 10; at most 100 results are returned.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// ProvInsteadOfPC If `true`, each preview includes the province or state (`prov`) instead of the postal code (`pc`).
+	ProvInsteadOfPC *bool `form:"provInsteadOfPC,omitempty" json:"provInsteadOfPC,omitempty"`
 }
 
 // StandardAPIGetCompletionPreviews200JSONResponseBodyStatus defines parameters for StandardAPIGetCompletionPreviews.
@@ -47130,14 +47323,29 @@ type StandardAPIGetCompletionPreviews200JSONResponseBodyStatus string
 
 // StandardAPICompleteParams defines parameters for StandardAPIComplete.
 type StandardAPICompleteParams struct {
-	Index          *int  `form:"index,omitempty" json:"index,omitempty"`
-	Verify         *bool `form:"verify,omitempty" json:"verify,omitempty"`
-	ProperCase     *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
-	Geocode        *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
+	// Index The zero-based position of the candidate to resolve. Omit to return every candidate; set it to return only that one.
+	Index *int `form:"index,omitempty" json:"index,omitempty"`
+
+	// Verify If `true` (with `index`), also verify the selected candidate and return a `StandardVerifiedAddress`.
+	Verify *bool `form:"verify,omitempty" json:"verify,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `Los Angeles`) instead of the default upper case (`LOS ANGELES`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// Geocode If `true` (with `index`), include a `geocodeResult` with latitude and longitude. Uses 1 extra lookup and requires geocoding to be enabled for your account.
+	Geocode *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
+
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `StandardDetails` schema).
 	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	VerifiedOnly   *bool `form:"verifiedOnly,omitempty" json:"verifiedOnly,omitempty"`
-	FilterExact    *bool `form:"filterExact,omitempty" json:"filterExact,omitempty"`
-	Limit          *int  `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// VerifiedOnly If `true`, only return addresses that pass USPS or Canada Post verification.
+	VerifiedOnly *bool `form:"verifiedOnly,omitempty" json:"verifiedOnly,omitempty"`
+
+	// FilterExact If `true`, drop any result that does not match the `cityFilter`, `stateFilter`, `pcFilter` and `countryFilter` values (case-insensitive) instead of only using them to rank results.
+	FilterExact *bool `form:"filterExact,omitempty" json:"filterExact,omitempty"`
+
+	// Limit The maximum number of results to return. Defaults to 10; at most 100 results are returned.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
 }
 
 // StandardAPIComplete200JSONResponseBodyData1 defines parameters for StandardAPIComplete.
@@ -47156,9 +47364,14 @@ type StandardAPIParseAddress200JSONResponseBodyStatus string
 
 // StandardAPISuggestAddressParams defines parameters for StandardAPISuggestAddress.
 type StandardAPISuggestAddressParams struct {
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `StandardDetails` schema).
 	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	ProperCase     *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
-	Geocode        *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `Los Angeles`) instead of the default upper case (`LOS ANGELES`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// Geocode If `true`, the response includes a `geocodeResult` with latitude and longitude. Uses 1 extra lookup. Geocoding must be enabled for your account (email `support@postgrid.com`), and the input must include a country.
+	Geocode *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
 }
 
 // StandardAPISuggestAddress200JSONResponseBodyStatus defines parameters for StandardAPISuggestAddress.
@@ -47166,9 +47379,14 @@ type StandardAPISuggestAddress200JSONResponseBodyStatus string
 
 // StandardAPIVerifyAddressParams defines parameters for StandardAPIVerifyAddress.
 type StandardAPIVerifyAddressParams struct {
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `StandardDetails` schema).
 	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	ProperCase     *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
-	Geocode        *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `Los Angeles`) instead of the default upper case (`LOS ANGELES`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// Geocode If `true`, the response includes a `geocodeResult` with latitude and longitude. Uses 1 extra lookup. Geocoding must be enabled for your account (email `support@postgrid.com`), and the input must include a country.
+	Geocode *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
 }
 
 // StandardAPIVerifyAddress200JSONResponseBodyStatus defines parameters for StandardAPIVerifyAddress.
@@ -47176,9 +47394,14 @@ type StandardAPIVerifyAddress200JSONResponseBodyStatus string
 
 // StandardAPIVerifyBatchParams defines parameters for StandardAPIVerifyBatch.
 type StandardAPIVerifyBatchParams struct {
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `StandardDetails` schema).
 	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	ProperCase     *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
-	Geocode        *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `Los Angeles`) instead of the default upper case (`LOS ANGELES`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// Geocode If `true`, the response includes a `geocodeResult` with latitude and longitude. Uses 1 extra lookup. Geocoding must be enabled for your account (email `support@postgrid.com`), and the input must include a country.
+	Geocode *bool `form:"geocode,omitempty" json:"geocode,omitempty"`
 }
 
 // StandardAPIVerifyBatch200JSONResponseBodyStatus defines parameters for StandardAPIVerifyBatch.
@@ -47201,10 +47424,10 @@ type StandardAPILookupZipCodes200JSONResponseBodyStatus string
 
 // BulkVerificationListListsParams defines parameters for BulkVerificationListLists.
 type BulkVerificationListListsParams struct {
-	// Skip The number of lists to skip past, for pagination.
+	// Skip The number of lists to skip past, for pagination. Defaults to 0.
 	Skip *int `form:"skip,omitempty" json:"skip,omitempty"`
 
-	// Limit The maximum number of lists to return.
+	// Limit The maximum number of lists to return. Defaults to 100.
 	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
 }
 
@@ -47219,18 +47442,41 @@ type BulkVerificationRetrieveList200JSONResponseBodyStatus string
 
 // InternationalAPIGetCompletionPreviewsParams defines parameters for InternationalAPIGetCompletionPreviews.
 type InternationalAPIGetCompletionPreviewsParams struct {
-	PartialStreet           *string `form:"partialStreet,omitempty" json:"partialStreet,omitempty"`
-	Container               *string `form:"container,omitempty" json:"container,omitempty"`
-	CountriesFilter         *string `form:"countriesFilter,omitempty" json:"countriesFilter,omitempty"`
-	Limit                   *int    `form:"limit,omitempty" json:"limit,omitempty"`
-	Language                *string `form:"language,omitempty" json:"language,omitempty"`
-	CityFilter              *string `form:"cityFilter,omitempty" json:"cityFilter,omitempty"`
-	StreetFilter            *string `form:"streetFilter,omitempty" json:"streetFilter,omitempty"`
-	PostalOrZipFilter       *string `form:"postalOrZipFilter,omitempty" json:"postalOrZipFilter,omitempty"`
-	Advanced                *bool   `form:"advanced,omitempty" json:"advanced,omitempty"`
-	DisableIPBiasing        *bool   `form:"disableIPBiasing,omitempty" json:"disableIPBiasing,omitempty"`
-	StandardFallback        *bool   `form:"standardFallback,omitempty" json:"standardFallback,omitempty"`
-	UseEnhancedChinaDataset *bool   `form:"useEnhancedChinaDataset,omitempty" json:"useEnhancedChinaDataset,omitempty"`
+	// PartialStreet The partial address typed so far. Required unless `advanced=true`.
+	PartialStreet *string `form:"partialStreet,omitempty" json:"partialStreet,omitempty"`
+
+	// Container The `id` of a non-`Address` preview (e.g. a building) from a previous call. Required when `advanced=true`.
+	Container *string `form:"container,omitempty" json:"container,omitempty"`
+
+	// CountriesFilter Only suggest addresses in these countries, as comma-separated ISO 2-letter codes (e.g. `GB,FR`).
+	CountriesFilter *string `form:"countriesFilter,omitempty" json:"countriesFilter,omitempty"`
+
+	// Limit The maximum number of previews to return.
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// Language The preferred language for results (e.g. `fr`). Defaults to the `Accept-Language` header.
+	Language *string `form:"language,omitempty" json:"language,omitempty"`
+
+	// CityFilter Only suggest addresses in this city.
+	CityFilter *string `form:"cityFilter,omitempty" json:"cityFilter,omitempty"`
+
+	// StreetFilter Only suggest addresses on this street.
+	StreetFilter *string `form:"streetFilter,omitempty" json:"streetFilter,omitempty"`
+
+	// PostalOrZipFilter Only suggest addresses with this postal or ZIP code.
+	PostalOrZipFilter *string `form:"postalOrZipFilter,omitempty" json:"postalOrZipFilter,omitempty"`
+
+	// Advanced If `true`, list the individual addresses inside the building or complex given by `container` instead of searching by `partialStreet`.
+	Advanced *bool `form:"advanced,omitempty" json:"advanced,omitempty"`
+
+	// DisableIPBiasing If `true`, don't bias results towards the caller's location (by IP address).
+	DisableIPBiasing *bool `form:"disableIPBiasing,omitempty" json:"disableIPBiasing,omitempty"`
+
+	// StandardFallback If `true` and no international results are found, fall back to US and Canadian (standard API) results. Ignored when `advanced=true`.
+	StandardFallback *bool `form:"standardFallback,omitempty" json:"standardFallback,omitempty"`
+
+	// UseEnhancedChinaDataset If `true`, use the premium China dataset for building-level results in China. Must be enabled for your organization; otherwise the request fails.
+	UseEnhancedChinaDataset *bool `form:"useEnhancedChinaDataset,omitempty" json:"useEnhancedChinaDataset,omitempty"`
 }
 
 // InternationalAPIGetCompletionPreviews200JSONResponseBodyStatus defines parameters for InternationalAPIGetCompletionPreviews.
@@ -47243,9 +47489,16 @@ type InternationalAPICompleteJSONBody struct {
 
 // InternationalAPICompleteParams defines parameters for InternationalAPIComplete.
 type InternationalAPICompleteParams struct {
-	Verify                  *bool `form:"verify,omitempty" json:"verify,omitempty"`
-	IncludeDetails          *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	ProperCase              *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+	// Verify If `true` and the resolved address is in the US or Canada, also verify it and return a `VerifiedAddress`.
+	Verify *bool `form:"verify,omitempty" json:"verify,omitempty"`
+
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `IntlDetails` schema).
+	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `London`) instead of upper case (`LONDON`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// UseEnhancedChinaDataset If `true`, use the premium China dataset for building-level results in China. Must be enabled for your organization; otherwise the request fails.
 	UseEnhancedChinaDataset *bool `form:"useEnhancedChinaDataset,omitempty" json:"useEnhancedChinaDataset,omitempty"`
 }
 
@@ -47259,9 +47512,14 @@ type InternationalAPIComplete200JSONResponseBodyStatus string
 
 // InternationalAPIVerifyAddressParams defines parameters for InternationalAPIVerifyAddress.
 type InternationalAPIVerifyAddressParams struct {
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `IntlDetails` schema).
 	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	ProperCase     *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
-	GeoData        *bool `form:"geoData,omitempty" json:"geoData,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `London`) instead of upper case (`LONDON`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// GeoData If `true`, the response includes `geoData` with the latitude, longitude and geocoding accuracy of the address.
+	GeoData *bool `form:"geoData,omitempty" json:"geoData,omitempty"`
 }
 
 // InternationalAPIVerifyAddress200JSONResponseBodyStatus defines parameters for InternationalAPIVerifyAddress.
@@ -47269,9 +47527,16 @@ type InternationalAPIVerifyAddress200JSONResponseBodyStatus string
 
 // InternationalAPIVerifyBatchParams defines parameters for InternationalAPIVerifyBatch.
 type InternationalAPIVerifyBatchParams struct {
-	IncludeDetails          *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
-	ProperCase              *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
-	GeoData                 *bool `form:"geoData,omitempty" json:"geoData,omitempty"`
+	// IncludeDetails If `true`, the response also includes a `details` object with extra address data (see the `IntlDetails` schema).
+	IncludeDetails *bool `form:"includeDetails,omitempty" json:"includeDetails,omitempty"`
+
+	// ProperCase If `true`, the address is returned in proper case (e.g. `London`) instead of upper case (`LONDON`).
+	ProperCase *bool `form:"properCase,omitempty" json:"properCase,omitempty"`
+
+	// GeoData If `true`, the response includes `geoData` with the latitude, longitude and geocoding accuracy of the address.
+	GeoData *bool `form:"geoData,omitempty" json:"geoData,omitempty"`
+
+	// UseEnhancedChinaDataset If `true`, use the premium China dataset for building-level results in China. Must be enabled for your organization; otherwise the request fails.
 	UseEnhancedChinaDataset *bool `form:"useEnhancedChinaDataset,omitempty" json:"useEnhancedChinaDataset,omitempty"`
 }
 
@@ -61245,7 +61510,9 @@ type ClientInterface interface {
 
 	// BoxesList List Boxes
 	//
-	// List all boxes.
+	// Returns a paginated list (`skip`, `limit`) of boxes in the current mode
+	// (test or live), filterable with `search`. Each item is the full box
+	// object. Use `GET /boxes/{id}` to fetch one box by ID.
 	//
 	// Corresponds with GET /print-mail/v1/boxes (the `BoxesList` operationId).
 	BoxesList(ctx context.Context, params *BoxesListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61296,14 +61563,18 @@ type ClientInterface interface {
 
 	// BoxesDelete Cancel Box
 	//
-	// Cancel a box by ID (cannot be undone).
+	// Cancel a box by ID so it is not printed or mailed. A box can only be
+	// cancelled before it is printed. This cannot be undone. Returns the
+	// cancelled box.
 	//
 	// Corresponds with DELETE /print-mail/v1/boxes/{id} (the `BoxesDelete` operationId).
 	BoxesDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// BoxesGet Get Box
 	//
-	// Retrieve a box by ID.
+	// Retrieve a single box by ID. Returns the full box object, including its
+	// current `status`. Use this to check progress after creating it, or rely
+	// on webhooks to be notified of status changes.
 	//
 	// Corresponds with GET /print-mail/v1/boxes/{id} (the `BoxesGet` operationId).
 	BoxesGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61370,7 +61641,9 @@ type ClientInterface interface {
 
 	// CampaignsGet Get Campaign
 	//
-	// Retrieve a specific campaign by its ID.
+	// Retrieve a single campaign by ID, including its current `status`, its
+	// `mailingList` and the order (letter, postcard, etc.) it sends. Use this
+	// to track a campaign's progress after creating it.
 	//
 	// Corresponds with GET /print-mail/v1/campaigns/{id} (the `CampaignsGet` operationId).
 	CampaignsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61425,7 +61698,9 @@ type ClientInterface interface {
 
 	// ChequesList List Cheques
 	//
-	// Get a list of cheques.
+	// Returns a paginated list (`skip`, `limit`) of cheques in the current mode
+	// (test or live), filterable with `search`. Each item is the full cheque
+	// object. Use `GET /cheques/{id}` to fetch one cheque by ID.
 	//
 	// Corresponds with GET /print-mail/v1/cheques (the `ChequesList` operationId).
 	ChequesList(ctx context.Context, params *ChequesListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61505,7 +61780,14 @@ type ClientInterface interface {
 
 	// ChequesGet Get Cheque
 	//
-	// Retrieve a cheque by ID.
+	// Retrieve a single cheque by ID. Returns the full cheque object, including
+	// its current `status` and a preview `url` once it is rendered. Use this to
+	// check progress after creating it, or rely on webhooks to be notified of
+	// status changes.
+	//
+	// This returns the cheque resource itself. For a customer-facing preview
+	// link use `GET /cheques/{id}/url`, and for the deposit-ready PDF of a
+	// digital-only cheque use `GET /cheques/{id}/with_deposit_ready_pdf`.
 	//
 	// Corresponds with GET /print-mail/v1/cheques/{id} (the `ChequesGet` operationId).
 	ChequesGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61546,7 +61828,11 @@ type ClientInterface interface {
 
 	// ChequesGetURL Get Cheque Preview
 	//
-	// Retrieve a cheque preview URL.
+	// Retrieve a cheque preview URL: a hosted link to the rendered cheque for
+	// showing to your own customers. Unlike `GET /cheques/{id}`, it returns
+	// only the preview link, not the full cheque. It is not the deposit-ready
+	// PDF used to deposit a digital-only cheque; use
+	// `GET /cheques/{id}/with_deposit_ready_pdf` for that.
 	//
 	// This is only available for customers with our document management addon, which offers
 	// document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -61557,7 +61843,10 @@ type ClientInterface interface {
 
 	// ChequesGetDepositReadyPDF Retrieve Cheque Deposit-Ready PDF (Digital Only)
 	//
-	// Retrieve the deposit-ready PDF for a digital-only cheque. The endpoint can only be called by users with 'Admin' role.
+	// Retrieve the deposit-ready PDF for a digital-only cheque: the file you
+	// deposit with your bank. Returns the cheque with a `depositReadyPDFURL`.
+	// This is not the customer-facing preview from `GET /cheques/{id}/url`.
+	// Only users with the 'Admin' role can call it.
 	// In test mode, the preview PDF of the digitalOnly cheque and the deposit-ready PDF are the same.
 	// In live mode, the deposit-ready will have the full account number.
 	//
@@ -61566,7 +61855,9 @@ type ClientInterface interface {
 
 	// ContactsList List Contacts
 	//
-	// Get a list of contacts.
+	// Returns a paginated list (`skip`, `limit`) of contacts in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// contact object. Use `GET /contacts/{id}` to fetch one contact by ID.
 	//
 	// Corresponds with GET /print-mail/v1/contacts (the `ContactsList` operationId).
 	ContactsList(ctx context.Context, params *ContactsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61606,14 +61897,18 @@ type ClientInterface interface {
 
 	// ContactsGet Get Contact
 	//
-	// Retrieve a contact.
+	// Retrieve a single contact by ID. Returns the contact's name, company,
+	// address and its address verification `addressStatus`.
 	//
 	// Corresponds with GET /print-mail/v1/contacts/{id} (the `ContactsGet` operationId).
 	ContactsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// CustomEnvelopesList List Custom Envelopes
 	//
-	// Gets a list of custom envelopes for the user.
+	// Returns a paginated list (`skip`, `limit`) of custom envelopes in the
+	// current mode (test or live), filterable with `search`. Each item is the
+	// full custom envelope object. Use `GET /custom_envelopes/{id}` to fetch
+	// one custom envelope by ID.
 	//
 	// Corresponds with GET /print-mail/v1/custom_envelopes (the `CustomEnvelopesList` operationId).
 	CustomEnvelopesList(ctx context.Context, params *CustomEnvelopesListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61654,7 +61949,9 @@ type ClientInterface interface {
 
 	// CustomEnvelopesListOrders List Custom Envelope Orders
 	//
-	// Gets a list of orders for the custom envelope by `id`.
+	// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+	// for the custom envelope with the given `id`. Each item is a custom
+	// envelope order, not a mail order that uses the envelope.
 	//
 	// Corresponds with GET /print-mail/v1/custom_envelopes/{id}/orders (the `CustomEnvelopesListOrders` operationId).
 	CustomEnvelopesListOrders(ctx context.Context, id string, params *CustomEnvelopesListOrdersParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61757,7 +62054,9 @@ type ClientInterface interface {
 
 	// DocumentsList List Documents
 	//
-	// Gets a list of documents for the user.
+	// Returns a paginated list (`skip`, `limit`) of documents in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// document object. Use `GET /documents/{id}` to fetch one document by ID.
 	//
 	// Corresponds with GET /print-mail/v1/documents (the `DocumentsList` operationId).
 	DocumentsList(ctx context.Context, params *DocumentsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61790,14 +62089,20 @@ type ClientInterface interface {
 
 	// EventsList List Events
 	//
-	// Retrieve a paginated list of Events.
+	// Returns a paginated list (`skip`, `limit`) of events in the current mode
+	// (test or live). Each event records one change, such as an order's status
+	// changing, and holds the changed resource in `data`. These are the same
+	// events delivered to your webhooks, so use this to backfill missed webhook
+	// deliveries.
 	//
 	// Corresponds with GET /print-mail/v1/events (the `EventsList` operationId).
 	EventsList(ctx context.Context, params *EventsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// LettersList List Letters
 	//
-	// Get a list of letters.
+	// Returns a paginated list (`skip`, `limit`) of letters in the current mode
+	// (test or live), filterable with `search`. Each item is the full letter
+	// object. Use `GET /letters/{id}` to fetch one letter by ID.
 	//
 	// Corresponds with GET /print-mail/v1/letters (the `LettersList` operationId).
 	LettersList(ctx context.Context, params *LettersListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61841,7 +62146,13 @@ type ClientInterface interface {
 
 	// LettersGet Get Letter
 	//
-	// Retrieve a letter by ID.
+	// Retrieve a single letter by ID. Returns the full letter object, including
+	// its current `status` and a preview `url` once it is rendered. Use this to
+	// check progress after creating it, or rely on webhooks to be notified of
+	// status changes.
+	//
+	// This returns the letter resource itself. For a customer-facing preview
+	// link only, use `GET /letters/{id}/url`.
 	//
 	// Corresponds with GET /print-mail/v1/letters/{id} (the `LettersGet` operationId).
 	LettersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -61882,7 +62193,9 @@ type ClientInterface interface {
 
 	// LettersGetURL Get Letter Preview
 	//
-	// Retrieve a letter preview URL.
+	// Retrieve a letter preview URL: a hosted link to the rendered letter for
+	// showing to your own customers. Unlike `GET /letters/{id}`, it returns
+	// only the preview link, not the full letter.
 	//
 	// This is only available for customers with our document management addon, which offers
 	// document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -61937,14 +62250,18 @@ type ClientInterface interface {
 
 	// MailingListImportsGet Get Mailing List Import
 	//
-	// Retrieve a specific mailing list import by its ID.
+	// Retrieve a single mailing list import by ID, including its processing
+	// `status`, `validRowCount` and `invalidRowCount`. Poll this after creating
+	// an import until it finishes processing.
 	//
 	// Corresponds with GET /print-mail/v1/mailing_list_imports/{id} (the `MailingListImportsGet` operationId).
 	MailingListImportsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// MailingListImportsUpdateWithBody Update Mailing List Import
 	//
-	// Update an existing mailing list import.
+	// Update the `description` or `metadata` of an existing mailing list
+	// import. The import's file and processing are not affected. Returns the
+	// updated import.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -61953,7 +62270,9 @@ type ClientInterface interface {
 
 	// MailingListImportsUpdate Update Mailing List Import
 	//
-	// Update an existing mailing list import.
+	// Update the `description` or `metadata` of an existing mailing list
+	// import. The import's file and processing are not affected. Returns the
+	// updated import.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -61972,7 +62291,9 @@ type ClientInterface interface {
 
 	// MailingListsCreateWithBody Create Mailing List
 	//
-	// Create a new mailing list.
+	// Create a new, empty mailing list. Add contacts to it from a mailing list
+	// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+	// list.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -61981,7 +62302,9 @@ type ClientInterface interface {
 
 	// MailingListsCreate Create Mailing List
 	//
-	// Create a new mailing list.
+	// Create a new, empty mailing list. Add contacts to it from a mailing list
+	// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+	// list.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -62000,14 +62323,18 @@ type ClientInterface interface {
 
 	// MailingListsGet Get Mailing List
 	//
-	// Retrieve a specific mailing list by its ID.
+	// Retrieve a single mailing list by ID, including its `status` and any
+	// `errors`. Poll this after starting a job on the list until the job has
+	// finished.
 	//
 	// Corresponds with GET /print-mail/v1/mailing_lists/{id} (the `MailingListsGet` operationId).
 	MailingListsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// MailingListsUpdateWithBody Update Mailing List
 	//
-	// Update an existing mailing list.
+	// Update the `description` or `metadata` of an existing mailing list. This
+	// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+	// that. Returns the updated mailing list.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -62016,7 +62343,9 @@ type ClientInterface interface {
 
 	// MailingListsUpdate Update Mailing List
 	//
-	// Update an existing mailing list.
+	// Update the `description` or `metadata` of an existing mailing list. This
+	// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+	// that. Returns the updated mailing list.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -62063,7 +62392,11 @@ type ClientInterface interface {
 
 	// PostcardsList List Postcards
 	//
-	// Get a list of postcards.
+	// Returns a paginated list (`skip`, `limit`) of postcard records in the
+	// current mode (test or live), filterable with `search`. Each item is the
+	// full postcard object. Use `GET /postcards/{id}` to fetch one postcard by
+	// ID. To show one postcard to your own customers, use
+	// `GET /postcards/{id}/url` instead.
 	//
 	// Corresponds with GET /print-mail/v1/postcards (the `PostcardsList` operationId).
 	PostcardsList(ctx context.Context, params *PostcardsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62107,7 +62440,13 @@ type ClientInterface interface {
 
 	// PostcardsGet Get Postcard
 	//
-	// Retrieve a postcard by ID.
+	// Retrieve a single postcard by ID. Returns the full postcard object,
+	// including its current `status` and a preview `url` once it is rendered.
+	// Use this to check progress after creating it, or rely on webhooks to be
+	// notified of status changes.
+	//
+	// This returns the postcard resource itself. For a customer-facing preview
+	// link only, use `GET /postcards/{id}/url`.
 	//
 	// Corresponds with GET /print-mail/v1/postcards/{id} (the `PostcardsGet` operationId).
 	PostcardsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62148,7 +62487,10 @@ type ClientInterface interface {
 
 	// PostcardsGetURL Get Postcard Preview
 	//
-	// Retrieve a postcard preview URL.
+	// Retrieve a postcard preview URL: a hosted link to one rendered postcard
+	// for showing to your own customers. Unlike `GET /postcards` and
+	// `GET /postcards/{id}`, it returns only the preview link of a single
+	// postcard, not postcard records.
 	//
 	// This is only available for customers with our document management addon, which offers
 	// document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -62159,7 +62501,9 @@ type ClientInterface interface {
 
 	// ReportsListReports List Saved Reports
 	//
-	// Retrieve a list of saved reports for your organization.
+	// Returns a paginated list (`skip`, `limit`) of the saved reports (stored
+	// SQL queries) in your organization. Use `GET /reports/{id}` for one
+	// report, and its samples or exports endpoints to run it.
 	//
 	// Corresponds with GET /print-mail/v1/reports (the `ReportsListReports` operationId).
 	ReportsListReports(ctx context.Context, params *ReportsListReportsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62242,7 +62586,9 @@ type ClientInterface interface {
 
 	// ReportsGetReport Retrieve Saved Report
 	//
-	// Retrieve the details of a specific saved report by its ID.
+	// Retrieve a single saved report by ID, including its SQL query. This does
+	// not run the query; use the report's samples or exports endpoints for
+	// results.
 	//
 	// Corresponds with GET /print-mail/v1/reports/{id} (the `ReportsGetReport` operationId).
 	ReportsGetReport(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62334,7 +62680,10 @@ type ClientInterface interface {
 
 	// ReturnEnvelopesList List Return Envelopes
 	//
-	// Gets a list of return envelopes for the user.
+	// Returns a paginated list (`skip`, `limit`) of return envelopes in the
+	// current mode (test or live), filterable with `search`. Each item is the
+	// full return envelope object. Use `GET /return_envelopes/{id}` to fetch
+	// one return envelope by ID.
 	//
 	// Corresponds with GET /print-mail/v1/return_envelopes (the `ReturnEnvelopesList` operationId).
 	ReturnEnvelopesList(ctx context.Context, params *ReturnEnvelopesListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62371,7 +62720,9 @@ type ClientInterface interface {
 
 	// ReturnEnvelopesListOrders List Return Envelope Orders
 	//
-	// Gets a list of orders for the return envelope by `id`.
+	// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+	// for the return envelope with the given `id`. Each item is a return
+	// envelope order, not a mail order that includes the envelope.
 	//
 	// Corresponds with GET /print-mail/v1/return_envelopes/{id}/orders (the `ReturnEnvelopesListOrders` operationId).
 	ReturnEnvelopesListOrders(ctx context.Context, id string, params *ReturnEnvelopesListOrdersParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62426,7 +62777,10 @@ type ClientInterface interface {
 
 	// SelfMailersList List Self Mailers
 	//
-	// Get a list of self-mailers.
+	// Returns a paginated list (`skip`, `limit`) of self-mailers in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// self-mailer object. Use `GET /self_mailers/{id}` to fetch one self-mailer
+	// by ID.
 	//
 	// Corresponds with GET /print-mail/v1/self_mailers (the `SelfMailersList` operationId).
 	SelfMailersList(ctx context.Context, params *SelfMailersListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62470,7 +62824,10 @@ type ClientInterface interface {
 
 	// SelfMailersGet Get Self Mailer
 	//
-	// Retrieve a self-mailer by ID.
+	// Retrieve a single self-mailer by ID. Returns the full self-mailer object,
+	// including its current `status` and a preview `url` once it is rendered.
+	// Use this to check progress after creating it, or rely on webhooks to be
+	// notified of status changes.
 	//
 	// Corresponds with GET /print-mail/v1/self_mailers/{id} (the `SelfMailersGet` operationId).
 	SelfMailersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62500,7 +62857,9 @@ type ClientInterface interface {
 
 	// SnapPacksList List Snap Packs
 	//
-	// Get a list of snap packs.
+	// Returns a paginated list (`skip`, `limit`) of snap packs in the current
+	// mode (test or live), filterable with `search`. Each item is the full snap
+	// pack object. Use `GET /snap_packs/{id}` to fetch one snap pack by ID.
 	//
 	// Corresponds with GET /print-mail/v1/snap_packs (the `SnapPacksList` operationId).
 	SnapPacksList(ctx context.Context, params *SnapPacksListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62552,7 +62911,10 @@ type ClientInterface interface {
 
 	// SnapPacksGet Get Snap Pack
 	//
-	// Retrieve a snap pack by ID.
+	// Retrieve a single snap pack by ID. Returns the full snap pack object,
+	// including its current `status` and a preview `url` once it is rendered.
+	// Use this to check progress after creating it, or rely on webhooks to be
+	// notified of status changes.
 	//
 	// Corresponds with GET /print-mail/v1/snap_packs/{id} (the `SnapPacksGet` operationId).
 	SnapPacksGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62570,6 +62932,11 @@ type ClientInterface interface {
 	SnapPacksProgress(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// SubOrganizationsList List sub-organizations.
+	//
+	// Returns a paginated list (`skip`, `limit`) of your organization's
+	// sub-organizations, newest first. Sub-organizations must be enabled for
+	// your organization. Only a structured (JSON) `search` filters the results;
+	// plain-text `search` is ignored.
 	//
 	// Corresponds with GET /print-mail/v1/sub_organizations (the `SubOrganizationsList` operationId).
 	SubOrganizationsList(ctx context.Context, params *SubOrganizationsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62598,10 +62965,18 @@ type ClientInterface interface {
 
 	// SubOrganizationsGet Get a sub-organization.
 	//
+	// Retrieve a single sub-organization by ID. Sub-organizations must be
+	// enabled for your organization.
+	//
 	// Corresponds with GET /print-mail/v1/sub_organizations/{id} (the `SubOrganizationsGet` operationId).
 	SubOrganizationsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// SubOrganizationsListUsers List users for a sub-organization.
+	//
+	// Returns a paginated list (`skip`, `limit`) of the users of the
+	// sub-organization with the given `id`, newest first. API keys are not
+	// included. Only a structured (JSON) `search` filters the results;
+	// plain-text `search` is ignored.
 	//
 	// Corresponds with GET /print-mail/v1/sub_organizations/{id}/users (the `SubOrganizationsListUsers` operationId).
 	SubOrganizationsListUsers(ctx context.Context, id string, params *SubOrganizationsListUsersParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62668,7 +63043,9 @@ type ClientInterface interface {
 
 	// TargetedListBuildsGet Get Targeted List Build
 	//
-	// Retrieve a specific targeted list build by its ID.
+	// Retrieve a single targeted list build by ID, including its `status`,
+	// `quote` and `buildProgressPercent`. Poll this after creating a build
+	// until it is ready to confirm.
 	//
 	// Corresponds with GET /print-mail/v1/targeted_list_builds/{id} (the `TargetedListBuildsGet` operationId).
 	TargetedListBuildsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62709,14 +63086,18 @@ type ClientInterface interface {
 
 	// TemplateEditorSessionsList List Sessions
 	//
-	// Retrieve a paginated list of Template Editor Sessions.
+	// Returns a paginated list (`skip`, `limit`) of the template editor
+	// sessions you have created.
 	//
 	// Corresponds with GET /print-mail/v1/template_editor_sessions (the `TemplateEditorSessionsList` operationId).
 	TemplateEditorSessionsList(ctx context.Context, params *TemplateEditorSessionsListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TemplateEditorSessionsCreateWithBody Create Session
 	//
-	// Create a Template Editor Session.
+	// Create a Template Editor Session for an existing template. Returns the
+	// session with a `url` you can embed in an `iframe` or redirect your user to
+	// so they can edit that template in PostGrid's editor. The session expires
+	// after 24 hours. Saving in the editor overwrites the template's content.
 	//
 	// Note that if no `backURL` is supplied, PostGrid removes the Back button
 	// from the editor page. This is ideal for when you `iframe` the editor.
@@ -62728,7 +63109,10 @@ type ClientInterface interface {
 
 	// TemplateEditorSessionsCreate Create Session
 	//
-	// Create a Template Editor Session.
+	// Create a Template Editor Session for an existing template. Returns the
+	// session with a `url` you can embed in an `iframe` or redirect your user to
+	// so they can edit that template in PostGrid's editor. The session expires
+	// after 24 hours. Saving in the editor overwrites the template's content.
 	//
 	// Note that if no `backURL` is supplied, PostGrid removes the Back button
 	// from the editor page. This is ideal for when you `iframe` the editor.
@@ -62740,14 +63124,17 @@ type ClientInterface interface {
 
 	// TemplateEditorSessionsDelete Delete Session
 	//
-	// Delete a Template Editor Session by ID.
+	// Delete a template editor session by ID. This does not delete the template
+	// it edits.
 	//
 	// Corresponds with DELETE /print-mail/v1/template_editor_sessions/{id} (the `TemplateEditorSessionsDelete` operationId).
 	TemplateEditorSessionsDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TemplatesList List Templates
 	//
-	// Get a list of templates.
+	// Returns a paginated list (`skip`, `limit`) of templates in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// template object. Use `GET /templates/{id}` to fetch one template by ID.
 	//
 	// Corresponds with GET /print-mail/v1/templates (the `TemplatesList` operationId).
 	TemplatesList(ctx context.Context, params *TemplatesListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62779,14 +63166,16 @@ type ClientInterface interface {
 
 	// TemplatesGet Get Template
 	//
-	// Retrieve a template by ID.
+	// Retrieve a single template by ID, including its `html`. Use this to check
+	// a template's content before using it in an order.
 	//
 	// Corresponds with GET /print-mail/v1/templates/{id} (the `TemplatesGet` operationId).
 	TemplatesGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TemplatesUpdateWithBody Update Template
 	//
-	// Update a template by ID.
+	// Update a template's `html`, `description` or `metadata`. Returns the
+	// updated template.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -62795,7 +63184,8 @@ type ClientInterface interface {
 
 	// TemplatesUpdate Update Template
 	//
-	// Update a template by ID.
+	// Update a template's `html`, `description` or `metadata`. Returns the
+	// updated template.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -62860,14 +63250,18 @@ type ClientInterface interface {
 
 	// TrackersList List Trackers
 	//
-	// Retrieve a paginated list of Trackers.
+	// Returns a paginated list (`skip`, `limit`) of trackers with their
+	// `visitCount` and `uniqueVisitCount`. Use `GET /trackers/{id}/visits` for
+	// individual visits.
 	//
 	// Corresponds with GET /print-mail/v1/trackers (the `TrackersList` operationId).
 	TrackersList(ctx context.Context, params *TrackersListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TrackersCreateWithBody Create Tracker
 	//
-	// Create a Tracker.
+	// Create a tracker: a personalized URL (PURL) or QR code you can print on
+	// mail to count visits. Visitors are sent to the tracker's
+	// `redirectURLTemplate`. Returns the created tracker.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -62876,7 +63270,9 @@ type ClientInterface interface {
 
 	// TrackersCreate Create Tracker
 	//
-	// Create a Tracker.
+	// Create a tracker: a personalized URL (PURL) or QR code you can print on
+	// mail to count visits. Visitors are sent to the tracker's
+	// `redirectURLTemplate`. Returns the created tracker.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -62892,14 +63288,17 @@ type ClientInterface interface {
 
 	// TrackersGet Get Tracker
 	//
-	// Retrieve a Tracker by ID.
+	// Retrieve a single tracker by ID, including its `redirectURLTemplate`,
+	// `visitCount` and `uniqueVisitCount`.
 	//
 	// Corresponds with GET /print-mail/v1/trackers/{id} (the `TrackersGet` operationId).
 	TrackersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// TrackersUpdateWithBody Update Tracker
 	//
-	// Update a Tracker by ID.
+	// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+	// `description` or `metadata`. Visits recorded so far are kept. Returns the
+	// updated tracker.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -62908,7 +63307,9 @@ type ClientInterface interface {
 
 	// TrackersUpdate Update Tracker
 	//
-	// Update a Tracker by ID.
+	// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+	// `description` or `metadata`. Visits recorded so far are kept. Returns the
+	// updated tracker.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -62917,7 +63318,9 @@ type ClientInterface interface {
 
 	// TrackersListVisits List Tracker Visits
 	//
-	// Retrieve a paginated list of visits for a Tracker.
+	// Returns a paginated list (`skip`, `limit`) of the individual visits
+	// recorded for a tracker. Each visit includes the `orderID` it came from
+	// and the visitor's `device`.
 	//
 	// Corresponds with GET /print-mail/v1/trackers/{id}/visits (the `TrackersListVisits` operationId).
 	TrackersListVisits(ctx context.Context, id string, params *TrackersListVisitsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62960,19 +63363,25 @@ type ClientInterface interface {
 
 	// VirtualMailboxesRetrieve Retrieve Virtual Mailbox
 	//
+	// Retrieve a single virtual mailbox by ID, including its status. A live
+	// mailbox can't receive mail until our team has assigned and activated it.
+	//
 	// Corresponds with GET /print-mail/v1/virtual_mailboxes/{id} (the `VirtualMailboxesRetrieve` operationId).
 	VirtualMailboxesRetrieve(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// VirtualMailboxesRetrieveAddress Retrieve Physical Address
 	//
-	// Retrieves the physical address of the virtual mailbox.
+	// Retrieve the physical mailing address of a virtual mailbox: the address
+	// to give senders so their mail arrives in this mailbox.
 	//
 	// Corresponds with GET /print-mail/v1/virtual_mailboxes/{id}/address (the `VirtualMailboxesRetrieveAddress` operationId).
 	VirtualMailboxesRetrieveAddress(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// VirtualMailboxesListItems List Virtual Mailbox Items
 	//
-	// Lists items for a virtual mailbox.
+	// Returns a paginated list (`skip`, `limit`) of the mail items received by
+	// a virtual mailbox. Use `GET /virtual_mailboxes/{id}/items/{itemID}` for
+	// one item.
 	//
 	// Corresponds with GET /print-mail/v1/virtual_mailboxes/{id}/items (the `VirtualMailboxesListItems` operationId).
 	VirtualMailboxesListItems(ctx context.Context, id string, params *VirtualMailboxesListItemsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -62999,21 +63408,24 @@ type ClientInterface interface {
 
 	// VirtualMailboxesRetrieveItem Retrieve Virtual Mailbox Item
 	//
-	// Retrieves a single item for a virtual mailbox.
+	// Retrieve a single mail item received by a virtual mailbox, by the mailbox
+	// ID and the item ID.
 	//
 	// Corresponds with GET /print-mail/v1/virtual_mailboxes/{id}/items/{itemID} (the `VirtualMailboxesRetrieveItem` operationId).
 	VirtualMailboxesRetrieveItem(ctx context.Context, id string, itemID string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// WebhooksList List Webhooks
 	//
-	// Retrieve a paginated list of Webhooks.
+	// Returns a paginated list (`skip`, `limit`) of webhooks in the current
+	// mode (test or live).
 	//
 	// Corresponds with GET /print-mail/v1/webhooks (the `WebhooksList` operationId).
 	WebhooksList(ctx context.Context, params *WebhooksListParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// WebhooksCreateWithBody Create Webhook
 	//
-	// Create a Webhook.
+	// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+	// event of the types in `enabledEvents`. Returns the created webhook.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -63022,7 +63434,8 @@ type ClientInterface interface {
 
 	// WebhooksCreate Create Webhook
 	//
-	// Create a Webhook.
+	// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+	// event of the types in `enabledEvents`. Returns the created webhook.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -63038,14 +63451,15 @@ type ClientInterface interface {
 
 	// WebhooksGet Get Webhook
 	//
-	// Retrieve a Webhook by ID.
+	// Retrieve a single webhook by ID, including its `url` and `enabledEvents`.
 	//
 	// Corresponds with GET /print-mail/v1/webhooks/{id} (the `WebhooksGet` operationId).
 	WebhooksGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// WebhooksUpdateWithBody Update Webhook
 	//
-	// Update a Webhook by ID.
+	// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+	// `enabled` flag. Returns the updated webhook.
 	//
 	// Takes any type of body and a specified content type.
 	//
@@ -63054,7 +63468,8 @@ type ClientInterface interface {
 
 	// WebhooksUpdate Update Webhook
 	//
-	// Update a Webhook by ID.
+	// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+	// `enabled` flag. Returns the updated webhook.
 	//
 	// Takes a body of the `application/json` content type.
 	//
@@ -63063,7 +63478,9 @@ type ClientInterface interface {
 
 	// WebhooksListInvocations List Webhook Invocations
 	//
-	// Retrieve a paginated list of invocations for a Webhook.
+	// Returns a paginated list (`skip`, `limit`) of the deliveries
+	// (invocations) PostGrid has made to a webhook, with the HTTP `statusCode`
+	// your endpoint returned. Use this to debug failed deliveries.
 	//
 	// Corresponds with GET /print-mail/v1/webhooks/{id}/invocations (the `WebhooksListInvocations` operationId).
 	WebhooksListInvocations(ctx context.Context, id string, params *WebhooksListInvocationsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -63103,7 +63520,9 @@ type ClientInterface interface {
 
 	// AccuracyStatementsGet Get Accuracy Statement
 	//
-	// Retrieve a specific accuracy statement by its ID.
+	// Retrieve a specific accuracy statement by its ID. Use this to poll a
+	// statement's `status` after generating it, and to get the `file` URL once
+	// it is `generated`.
 	//
 	// Corresponds with GET /v1/accuracy_statements/{id} (the `AccuracyStatementsGet` operationId).
 	AccuracyStatementsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -63119,16 +63538,17 @@ type ClientInterface interface {
 	// Corresponds with POST /v1/accuracy_statements/{id}/generate (the `AccuracyStatementsGenerate` operationId).
 	AccuracyStatementsGenerate(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIGetLookupInfo performs a GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId) request.
+	// StandardAPIGetLookupInfo Get lookup usage and plan information
 	//
 	// Returns your organization's current lookup usage and plan information.
 	// Useful for checking how many lookups you have consumed and whether you
 	// are on a paid plan. If you are not subscribed, any lookup past your free
 	// limit will fail — use this endpoint to check your remaining lookups.
+	//
+	// Corresponds with GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId).
 	StandardAPIGetLookupInfo(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPILookupCityCountyWithBody performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPILookupCityCountyWithBody Look up cities and counties for a postal code
 	//
 	// Looks up city, county, and other location metadata for a given US or
 	// Canadian postal code or ZIP code.
@@ -63137,10 +63557,13 @@ type ClientInterface interface {
 	// several towns), so the response is an array.
 	//
 	// - Uses 1 lookup.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 	StandardAPILookupCityCountyWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPILookupCityCounty performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// StandardAPILookupCityCounty Look up cities and counties for a postal code
 	//
 	// Looks up city, county, and other location metadata for a given US or
 	// Canadian postal code or ZIP code.
@@ -63149,9 +63572,13 @@ type ClientInterface interface {
 	// several towns), so the response is an array.
 	//
 	// - Uses 1 lookup.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 	StandardAPILookupCityCounty(ctx context.Context, body StandardAPILookupCityCountyJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIGetCompletionPreviews performs a GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId) request.
+	// StandardAPIGetCompletionPreviews Get address autocomplete previews
 	//
 	// Returns address completion previews for a partial street address, suitable
 	// for populating an autocomplete dropdown without consuming a lookup per keystroke.
@@ -63162,10 +63589,11 @@ type ClientInterface interface {
 	//
 	// - Does not consume a lookup.
 	// - Use `POST /completions` to resolve a full address once the user selects a result.
+	//
+	// Corresponds with GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId).
 	StandardAPIGetCompletionPreviews(ctx context.Context, params *StandardAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPICompleteWithBody performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPICompleteWithBody Complete a partial address into full addresses
 	//
 	// Resolves a partial street address into a list of full address candidates,
 	// optionally selecting a specific candidate by index and verifying it.
@@ -63180,10 +63608,13 @@ type ClientInterface interface {
 	// through the USPS/Canada Post verifier and returns a `StandardVerifiedAddress`.
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding a result).
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 	StandardAPICompleteWithBody(ctx context.Context, params *StandardAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIComplete performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// StandardAPIComplete Complete a partial address into full addresses
 	//
 	// Resolves a partial street address into a list of full address candidates,
 	// optionally selecting a specific candidate by index and verifying it.
@@ -63198,10 +63629,13 @@ type ClientInterface interface {
 	// through the USPS/Canada Post verifier and returns a `StandardVerifiedAddress`.
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding a result).
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 	StandardAPIComplete(ctx context.Context, params *StandardAPICompleteParams, body StandardAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIParseAddressWithBody performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPIParseAddressWithBody Parse a freeform address into components
 	//
 	// Parses a freeform address string into its individual components
 	// (house number, street name, city, state, postal code, etc.).
@@ -63210,10 +63644,13 @@ type ClientInterface interface {
 	// running a full verification.
 	//
 	// - Uses 1 lookup.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 	StandardAPIParseAddressWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIParseAddress performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// StandardAPIParseAddress Parse a freeform address into components
 	//
 	// Parses a freeform address string into its individual components
 	// (house number, street name, city, state, postal code, etc.).
@@ -63222,10 +63659,13 @@ type ClientInterface interface {
 	// running a full verification.
 	//
 	// - Uses 1 lookup.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 	StandardAPIParseAddress(ctx context.Context, body StandardAPIParseAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPISuggestAddressWithBody performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPISuggestAddressWithBody Suggest corrected addresses for an input address
 	//
 	// Returns up to 3 verified address suggestions for a given input address.
 	//
@@ -63236,10 +63676,13 @@ type ClientInterface interface {
 	// Accepts the same freeform or structured input formats as `POST /verifications`.
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding).
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 	StandardAPISuggestAddressWithBody(ctx context.Context, params *StandardAPISuggestAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPISuggestAddress performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// StandardAPISuggestAddress Suggest corrected addresses for an input address
 	//
 	// Returns up to 3 verified address suggestions for a given input address.
 	//
@@ -63250,30 +63693,39 @@ type ClientInterface interface {
 	// Accepts the same freeform or structured input formats as `POST /verifications`.
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding).
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 	StandardAPISuggestAddress(ctx context.Context, params *StandardAPISuggestAddressParams, body StandardAPISuggestAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIVerifyAddressWithBody performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPIVerifyAddressWithBody Verify a US or Canadian address
 	//
 	// 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 	// 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
 	//
 	// - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 	// - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 	StandardAPIVerifyAddressWithBody(ctx context.Context, params *StandardAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIVerifyAddress performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// StandardAPIVerifyAddress Verify a US or Canadian address
 	//
 	// 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 	// 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
 	//
 	// - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 	// - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 	StandardAPIVerifyAddress(ctx context.Context, params *StandardAPIVerifyAddressParams, body StandardAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIVerifyBatchWithBody performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPIVerifyBatchWithBody Verify a batch of US or Canadian addresses
 	//
 	// Verify a batch of US or Canadian addresses in a single request.
 	// Each item is either a freeform string or the structured address fields
@@ -63293,10 +63745,13 @@ type ClientInterface interface {
 	// with `inputID` and `accuracyStatementInclusion` (`include` or
 	// `exclude`). Accuracy statements require a live API key and the feature
 	// to be enabled for your organization.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
 	StandardAPIVerifyBatchWithBody(ctx context.Context, params *StandardAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// StandardAPIVerifyBatch performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// StandardAPIVerifyBatch Verify a batch of US or Canadian addresses
 	//
 	// Verify a batch of US or Canadian addresses in a single request.
 	// Each item is either a freeform string or the structured address fields
@@ -63316,45 +63771,64 @@ type ClientInterface interface {
 	// with `inputID` and `accuracyStatementInclusion` (`include` or
 	// `exclude`). Accuracy statements require a live API key and the feature
 	// to be enabled for your organization.
-	StandardAPIVerifyBatch(ctx context.Context, params *StandardAPIVerifyBatchParams, body StandardAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// StandardAPILookupZipCodesWithBody performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request,
-	// with any type of body and a specified content type.
 	//
-	// Looks up all ZIP codes that correspond to a given US city and state.
-	//
-	// - Currently only supported for US addresses (`countryCode: "US"`).
-	// - Uses 1 lookup.
-	StandardAPILookupZipCodesWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// StandardAPILookupZipCodes performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request.
 	// Takes a body of the `application/json` content type.
 	//
+	// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
+	StandardAPIVerifyBatch(ctx context.Context, params *StandardAPIVerifyBatchParams, body StandardAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// StandardAPILookupZipCodesWithBody Look up ZIP codes for a US city and state
+	//
 	// Looks up all ZIP codes that correspond to a given US city and state.
 	//
 	// - Currently only supported for US addresses (`countryCode: "US"`).
 	// - Uses 1 lookup.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
+	StandardAPILookupZipCodesWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// StandardAPILookupZipCodes Look up ZIP codes for a US city and state
+	//
+	// Looks up all ZIP codes that correspond to a given US city and state.
+	//
+	// - Currently only supported for US addresses (`countryCode: "US"`).
+	// - Uses 1 lookup.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
 	StandardAPILookupZipCodes(ctx context.Context, body StandardAPILookupZipCodesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// BulkVerificationListLists performs a GET /v1/addver_lists (the `BulkVerificationListLists` operationId) request.
+	// BulkVerificationListLists List bulk verification lists
 	//
-	// Retrieve a list of your bulk verification lists.
+	// Retrieve a paginated list of the bulk verification lists you have
+	// uploaded. Use `GET /addver_lists/{id}` to fetch a single
+	// list and its output CSV.
+	//
+	// Corresponds with GET /v1/addver_lists (the `BulkVerificationListLists` operationId).
 	BulkVerificationListLists(ctx context.Context, params *BulkVerificationListListsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// BulkVerificationUploadListWithBody performs a POST /v1/addver_lists (the `BulkVerificationUploadList` operationId) request,
-	// with any type of body and a specified content type.
+	// BulkVerificationUploadListWithBody Upload a CSV of addresses for bulk verification
 	//
 	// Upload a CSV file of addresses to be verified in bulk. Supply a `mappings`
 	// object describing which CSV columns correspond to which address fields.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/addver_lists (the `BulkVerificationUploadList` operationId).
 	BulkVerificationUploadListWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// BulkVerificationRetrieveList performs a GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId) request.
+	// BulkVerificationRetrieveList Get a bulk verification list
 	//
 	// Retrieve a single bulk verification list by ID, including its processing
 	// status and — once processed — a link to the output CSV.
+	//
+	// Corresponds with GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId).
 	BulkVerificationRetrieveList(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// InternationalAPIGetCompletionPreviews performs a GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId) request.
+	// InternationalAPIGetCompletionPreviews Get international address autocomplete previews
 	//
 	// Returns address completion previews for a partial address string, suitable
 	// for populating an autocomplete dropdown.
@@ -63374,10 +63848,11 @@ type ClientInterface interface {
 	// - Results are biased by the caller's IP address by default; pass
 	// `disableIPBiasing=true` to turn this off.
 	// - Does not consume a lookup.
+	//
+	// Corresponds with GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId).
 	InternationalAPIGetCompletionPreviews(ctx context.Context, params *InternationalAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// InternationalAPICompleteWithBody performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request,
-	// with any type of body and a specified content type.
+	// InternationalAPICompleteWithBody Resolve an international address preview into a full address
 	//
 	// Resolves an address preview `id` (from `GET /completions`) into a full address.
 	//
@@ -63387,10 +63862,13 @@ type ClientInterface interface {
 	// - Uses 1 lookup per call.
 	// - When `verify=true` resolves a US or CA address, the response will be a
 	// `VerifiedAddress` instead of an `IntlAddressCompletion`.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 	InternationalAPICompleteWithBody(ctx context.Context, params *InternationalAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// InternationalAPIComplete performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// InternationalAPIComplete Resolve an international address preview into a full address
 	//
 	// Resolves an address preview `id` (from `GET /completions`) into a full address.
 	//
@@ -63400,10 +63878,13 @@ type ClientInterface interface {
 	// - Uses 1 lookup per call.
 	// - When `verify=true` resolves a US or CA address, the response will be a
 	// `VerifiedAddress` instead of an `IntlAddressCompletion`.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 	InternationalAPIComplete(ctx context.Context, params *InternationalAPICompleteParams, body InternationalAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// InternationalAPIVerifyAddressWithBody performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// InternationalAPIVerifyAddressWithBody Verify an international address
 	//
 	// Verify and standardize an international address. Accepts two input formats:
 	//
@@ -63412,10 +63893,13 @@ type ClientInterface interface {
 	//
 	// - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 	// - Uses 1 lookup.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
 	InternationalAPIVerifyAddressWithBody(ctx context.Context, params *InternationalAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
-	// InternationalAPIVerifyAddress performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request.
-	// Takes a body of the `application/json` content type.
+	// InternationalAPIVerifyAddress Verify an international address
 	//
 	// Verify and standardize an international address. Accepts two input formats:
 	//
@@ -63424,29 +63908,14 @@ type ClientInterface interface {
 	//
 	// - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 	// - Uses 1 lookup.
-	InternationalAPIVerifyAddress(ctx context.Context, params *InternationalAPIVerifyAddressParams, body InternationalAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// InternationalAPIVerifyBatchWithBody performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request,
-	// with any type of body and a specified content type.
 	//
-	// Verify a batch of international addresses in a single request.
-	// Each address is either a freeform string or the structured address fields
-	// themselves.
-	//
-	// - Accepts up to 2,000 addresses per request.
-	// - Uses 1 lookup per address.
-	// - Requires a secret API key.
-	// - Returns results in the same order as the input addresses.
-	// - If an individual address fails, its result will contain an `error` field
-	// rather than a `verifiedAddress`.
-	// - If you are not subscribed and the batch would exceed your remaining free
-	// lookups, the entire batch fails (nothing is verified). Size your batch to
-	// the number of lookups you have left.
-	InternationalAPIVerifyBatchWithBody(ctx context.Context, params *InternationalAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
-
-	// InternationalAPIVerifyBatch performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request.
 	// Takes a body of the `application/json` content type.
 	//
+	// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
+	InternationalAPIVerifyAddress(ctx context.Context, params *InternationalAPIVerifyAddressParams, body InternationalAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InternationalAPIVerifyBatchWithBody Verify a batch of international addresses
+	//
 	// Verify a batch of international addresses in a single request.
 	// Each address is either a freeform string or the structured address fields
 	// themselves.
@@ -63460,6 +63929,31 @@ type ClientInterface interface {
 	// - If you are not subscribed and the batch would exceed your remaining free
 	// lookups, the entire batch fails (nothing is verified). Size your batch to
 	// the number of lookups you have left.
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
+	InternationalAPIVerifyBatchWithBody(ctx context.Context, params *InternationalAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InternationalAPIVerifyBatch Verify a batch of international addresses
+	//
+	// Verify a batch of international addresses in a single request.
+	// Each address is either a freeform string or the structured address fields
+	// themselves.
+	//
+	// - Accepts up to 2,000 addresses per request.
+	// - Uses 1 lookup per address.
+	// - Requires a secret API key.
+	// - Returns results in the same order as the input addresses.
+	// - If an individual address fails, its result will contain an `error` field
+	// rather than a `verifiedAddress`.
+	// - If you are not subscribed and the batch would exceed your remaining free
+	// lookups, the entire batch fails (nothing is verified). Size your batch to
+	// the number of lookups you have left.
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
 	InternationalAPIVerifyBatch(ctx context.Context, params *InternationalAPIVerifyBatchParams, body InternationalAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 }
 
@@ -63566,7 +64060,9 @@ func (c *Client) BankAccountsGet(ctx context.Context, id string, reqEditors ...R
 
 // BoxesList List Boxes
 //
-// List all boxes.
+// Returns a paginated list (`skip`, `limit`) of boxes in the current mode
+// (test or live), filterable with `search`. Each item is the full box
+// object. Use `GET /boxes/{id}` to fetch one box by ID.
 //
 // Corresponds with GET /print-mail/v1/boxes (the `BoxesList` operationId).
 func (c *Client) BoxesList(ctx context.Context, params *BoxesListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -63647,7 +64143,9 @@ func (c *Client) BoxesCreate(ctx context.Context, body BoxesCreateJSONRequestBod
 
 // BoxesDelete Cancel Box
 //
-// Cancel a box by ID (cannot be undone).
+// Cancel a box by ID so it is not printed or mailed. A box can only be
+// cancelled before it is printed. This cannot be undone. Returns the
+// cancelled box.
 //
 // Corresponds with DELETE /print-mail/v1/boxes/{id} (the `BoxesDelete` operationId).
 func (c *Client) BoxesDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -63664,7 +64162,9 @@ func (c *Client) BoxesDelete(ctx context.Context, id string, reqEditors ...Reque
 
 // BoxesGet Get Box
 //
-// Retrieve a box by ID.
+// Retrieve a single box by ID. Returns the full box object, including its
+// current `status`. Use this to check progress after creating it, or rely
+// on webhooks to be notified of status changes.
 //
 // Corresponds with GET /print-mail/v1/boxes/{id} (the `BoxesGet` operationId).
 func (c *Client) BoxesGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -63791,7 +64291,9 @@ func (c *Client) CampaignsDelete(ctx context.Context, id string, reqEditors ...R
 
 // CampaignsGet Get Campaign
 //
-// Retrieve a specific campaign by its ID.
+// Retrieve a single campaign by ID, including its current `status`, its
+// `mailingList` and the order (letter, postcard, etc.) it sends. Use this
+// to track a campaign's progress after creating it.
 //
 // Corresponds with GET /print-mail/v1/campaigns/{id} (the `CampaignsGet` operationId).
 func (c *Client) CampaignsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -63896,7 +64398,9 @@ func (c *Client) CampaignsSend(ctx context.Context, id string, body CampaignsSen
 
 // ChequesList List Cheques
 //
-// Get a list of cheques.
+// Returns a paginated list (`skip`, `limit`) of cheques in the current mode
+// (test or live), filterable with `search`. Each item is the full cheque
+// object. Use `GET /cheques/{id}` to fetch one cheque by ID.
 //
 // Corresponds with GET /print-mail/v1/cheques (the `ChequesList` operationId).
 func (c *Client) ChequesList(ctx context.Context, params *ChequesListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64018,7 +64522,14 @@ func (c *Client) ChequesDelete(ctx context.Context, id string, reqEditors ...Req
 
 // ChequesGet Get Cheque
 //
-// Retrieve a cheque by ID.
+// Retrieve a single cheque by ID. Returns the full cheque object, including
+// its current `status` and a preview `url` once it is rendered. Use this to
+// check progress after creating it, or rely on webhooks to be notified of
+// status changes.
+//
+// This returns the cheque resource itself. For a customer-facing preview
+// link use `GET /cheques/{id}/url`, and for the deposit-ready PDF of a
+// digital-only cheque use `GET /cheques/{id}/with_deposit_ready_pdf`.
 //
 // Corresponds with GET /print-mail/v1/cheques/{id} (the `ChequesGet` operationId).
 func (c *Client) ChequesGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64099,7 +64610,11 @@ func (c *Client) ChequesProgress(ctx context.Context, id string, reqEditors ...R
 
 // ChequesGetURL Get Cheque Preview
 //
-// Retrieve a cheque preview URL.
+// Retrieve a cheque preview URL: a hosted link to the rendered cheque for
+// showing to your own customers. Unlike `GET /cheques/{id}`, it returns
+// only the preview link, not the full cheque. It is not the deposit-ready
+// PDF used to deposit a digital-only cheque; use
+// `GET /cheques/{id}/with_deposit_ready_pdf` for that.
 //
 // This is only available for customers with our document management addon, which offers
 // document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -64120,7 +64635,10 @@ func (c *Client) ChequesGetURL(ctx context.Context, id string, reqEditors ...Req
 
 // ChequesGetDepositReadyPDF Retrieve Cheque Deposit-Ready PDF (Digital Only)
 //
-// Retrieve the deposit-ready PDF for a digital-only cheque. The endpoint can only be called by users with 'Admin' role.
+// Retrieve the deposit-ready PDF for a digital-only cheque: the file you
+// deposit with your bank. Returns the cheque with a `depositReadyPDFURL`.
+// This is not the customer-facing preview from `GET /cheques/{id}/url`.
+// Only users with the 'Admin' role can call it.
 // In test mode, the preview PDF of the digitalOnly cheque and the deposit-ready PDF are the same.
 // In live mode, the deposit-ready will have the full account number.
 //
@@ -64139,7 +64657,9 @@ func (c *Client) ChequesGetDepositReadyPDF(ctx context.Context, id string, reqEd
 
 // ContactsList List Contacts
 //
-// Get a list of contacts.
+// Returns a paginated list (`skip`, `limit`) of contacts in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// contact object. Use `GET /contacts/{id}` to fetch one contact by ID.
 //
 // Corresponds with GET /print-mail/v1/contacts (the `ContactsList` operationId).
 func (c *Client) ContactsList(ctx context.Context, params *ContactsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64219,7 +64739,8 @@ func (c *Client) ContactsDelete(ctx context.Context, id string, reqEditors ...Re
 
 // ContactsGet Get Contact
 //
-// Retrieve a contact.
+// Retrieve a single contact by ID. Returns the contact's name, company,
+// address and its address verification `addressStatus`.
 //
 // Corresponds with GET /print-mail/v1/contacts/{id} (the `ContactsGet` operationId).
 func (c *Client) ContactsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64236,7 +64757,10 @@ func (c *Client) ContactsGet(ctx context.Context, id string, reqEditors ...Reque
 
 // CustomEnvelopesList List Custom Envelopes
 //
-// Gets a list of custom envelopes for the user.
+// Returns a paginated list (`skip`, `limit`) of custom envelopes in the
+// current mode (test or live), filterable with `search`. Each item is the
+// full custom envelope object. Use `GET /custom_envelopes/{id}` to fetch
+// one custom envelope by ID.
 //
 // Corresponds with GET /print-mail/v1/custom_envelopes (the `CustomEnvelopesList` operationId).
 func (c *Client) CustomEnvelopesList(ctx context.Context, params *CustomEnvelopesListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64317,7 +64841,9 @@ func (c *Client) CustomEnvelopesGet(ctx context.Context, id string, reqEditors .
 
 // CustomEnvelopesListOrders List Custom Envelope Orders
 //
-// Gets a list of orders for the custom envelope by `id`.
+// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+// for the custom envelope with the given `id`. Each item is a custom
+// envelope order, not a mail order that uses the envelope.
 //
 // Corresponds with GET /print-mail/v1/custom_envelopes/{id}/orders (the `CustomEnvelopesListOrders` operationId).
 func (c *Client) CustomEnvelopesListOrders(ctx context.Context, id string, params *CustomEnvelopesListOrdersParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64520,7 +65046,9 @@ func (c *Client) CustomEnvelopesSetThreshold(ctx context.Context, id string, par
 
 // DocumentsList List Documents
 //
-// Gets a list of documents for the user.
+// Returns a paginated list (`skip`, `limit`) of documents in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// document object. Use `GET /documents/{id}` to fetch one document by ID.
 //
 // Corresponds with GET /print-mail/v1/documents (the `DocumentsList` operationId).
 func (c *Client) DocumentsList(ctx context.Context, params *DocumentsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64593,7 +65121,11 @@ func (c *Client) DocumentsGet(ctx context.Context, id string, reqEditors ...Requ
 
 // EventsList List Events
 //
-// Retrieve a paginated list of Events.
+// Returns a paginated list (`skip`, `limit`) of events in the current mode
+// (test or live). Each event records one change, such as an order's status
+// changing, and holds the changed resource in `data`. These are the same
+// events delivered to your webhooks, so use this to backfill missed webhook
+// deliveries.
 //
 // Corresponds with GET /print-mail/v1/events (the `EventsList` operationId).
 func (c *Client) EventsList(ctx context.Context, params *EventsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64610,7 +65142,9 @@ func (c *Client) EventsList(ctx context.Context, params *EventsListParams, reqEd
 
 // LettersList List Letters
 //
-// Get a list of letters.
+// Returns a paginated list (`skip`, `limit`) of letters in the current mode
+// (test or live), filterable with `search`. Each item is the full letter
+// object. Use `GET /letters/{id}` to fetch one letter by ID.
 //
 // Corresponds with GET /print-mail/v1/letters (the `LettersList` operationId).
 func (c *Client) LettersList(ctx context.Context, params *LettersListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64694,7 +65228,13 @@ func (c *Client) LettersDelete(ctx context.Context, id string, reqEditors ...Req
 
 // LettersGet Get Letter
 //
-// Retrieve a letter by ID.
+// Retrieve a single letter by ID. Returns the full letter object, including
+// its current `status` and a preview `url` once it is rendered. Use this to
+// check progress after creating it, or rely on webhooks to be notified of
+// status changes.
+//
+// This returns the letter resource itself. For a customer-facing preview
+// link only, use `GET /letters/{id}/url`.
 //
 // Corresponds with GET /print-mail/v1/letters/{id} (the `LettersGet` operationId).
 func (c *Client) LettersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64775,7 +65315,9 @@ func (c *Client) LettersProgress(ctx context.Context, id string, reqEditors ...R
 
 // LettersGetURL Get Letter Preview
 //
-// Retrieve a letter preview URL.
+// Retrieve a letter preview URL: a hosted link to the rendered letter for
+// showing to your own customers. Unlike `GET /letters/{id}`, it returns
+// only the preview link, not the full letter.
 //
 // This is only available for customers with our document management addon, which offers
 // document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -64880,7 +65422,9 @@ func (c *Client) MailingListImportsDelete(ctx context.Context, id string, reqEdi
 
 // MailingListImportsGet Get Mailing List Import
 //
-// Retrieve a specific mailing list import by its ID.
+// Retrieve a single mailing list import by ID, including its processing
+// `status`, `validRowCount` and `invalidRowCount`. Poll this after creating
+// an import until it finishes processing.
 //
 // Corresponds with GET /print-mail/v1/mailing_list_imports/{id} (the `MailingListImportsGet` operationId).
 func (c *Client) MailingListImportsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -64897,7 +65441,9 @@ func (c *Client) MailingListImportsGet(ctx context.Context, id string, reqEditor
 
 // MailingListImportsUpdateWithBody Update Mailing List Import
 //
-// Update an existing mailing list import.
+// Update the `description` or `metadata` of an existing mailing list
+// import. The import's file and processing are not affected. Returns the
+// updated import.
 //
 // Takes any type of body and a specified content type.
 //
@@ -64916,7 +65462,9 @@ func (c *Client) MailingListImportsUpdateWithBody(ctx context.Context, id string
 
 // MailingListImportsUpdate Update Mailing List Import
 //
-// Update an existing mailing list import.
+// Update the `description` or `metadata` of an existing mailing list
+// import. The import's file and processing are not affected. Returns the
+// updated import.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -64955,7 +65503,9 @@ func (c *Client) MailingListsList(ctx context.Context, params *MailingListsListP
 
 // MailingListsCreateWithBody Create Mailing List
 //
-// Create a new mailing list.
+// Create a new, empty mailing list. Add contacts to it from a mailing list
+// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+// list.
 //
 // Takes any type of body and a specified content type.
 //
@@ -64974,7 +65524,9 @@ func (c *Client) MailingListsCreateWithBody(ctx context.Context, params *Mailing
 
 // MailingListsCreate Create Mailing List
 //
-// Create a new mailing list.
+// Create a new, empty mailing list. Add contacts to it from a mailing list
+// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+// list.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -65013,7 +65565,9 @@ func (c *Client) MailingListsDelete(ctx context.Context, id string, reqEditors .
 
 // MailingListsGet Get Mailing List
 //
-// Retrieve a specific mailing list by its ID.
+// Retrieve a single mailing list by ID, including its `status` and any
+// `errors`. Poll this after starting a job on the list until the job has
+// finished.
 //
 // Corresponds with GET /print-mail/v1/mailing_lists/{id} (the `MailingListsGet` operationId).
 func (c *Client) MailingListsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65030,7 +65584,9 @@ func (c *Client) MailingListsGet(ctx context.Context, id string, reqEditors ...R
 
 // MailingListsUpdateWithBody Update Mailing List
 //
-// Update an existing mailing list.
+// Update the `description` or `metadata` of an existing mailing list. This
+// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+// that. Returns the updated mailing list.
 //
 // Takes any type of body and a specified content type.
 //
@@ -65049,7 +65605,9 @@ func (c *Client) MailingListsUpdateWithBody(ctx context.Context, id string, cont
 
 // MailingListsUpdate Update Mailing List
 //
-// Update an existing mailing list.
+// Update the `description` or `metadata` of an existing mailing list. This
+// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+// that. Returns the updated mailing list.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -65126,7 +65684,11 @@ func (c *Client) MailingListsMailingListJobs(ctx context.Context, id string, bod
 
 // PostcardsList List Postcards
 //
-// Get a list of postcards.
+// Returns a paginated list (`skip`, `limit`) of postcard records in the
+// current mode (test or live), filterable with `search`. Each item is the
+// full postcard object. Use `GET /postcards/{id}` to fetch one postcard by
+// ID. To show one postcard to your own customers, use
+// `GET /postcards/{id}/url` instead.
 //
 // Corresponds with GET /print-mail/v1/postcards (the `PostcardsList` operationId).
 func (c *Client) PostcardsList(ctx context.Context, params *PostcardsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65210,7 +65772,13 @@ func (c *Client) PostcardsDelete(ctx context.Context, id string, reqEditors ...R
 
 // PostcardsGet Get Postcard
 //
-// Retrieve a postcard by ID.
+// Retrieve a single postcard by ID. Returns the full postcard object,
+// including its current `status` and a preview `url` once it is rendered.
+// Use this to check progress after creating it, or rely on webhooks to be
+// notified of status changes.
+//
+// This returns the postcard resource itself. For a customer-facing preview
+// link only, use `GET /postcards/{id}/url`.
 //
 // Corresponds with GET /print-mail/v1/postcards/{id} (the `PostcardsGet` operationId).
 func (c *Client) PostcardsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65291,7 +65859,10 @@ func (c *Client) PostcardsProgress(ctx context.Context, id string, reqEditors ..
 
 // PostcardsGetURL Get Postcard Preview
 //
-// Retrieve a postcard preview URL.
+// Retrieve a postcard preview URL: a hosted link to one rendered postcard
+// for showing to your own customers. Unlike `GET /postcards` and
+// `GET /postcards/{id}`, it returns only the preview link of a single
+// postcard, not postcard records.
 //
 // This is only available for customers with our document management addon, which offers
 // document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -65312,7 +65883,9 @@ func (c *Client) PostcardsGetURL(ctx context.Context, id string, reqEditors ...R
 
 // ReportsListReports List Saved Reports
 //
-// Retrieve a list of saved reports for your organization.
+// Returns a paginated list (`skip`, `limit`) of the saved reports (stored
+// SQL queries) in your organization. Use `GET /reports/{id}` for one
+// report, and its samples or exports endpoints to run it.
 //
 // Corresponds with GET /print-mail/v1/reports (the `ReportsListReports` operationId).
 func (c *Client) ReportsListReports(ctx context.Context, params *ReportsListReportsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65475,7 +66048,9 @@ func (c *Client) ReportsDeleteReport(ctx context.Context, id string, reqEditors 
 
 // ReportsGetReport Retrieve Saved Report
 //
-// Retrieve the details of a specific saved report by its ID.
+// Retrieve a single saved report by ID, including its SQL query. This does
+// not run the query; use the report's samples or exports endpoints for
+// results.
 //
 // Corresponds with GET /print-mail/v1/reports/{id} (the `ReportsGetReport` operationId).
 func (c *Client) ReportsGetReport(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65667,7 +66242,10 @@ func (c *Client) ReportsGetReportExport(ctx context.Context, reportID string, ex
 
 // ReturnEnvelopesList List Return Envelopes
 //
-// Gets a list of return envelopes for the user.
+// Returns a paginated list (`skip`, `limit`) of return envelopes in the
+// current mode (test or live), filterable with `search`. Each item is the
+// full return envelope object. Use `GET /return_envelopes/{id}` to fetch
+// one return envelope by ID.
 //
 // Corresponds with GET /print-mail/v1/return_envelopes (the `ReturnEnvelopesList` operationId).
 func (c *Client) ReturnEnvelopesList(ctx context.Context, params *ReturnEnvelopesListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65744,7 +66322,9 @@ func (c *Client) ReturnEnvelopesGet(ctx context.Context, id string, reqEditors .
 
 // ReturnEnvelopesListOrders List Return Envelope Orders
 //
-// Gets a list of orders for the return envelope by `id`.
+// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+// for the return envelope with the given `id`. Each item is a return
+// envelope order, not a mail order that includes the envelope.
 //
 // Corresponds with GET /print-mail/v1/return_envelopes/{id}/orders (the `ReturnEnvelopesListOrders` operationId).
 func (c *Client) ReturnEnvelopesListOrders(ctx context.Context, id string, params *ReturnEnvelopesListOrdersParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65859,7 +66439,10 @@ func (c *Client) ReturnEnvelopesFillTestOrder(ctx context.Context, id string, or
 
 // SelfMailersList List Self Mailers
 //
-// Get a list of self-mailers.
+// Returns a paginated list (`skip`, `limit`) of self-mailers in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// self-mailer object. Use `GET /self_mailers/{id}` to fetch one self-mailer
+// by ID.
 //
 // Corresponds with GET /print-mail/v1/self_mailers (the `SelfMailersList` operationId).
 func (c *Client) SelfMailersList(ctx context.Context, params *SelfMailersListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -65943,7 +66526,10 @@ func (c *Client) SelfMailersDelete(ctx context.Context, id string, reqEditors ..
 
 // SelfMailersGet Get Self Mailer
 //
-// Retrieve a self-mailer by ID.
+// Retrieve a single self-mailer by ID. Returns the full self-mailer object,
+// including its current `status` and a preview `url` once it is rendered.
+// Use this to check progress after creating it, or rely on webhooks to be
+// notified of status changes.
 //
 // Corresponds with GET /print-mail/v1/self_mailers/{id} (the `SelfMailersGet` operationId).
 func (c *Client) SelfMailersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66003,7 +66589,9 @@ func (c *Client) SelfMailersGetURL(ctx context.Context, id string, reqEditors ..
 
 // SnapPacksList List Snap Packs
 //
-// Get a list of snap packs.
+// Returns a paginated list (`skip`, `limit`) of snap packs in the current
+// mode (test or live), filterable with `search`. Each item is the full snap
+// pack object. Use `GET /snap_packs/{id}` to fetch one snap pack by ID.
 //
 // Corresponds with GET /print-mail/v1/snap_packs (the `SnapPacksList` operationId).
 func (c *Client) SnapPacksList(ctx context.Context, params *SnapPacksListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66105,7 +66693,10 @@ func (c *Client) SnapPacksCancel(ctx context.Context, id string, reqEditors ...R
 
 // SnapPacksGet Get Snap Pack
 //
-// Retrieve a snap pack by ID.
+// Retrieve a single snap pack by ID. Returns the full snap pack object,
+// including its current `status` and a preview `url` once it is rendered.
+// Use this to check progress after creating it, or rely on webhooks to be
+// notified of status changes.
 //
 // Corresponds with GET /print-mail/v1/snap_packs/{id} (the `SnapPacksGet` operationId).
 func (c *Client) SnapPacksGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66143,6 +66734,11 @@ func (c *Client) SnapPacksProgress(ctx context.Context, id string, reqEditors ..
 }
 
 // SubOrganizationsList List sub-organizations.
+//
+// Returns a paginated list (`skip`, `limit`) of your organization's
+// sub-organizations, newest first. Sub-organizations must be enabled for
+// your organization. Only a structured (JSON) `search` filters the results;
+// plain-text `search` is ignored.
 //
 // Corresponds with GET /print-mail/v1/sub_organizations (the `SubOrganizationsList` operationId).
 func (c *Client) SubOrganizationsList(ctx context.Context, params *SubOrganizationsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66201,6 +66797,9 @@ func (c *Client) SubOrganizationsCreate(ctx context.Context, body SubOrganizatio
 
 // SubOrganizationsGet Get a sub-organization.
 //
+// Retrieve a single sub-organization by ID. Sub-organizations must be
+// enabled for your organization.
+//
 // Corresponds with GET /print-mail/v1/sub_organizations/{id} (the `SubOrganizationsGet` operationId).
 func (c *Client) SubOrganizationsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewSubOrganizationsGetRequest(c.Server, id)
@@ -66215,6 +66814,11 @@ func (c *Client) SubOrganizationsGet(ctx context.Context, id string, reqEditors 
 }
 
 // SubOrganizationsListUsers List users for a sub-organization.
+//
+// Returns a paginated list (`skip`, `limit`) of the users of the
+// sub-organization with the given `id`, newest first. API keys are not
+// included. Only a structured (JSON) `search` filters the results;
+// plain-text `search` is ignored.
 //
 // Corresponds with GET /print-mail/v1/sub_organizations/{id}/users (the `SubOrganizationsListUsers` operationId).
 func (c *Client) SubOrganizationsListUsers(ctx context.Context, id string, params *SubOrganizationsListUsersParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66351,7 +66955,9 @@ func (c *Client) TargetedListBuildsDelete(ctx context.Context, id string, reqEdi
 
 // TargetedListBuildsGet Get Targeted List Build
 //
-// Retrieve a specific targeted list build by its ID.
+// Retrieve a single targeted list build by ID, including its `status`,
+// `quote` and `buildProgressPercent`. Poll this after creating a build
+// until it is ready to confirm.
 //
 // Corresponds with GET /print-mail/v1/targeted_list_builds/{id} (the `TargetedListBuildsGet` operationId).
 func (c *Client) TargetedListBuildsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66432,7 +67038,8 @@ func (c *Client) TargetedListBuildsConfirm(ctx context.Context, id string, reqEd
 
 // TemplateEditorSessionsList List Sessions
 //
-// Retrieve a paginated list of Template Editor Sessions.
+// Returns a paginated list (`skip`, `limit`) of the template editor
+// sessions you have created.
 //
 // Corresponds with GET /print-mail/v1/template_editor_sessions (the `TemplateEditorSessionsList` operationId).
 func (c *Client) TemplateEditorSessionsList(ctx context.Context, params *TemplateEditorSessionsListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66449,7 +67056,10 @@ func (c *Client) TemplateEditorSessionsList(ctx context.Context, params *Templat
 
 // TemplateEditorSessionsCreateWithBody Create Session
 //
-// Create a Template Editor Session.
+// Create a Template Editor Session for an existing template. Returns the
+// session with a `url` you can embed in an `iframe` or redirect your user to
+// so they can edit that template in PostGrid's editor. The session expires
+// after 24 hours. Saving in the editor overwrites the template's content.
 //
 // Note that if no `backURL` is supplied, PostGrid removes the Back button
 // from the editor page. This is ideal for when you `iframe` the editor.
@@ -66471,7 +67081,10 @@ func (c *Client) TemplateEditorSessionsCreateWithBody(ctx context.Context, param
 
 // TemplateEditorSessionsCreate Create Session
 //
-// Create a Template Editor Session.
+// Create a Template Editor Session for an existing template. Returns the
+// session with a `url` you can embed in an `iframe` or redirect your user to
+// so they can edit that template in PostGrid's editor. The session expires
+// after 24 hours. Saving in the editor overwrites the template's content.
 //
 // Note that if no `backURL` is supplied, PostGrid removes the Back button
 // from the editor page. This is ideal for when you `iframe` the editor.
@@ -66493,7 +67106,8 @@ func (c *Client) TemplateEditorSessionsCreate(ctx context.Context, params *Templ
 
 // TemplateEditorSessionsDelete Delete Session
 //
-// Delete a Template Editor Session by ID.
+// Delete a template editor session by ID. This does not delete the template
+// it edits.
 //
 // Corresponds with DELETE /print-mail/v1/template_editor_sessions/{id} (the `TemplateEditorSessionsDelete` operationId).
 func (c *Client) TemplateEditorSessionsDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66510,7 +67124,9 @@ func (c *Client) TemplateEditorSessionsDelete(ctx context.Context, id string, re
 
 // TemplatesList List Templates
 //
-// Get a list of templates.
+// Returns a paginated list (`skip`, `limit`) of templates in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// template object. Use `GET /templates/{id}` to fetch one template by ID.
 //
 // Corresponds with GET /print-mail/v1/templates (the `TemplatesList` operationId).
 func (c *Client) TemplatesList(ctx context.Context, params *TemplatesListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66582,7 +67198,8 @@ func (c *Client) TemplatesDelete(ctx context.Context, id string, reqEditors ...R
 
 // TemplatesGet Get Template
 //
-// Retrieve a template by ID.
+// Retrieve a single template by ID, including its `html`. Use this to check
+// a template's content before using it in an order.
 //
 // Corresponds with GET /print-mail/v1/templates/{id} (the `TemplatesGet` operationId).
 func (c *Client) TemplatesGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66599,7 +67216,8 @@ func (c *Client) TemplatesGet(ctx context.Context, id string, reqEditors ...Requ
 
 // TemplatesUpdateWithBody Update Template
 //
-// Update a template by ID.
+// Update a template's `html`, `description` or `metadata`. Returns the
+// updated template.
 //
 // Takes any type of body and a specified content type.
 //
@@ -66618,7 +67236,8 @@ func (c *Client) TemplatesUpdateWithBody(ctx context.Context, id string, content
 
 // TemplatesUpdate Update Template
 //
-// Update a template by ID.
+// Update a template's `html`, `description` or `metadata`. Returns the
+// updated template.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -66723,7 +67342,9 @@ func (c *Client) ThumbnailsGet(ctx context.Context, params *ThumbnailsGetParams,
 
 // TrackersList List Trackers
 //
-// Retrieve a paginated list of Trackers.
+// Returns a paginated list (`skip`, `limit`) of trackers with their
+// `visitCount` and `uniqueVisitCount`. Use `GET /trackers/{id}/visits` for
+// individual visits.
 //
 // Corresponds with GET /print-mail/v1/trackers (the `TrackersList` operationId).
 func (c *Client) TrackersList(ctx context.Context, params *TrackersListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66740,7 +67361,9 @@ func (c *Client) TrackersList(ctx context.Context, params *TrackersListParams, r
 
 // TrackersCreateWithBody Create Tracker
 //
-// Create a Tracker.
+// Create a tracker: a personalized URL (PURL) or QR code you can print on
+// mail to count visits. Visitors are sent to the tracker's
+// `redirectURLTemplate`. Returns the created tracker.
 //
 // Takes any type of body and a specified content type.
 //
@@ -66759,7 +67382,9 @@ func (c *Client) TrackersCreateWithBody(ctx context.Context, contentType string,
 
 // TrackersCreate Create Tracker
 //
-// Create a Tracker.
+// Create a tracker: a personalized URL (PURL) or QR code you can print on
+// mail to count visits. Visitors are sent to the tracker's
+// `redirectURLTemplate`. Returns the created tracker.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -66795,7 +67420,8 @@ func (c *Client) TrackersDelete(ctx context.Context, id string, reqEditors ...Re
 
 // TrackersGet Get Tracker
 //
-// Retrieve a Tracker by ID.
+// Retrieve a single tracker by ID, including its `redirectURLTemplate`,
+// `visitCount` and `uniqueVisitCount`.
 //
 // Corresponds with GET /print-mail/v1/trackers/{id} (the `TrackersGet` operationId).
 func (c *Client) TrackersGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66812,7 +67438,9 @@ func (c *Client) TrackersGet(ctx context.Context, id string, reqEditors ...Reque
 
 // TrackersUpdateWithBody Update Tracker
 //
-// Update a Tracker by ID.
+// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+// `description` or `metadata`. Visits recorded so far are kept. Returns the
+// updated tracker.
 //
 // Takes any type of body and a specified content type.
 //
@@ -66831,7 +67459,9 @@ func (c *Client) TrackersUpdateWithBody(ctx context.Context, id string, contentT
 
 // TrackersUpdate Update Tracker
 //
-// Update a Tracker by ID.
+// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+// `description` or `metadata`. Visits recorded so far are kept. Returns the
+// updated tracker.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -66850,7 +67480,9 @@ func (c *Client) TrackersUpdate(ctx context.Context, id string, body TrackersUpd
 
 // TrackersListVisits List Tracker Visits
 //
-// Retrieve a paginated list of visits for a Tracker.
+// Returns a paginated list (`skip`, `limit`) of the individual visits
+// recorded for a tracker. Each visit includes the `orderID` it came from
+// and the visitor's `device`.
 //
 // Corresponds with GET /print-mail/v1/trackers/{id}/visits (the `TrackersListVisits` operationId).
 func (c *Client) TrackersListVisits(ctx context.Context, id string, params *TrackersListVisitsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66933,6 +67565,9 @@ func (c *Client) VirtualMailboxesCreate(ctx context.Context, body VirtualMailbox
 
 // VirtualMailboxesRetrieve Retrieve Virtual Mailbox
 //
+// Retrieve a single virtual mailbox by ID, including its status. A live
+// mailbox can't receive mail until our team has assigned and activated it.
+//
 // Corresponds with GET /print-mail/v1/virtual_mailboxes/{id} (the `VirtualMailboxesRetrieve` operationId).
 func (c *Client) VirtualMailboxesRetrieve(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewVirtualMailboxesRetrieveRequest(c.Server, id)
@@ -66948,7 +67583,8 @@ func (c *Client) VirtualMailboxesRetrieve(ctx context.Context, id string, reqEdi
 
 // VirtualMailboxesRetrieveAddress Retrieve Physical Address
 //
-// Retrieves the physical address of the virtual mailbox.
+// Retrieve the physical mailing address of a virtual mailbox: the address
+// to give senders so their mail arrives in this mailbox.
 //
 // Corresponds with GET /print-mail/v1/virtual_mailboxes/{id}/address (the `VirtualMailboxesRetrieveAddress` operationId).
 func (c *Client) VirtualMailboxesRetrieveAddress(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -66965,7 +67601,9 @@ func (c *Client) VirtualMailboxesRetrieveAddress(ctx context.Context, id string,
 
 // VirtualMailboxesListItems List Virtual Mailbox Items
 //
-// Lists items for a virtual mailbox.
+// Returns a paginated list (`skip`, `limit`) of the mail items received by
+// a virtual mailbox. Use `GET /virtual_mailboxes/{id}/items/{itemID}` for
+// one item.
 //
 // Corresponds with GET /print-mail/v1/virtual_mailboxes/{id}/items (the `VirtualMailboxesListItems` operationId).
 func (c *Client) VirtualMailboxesListItems(ctx context.Context, id string, params *VirtualMailboxesListItemsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -67022,7 +67660,8 @@ func (c *Client) VirtualMailboxesCreateTestItem(ctx context.Context, id string, 
 
 // VirtualMailboxesRetrieveItem Retrieve Virtual Mailbox Item
 //
-// Retrieves a single item for a virtual mailbox.
+// Retrieve a single mail item received by a virtual mailbox, by the mailbox
+// ID and the item ID.
 //
 // Corresponds with GET /print-mail/v1/virtual_mailboxes/{id}/items/{itemID} (the `VirtualMailboxesRetrieveItem` operationId).
 func (c *Client) VirtualMailboxesRetrieveItem(ctx context.Context, id string, itemID string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -67039,7 +67678,8 @@ func (c *Client) VirtualMailboxesRetrieveItem(ctx context.Context, id string, it
 
 // WebhooksList List Webhooks
 //
-// Retrieve a paginated list of Webhooks.
+// Returns a paginated list (`skip`, `limit`) of webhooks in the current
+// mode (test or live).
 //
 // Corresponds with GET /print-mail/v1/webhooks (the `WebhooksList` operationId).
 func (c *Client) WebhooksList(ctx context.Context, params *WebhooksListParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -67056,7 +67696,8 @@ func (c *Client) WebhooksList(ctx context.Context, params *WebhooksListParams, r
 
 // WebhooksCreateWithBody Create Webhook
 //
-// Create a Webhook.
+// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+// event of the types in `enabledEvents`. Returns the created webhook.
 //
 // Takes any type of body and a specified content type.
 //
@@ -67075,7 +67716,8 @@ func (c *Client) WebhooksCreateWithBody(ctx context.Context, contentType string,
 
 // WebhooksCreate Create Webhook
 //
-// Create a Webhook.
+// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+// event of the types in `enabledEvents`. Returns the created webhook.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -67111,7 +67753,7 @@ func (c *Client) WebhooksDelete(ctx context.Context, id string, reqEditors ...Re
 
 // WebhooksGet Get Webhook
 //
-// Retrieve a Webhook by ID.
+// Retrieve a single webhook by ID, including its `url` and `enabledEvents`.
 //
 // Corresponds with GET /print-mail/v1/webhooks/{id} (the `WebhooksGet` operationId).
 func (c *Client) WebhooksGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -67128,7 +67770,8 @@ func (c *Client) WebhooksGet(ctx context.Context, id string, reqEditors ...Reque
 
 // WebhooksUpdateWithBody Update Webhook
 //
-// Update a Webhook by ID.
+// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+// `enabled` flag. Returns the updated webhook.
 //
 // Takes any type of body and a specified content type.
 //
@@ -67147,7 +67790,8 @@ func (c *Client) WebhooksUpdateWithBody(ctx context.Context, id string, contentT
 
 // WebhooksUpdate Update Webhook
 //
-// Update a Webhook by ID.
+// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+// `enabled` flag. Returns the updated webhook.
 //
 // Takes a body of the `application/json` content type.
 //
@@ -67166,7 +67810,9 @@ func (c *Client) WebhooksUpdate(ctx context.Context, id string, body WebhooksUpd
 
 // WebhooksListInvocations List Webhook Invocations
 //
-// Retrieve a paginated list of invocations for a Webhook.
+// Returns a paginated list (`skip`, `limit`) of the deliveries
+// (invocations) PostGrid has made to a webhook, with the HTTP `statusCode`
+// your endpoint returned. Use this to debug failed deliveries.
 //
 // Corresponds with GET /print-mail/v1/webhooks/{id}/invocations (the `WebhooksListInvocations` operationId).
 func (c *Client) WebhooksListInvocations(ctx context.Context, id string, params *WebhooksListInvocationsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -67246,7 +67892,9 @@ func (c *Client) AccuracyStatementsCreate(ctx context.Context, body AccuracyStat
 
 // AccuracyStatementsGet Get Accuracy Statement
 //
-// Retrieve a specific accuracy statement by its ID.
+// Retrieve a specific accuracy statement by its ID. Use this to poll a
+// statement's `status` after generating it, and to get the `file` URL once
+// it is `generated`.
 //
 // Corresponds with GET /v1/accuracy_statements/{id} (the `AccuracyStatementsGet` operationId).
 func (c *Client) AccuracyStatementsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -67282,12 +67930,14 @@ func (c *Client) AccuracyStatementsGenerate(ctx context.Context, id string, reqE
 	return c.Client.Do(req)
 }
 
-// StandardAPIGetLookupInfo performs a GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId) request.
+// StandardAPIGetLookupInfo Get lookup usage and plan information
 //
 // Returns your organization's current lookup usage and plan information.
 // Useful for checking how many lookups you have consumed and whether you
 // are on a paid plan. If you are not subscribed, any lookup past your free
 // limit will fail — use this endpoint to check your remaining lookups.
+//
+// Corresponds with GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId).
 func (c *Client) StandardAPIGetLookupInfo(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIGetLookupInfoRequest(c.Server)
 	if err != nil {
@@ -67300,8 +67950,7 @@ func (c *Client) StandardAPIGetLookupInfo(ctx context.Context, reqEditors ...Req
 	return c.Client.Do(req)
 }
 
-// StandardAPILookupCityCountyWithBody performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPILookupCityCountyWithBody Look up cities and counties for a postal code
 //
 // Looks up city, county, and other location metadata for a given US or
 // Canadian postal code or ZIP code.
@@ -67310,6 +67959,10 @@ func (c *Client) StandardAPIGetLookupInfo(ctx context.Context, reqEditors ...Req
 // several towns), so the response is an array.
 //
 // - Uses 1 lookup.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 func (c *Client) StandardAPILookupCityCountyWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPILookupCityCountyRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -67322,8 +67975,7 @@ func (c *Client) StandardAPILookupCityCountyWithBody(ctx context.Context, conten
 	return c.Client.Do(req)
 }
 
-// StandardAPILookupCityCounty performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPILookupCityCounty Look up cities and counties for a postal code
 //
 // Looks up city, county, and other location metadata for a given US or
 // Canadian postal code or ZIP code.
@@ -67332,6 +67984,10 @@ func (c *Client) StandardAPILookupCityCountyWithBody(ctx context.Context, conten
 // several towns), so the response is an array.
 //
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 func (c *Client) StandardAPILookupCityCounty(ctx context.Context, body StandardAPILookupCityCountyJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPILookupCityCountyRequest(c.Server, body)
 	if err != nil {
@@ -67344,7 +68000,7 @@ func (c *Client) StandardAPILookupCityCounty(ctx context.Context, body StandardA
 	return c.Client.Do(req)
 }
 
-// StandardAPIGetCompletionPreviews performs a GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId) request.
+// StandardAPIGetCompletionPreviews Get address autocomplete previews
 //
 // Returns address completion previews for a partial street address, suitable
 // for populating an autocomplete dropdown without consuming a lookup per keystroke.
@@ -67355,6 +68011,8 @@ func (c *Client) StandardAPILookupCityCounty(ctx context.Context, body StandardA
 //
 // - Does not consume a lookup.
 // - Use `POST /completions` to resolve a full address once the user selects a result.
+//
+// Corresponds with GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId).
 func (c *Client) StandardAPIGetCompletionPreviews(ctx context.Context, params *StandardAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIGetCompletionPreviewsRequest(c.Server, params)
 	if err != nil {
@@ -67367,8 +68025,7 @@ func (c *Client) StandardAPIGetCompletionPreviews(ctx context.Context, params *S
 	return c.Client.Do(req)
 }
 
-// StandardAPICompleteWithBody performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPICompleteWithBody Complete a partial address into full addresses
 //
 // Resolves a partial street address into a list of full address candidates,
 // optionally selecting a specific candidate by index and verifying it.
@@ -67383,6 +68040,10 @@ func (c *Client) StandardAPIGetCompletionPreviews(ctx context.Context, params *S
 // through the USPS/Canada Post verifier and returns a `StandardVerifiedAddress`.
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding a result).
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 func (c *Client) StandardAPICompleteWithBody(ctx context.Context, params *StandardAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPICompleteRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67395,8 +68056,7 @@ func (c *Client) StandardAPICompleteWithBody(ctx context.Context, params *Standa
 	return c.Client.Do(req)
 }
 
-// StandardAPIComplete performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPIComplete Complete a partial address into full addresses
 //
 // Resolves a partial street address into a list of full address candidates,
 // optionally selecting a specific candidate by index and verifying it.
@@ -67411,6 +68071,10 @@ func (c *Client) StandardAPICompleteWithBody(ctx context.Context, params *Standa
 // through the USPS/Canada Post verifier and returns a `StandardVerifiedAddress`.
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding a result).
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 func (c *Client) StandardAPIComplete(ctx context.Context, params *StandardAPICompleteParams, body StandardAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPICompleteRequest(c.Server, params, body)
 	if err != nil {
@@ -67423,8 +68087,7 @@ func (c *Client) StandardAPIComplete(ctx context.Context, params *StandardAPICom
 	return c.Client.Do(req)
 }
 
-// StandardAPIParseAddressWithBody performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPIParseAddressWithBody Parse a freeform address into components
 //
 // Parses a freeform address string into its individual components
 // (house number, street name, city, state, postal code, etc.).
@@ -67433,6 +68096,10 @@ func (c *Client) StandardAPIComplete(ctx context.Context, params *StandardAPICom
 // running a full verification.
 //
 // - Uses 1 lookup.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 func (c *Client) StandardAPIParseAddressWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIParseAddressRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -67445,8 +68112,7 @@ func (c *Client) StandardAPIParseAddressWithBody(ctx context.Context, contentTyp
 	return c.Client.Do(req)
 }
 
-// StandardAPIParseAddress performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPIParseAddress Parse a freeform address into components
 //
 // Parses a freeform address string into its individual components
 // (house number, street name, city, state, postal code, etc.).
@@ -67455,6 +68121,10 @@ func (c *Client) StandardAPIParseAddressWithBody(ctx context.Context, contentTyp
 // running a full verification.
 //
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 func (c *Client) StandardAPIParseAddress(ctx context.Context, body StandardAPIParseAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIParseAddressRequest(c.Server, body)
 	if err != nil {
@@ -67467,8 +68137,7 @@ func (c *Client) StandardAPIParseAddress(ctx context.Context, body StandardAPIPa
 	return c.Client.Do(req)
 }
 
-// StandardAPISuggestAddressWithBody performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPISuggestAddressWithBody Suggest corrected addresses for an input address
 //
 // Returns up to 3 verified address suggestions for a given input address.
 //
@@ -67479,6 +68148,10 @@ func (c *Client) StandardAPIParseAddress(ctx context.Context, body StandardAPIPa
 // Accepts the same freeform or structured input formats as `POST /verifications`.
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding).
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 func (c *Client) StandardAPISuggestAddressWithBody(ctx context.Context, params *StandardAPISuggestAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPISuggestAddressRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67491,8 +68164,7 @@ func (c *Client) StandardAPISuggestAddressWithBody(ctx context.Context, params *
 	return c.Client.Do(req)
 }
 
-// StandardAPISuggestAddress performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPISuggestAddress Suggest corrected addresses for an input address
 //
 // Returns up to 3 verified address suggestions for a given input address.
 //
@@ -67503,6 +68175,10 @@ func (c *Client) StandardAPISuggestAddressWithBody(ctx context.Context, params *
 // Accepts the same freeform or structured input formats as `POST /verifications`.
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding).
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 func (c *Client) StandardAPISuggestAddress(ctx context.Context, params *StandardAPISuggestAddressParams, body StandardAPISuggestAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPISuggestAddressRequest(c.Server, params, body)
 	if err != nil {
@@ -67515,14 +68191,17 @@ func (c *Client) StandardAPISuggestAddress(ctx context.Context, params *Standard
 	return c.Client.Do(req)
 }
 
-// StandardAPIVerifyAddressWithBody performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPIVerifyAddressWithBody Verify a US or Canadian address
 //
 // 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 // 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
 //
 // - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 // - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 func (c *Client) StandardAPIVerifyAddressWithBody(ctx context.Context, params *StandardAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIVerifyAddressRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67535,14 +68214,17 @@ func (c *Client) StandardAPIVerifyAddressWithBody(ctx context.Context, params *S
 	return c.Client.Do(req)
 }
 
-// StandardAPIVerifyAddress performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPIVerifyAddress Verify a US or Canadian address
 //
 // 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 // 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
 //
 // - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 // - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 func (c *Client) StandardAPIVerifyAddress(ctx context.Context, params *StandardAPIVerifyAddressParams, body StandardAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIVerifyAddressRequest(c.Server, params, body)
 	if err != nil {
@@ -67555,8 +68237,7 @@ func (c *Client) StandardAPIVerifyAddress(ctx context.Context, params *StandardA
 	return c.Client.Do(req)
 }
 
-// StandardAPIVerifyBatchWithBody performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPIVerifyBatchWithBody Verify a batch of US or Canadian addresses
 //
 // Verify a batch of US or Canadian addresses in a single request.
 // Each item is either a freeform string or the structured address fields
@@ -67576,6 +68257,10 @@ func (c *Client) StandardAPIVerifyAddress(ctx context.Context, params *StandardA
 // with `inputID` and `accuracyStatementInclusion` (`include` or
 // `exclude`). Accuracy statements require a live API key and the feature
 // to be enabled for your organization.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
 func (c *Client) StandardAPIVerifyBatchWithBody(ctx context.Context, params *StandardAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIVerifyBatchRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67588,8 +68273,7 @@ func (c *Client) StandardAPIVerifyBatchWithBody(ctx context.Context, params *Sta
 	return c.Client.Do(req)
 }
 
-// StandardAPIVerifyBatch performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPIVerifyBatch Verify a batch of US or Canadian addresses
 //
 // Verify a batch of US or Canadian addresses in a single request.
 // Each item is either a freeform string or the structured address fields
@@ -67609,6 +68293,10 @@ func (c *Client) StandardAPIVerifyBatchWithBody(ctx context.Context, params *Sta
 // with `inputID` and `accuracyStatementInclusion` (`include` or
 // `exclude`). Accuracy statements require a live API key and the feature
 // to be enabled for your organization.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
 func (c *Client) StandardAPIVerifyBatch(ctx context.Context, params *StandardAPIVerifyBatchParams, body StandardAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPIVerifyBatchRequest(c.Server, params, body)
 	if err != nil {
@@ -67621,13 +68309,16 @@ func (c *Client) StandardAPIVerifyBatch(ctx context.Context, params *StandardAPI
 	return c.Client.Do(req)
 }
 
-// StandardAPILookupZipCodesWithBody performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPILookupZipCodesWithBody Look up ZIP codes for a US city and state
 //
 // Looks up all ZIP codes that correspond to a given US city and state.
 //
 // - Currently only supported for US addresses (`countryCode: "US"`).
 // - Uses 1 lookup.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
 func (c *Client) StandardAPILookupZipCodesWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPILookupZipCodesRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -67640,13 +68331,16 @@ func (c *Client) StandardAPILookupZipCodesWithBody(ctx context.Context, contentT
 	return c.Client.Do(req)
 }
 
-// StandardAPILookupZipCodes performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request.
-// Takes a body of the `application/json` content type.
+// StandardAPILookupZipCodes Look up ZIP codes for a US city and state
 //
 // Looks up all ZIP codes that correspond to a given US city and state.
 //
 // - Currently only supported for US addresses (`countryCode: "US"`).
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
 func (c *Client) StandardAPILookupZipCodes(ctx context.Context, body StandardAPILookupZipCodesJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewStandardAPILookupZipCodesRequest(c.Server, body)
 	if err != nil {
@@ -67659,9 +68353,13 @@ func (c *Client) StandardAPILookupZipCodes(ctx context.Context, body StandardAPI
 	return c.Client.Do(req)
 }
 
-// BulkVerificationListLists performs a GET /v1/addver_lists (the `BulkVerificationListLists` operationId) request.
+// BulkVerificationListLists List bulk verification lists
 //
-// Retrieve a list of your bulk verification lists.
+// Retrieve a paginated list of the bulk verification lists you have
+// uploaded. Use `GET /addver_lists/{id}` to fetch a single
+// list and its output CSV.
+//
+// Corresponds with GET /v1/addver_lists (the `BulkVerificationListLists` operationId).
 func (c *Client) BulkVerificationListLists(ctx context.Context, params *BulkVerificationListListsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBulkVerificationListListsRequest(c.Server, params)
 	if err != nil {
@@ -67674,11 +68372,14 @@ func (c *Client) BulkVerificationListLists(ctx context.Context, params *BulkVeri
 	return c.Client.Do(req)
 }
 
-// BulkVerificationUploadListWithBody performs a POST /v1/addver_lists (the `BulkVerificationUploadList` operationId) request,
-// with any type of body and a specified content type.
+// BulkVerificationUploadListWithBody Upload a CSV of addresses for bulk verification
 //
 // Upload a CSV file of addresses to be verified in bulk. Supply a `mappings`
 // object describing which CSV columns correspond to which address fields.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/addver_lists (the `BulkVerificationUploadList` operationId).
 func (c *Client) BulkVerificationUploadListWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBulkVerificationUploadListRequestWithBody(c.Server, contentType, body)
 	if err != nil {
@@ -67691,10 +68392,12 @@ func (c *Client) BulkVerificationUploadListWithBody(ctx context.Context, content
 	return c.Client.Do(req)
 }
 
-// BulkVerificationRetrieveList performs a GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId) request.
+// BulkVerificationRetrieveList Get a bulk verification list
 //
 // Retrieve a single bulk verification list by ID, including its processing
 // status and — once processed — a link to the output CSV.
+//
+// Corresponds with GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId).
 func (c *Client) BulkVerificationRetrieveList(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewBulkVerificationRetrieveListRequest(c.Server, id)
 	if err != nil {
@@ -67707,7 +68410,7 @@ func (c *Client) BulkVerificationRetrieveList(ctx context.Context, id string, re
 	return c.Client.Do(req)
 }
 
-// InternationalAPIGetCompletionPreviews performs a GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId) request.
+// InternationalAPIGetCompletionPreviews Get international address autocomplete previews
 //
 // Returns address completion previews for a partial address string, suitable
 // for populating an autocomplete dropdown.
@@ -67727,6 +68430,8 @@ func (c *Client) BulkVerificationRetrieveList(ctx context.Context, id string, re
 // - Results are biased by the caller's IP address by default; pass
 // `disableIPBiasing=true` to turn this off.
 // - Does not consume a lookup.
+//
+// Corresponds with GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId).
 func (c *Client) InternationalAPIGetCompletionPreviews(ctx context.Context, params *InternationalAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPIGetCompletionPreviewsRequest(c.Server, params)
 	if err != nil {
@@ -67739,8 +68444,7 @@ func (c *Client) InternationalAPIGetCompletionPreviews(ctx context.Context, para
 	return c.Client.Do(req)
 }
 
-// InternationalAPICompleteWithBody performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request,
-// with any type of body and a specified content type.
+// InternationalAPICompleteWithBody Resolve an international address preview into a full address
 //
 // Resolves an address preview `id` (from `GET /completions`) into a full address.
 //
@@ -67750,6 +68454,10 @@ func (c *Client) InternationalAPIGetCompletionPreviews(ctx context.Context, para
 // - Uses 1 lookup per call.
 // - When `verify=true` resolves a US or CA address, the response will be a
 // `VerifiedAddress` instead of an `IntlAddressCompletion`.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 func (c *Client) InternationalAPICompleteWithBody(ctx context.Context, params *InternationalAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPICompleteRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67762,8 +68470,7 @@ func (c *Client) InternationalAPICompleteWithBody(ctx context.Context, params *I
 	return c.Client.Do(req)
 }
 
-// InternationalAPIComplete performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request.
-// Takes a body of the `application/json` content type.
+// InternationalAPIComplete Resolve an international address preview into a full address
 //
 // Resolves an address preview `id` (from `GET /completions`) into a full address.
 //
@@ -67773,6 +68480,10 @@ func (c *Client) InternationalAPICompleteWithBody(ctx context.Context, params *I
 // - Uses 1 lookup per call.
 // - When `verify=true` resolves a US or CA address, the response will be a
 // `VerifiedAddress` instead of an `IntlAddressCompletion`.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 func (c *Client) InternationalAPIComplete(ctx context.Context, params *InternationalAPICompleteParams, body InternationalAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPICompleteRequest(c.Server, params, body)
 	if err != nil {
@@ -67785,8 +68496,7 @@ func (c *Client) InternationalAPIComplete(ctx context.Context, params *Internati
 	return c.Client.Do(req)
 }
 
-// InternationalAPIVerifyAddressWithBody performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request,
-// with any type of body and a specified content type.
+// InternationalAPIVerifyAddressWithBody Verify an international address
 //
 // Verify and standardize an international address. Accepts two input formats:
 //
@@ -67795,6 +68505,10 @@ func (c *Client) InternationalAPIComplete(ctx context.Context, params *Internati
 //
 // - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 // - Uses 1 lookup.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
 func (c *Client) InternationalAPIVerifyAddressWithBody(ctx context.Context, params *InternationalAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPIVerifyAddressRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67807,8 +68521,7 @@ func (c *Client) InternationalAPIVerifyAddressWithBody(ctx context.Context, para
 	return c.Client.Do(req)
 }
 
-// InternationalAPIVerifyAddress performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request.
-// Takes a body of the `application/json` content type.
+// InternationalAPIVerifyAddress Verify an international address
 //
 // Verify and standardize an international address. Accepts two input formats:
 //
@@ -67817,6 +68530,10 @@ func (c *Client) InternationalAPIVerifyAddressWithBody(ctx context.Context, para
 //
 // - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
 func (c *Client) InternationalAPIVerifyAddress(ctx context.Context, params *InternationalAPIVerifyAddressParams, body InternationalAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPIVerifyAddressRequest(c.Server, params, body)
 	if err != nil {
@@ -67829,8 +68546,7 @@ func (c *Client) InternationalAPIVerifyAddress(ctx context.Context, params *Inte
 	return c.Client.Do(req)
 }
 
-// InternationalAPIVerifyBatchWithBody performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request,
-// with any type of body and a specified content type.
+// InternationalAPIVerifyBatchWithBody Verify a batch of international addresses
 //
 // Verify a batch of international addresses in a single request.
 // Each address is either a freeform string or the structured address fields
@@ -67845,6 +68561,10 @@ func (c *Client) InternationalAPIVerifyAddress(ctx context.Context, params *Inte
 // - If you are not subscribed and the batch would exceed your remaining free
 // lookups, the entire batch fails (nothing is verified). Size your batch to
 // the number of lookups you have left.
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
 func (c *Client) InternationalAPIVerifyBatchWithBody(ctx context.Context, params *InternationalAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPIVerifyBatchRequestWithBody(c.Server, params, contentType, body)
 	if err != nil {
@@ -67857,8 +68577,7 @@ func (c *Client) InternationalAPIVerifyBatchWithBody(ctx context.Context, params
 	return c.Client.Do(req)
 }
 
-// InternationalAPIVerifyBatch performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request.
-// Takes a body of the `application/json` content type.
+// InternationalAPIVerifyBatch Verify a batch of international addresses
 //
 // Verify a batch of international addresses in a single request.
 // Each address is either a freeform string or the structured address fields
@@ -67873,6 +68592,10 @@ func (c *Client) InternationalAPIVerifyBatchWithBody(ctx context.Context, params
 // - If you are not subscribed and the batch would exceed your remaining free
 // lookups, the entire batch fails (nothing is verified). Size your batch to
 // the number of lookups you have left.
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
 func (c *Client) InternationalAPIVerifyBatch(ctx context.Context, params *InternationalAPIVerifyBatchParams, body InternationalAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInternationalAPIVerifyBatchRequest(c.Server, params, body)
 	if err != nil {
@@ -76513,7 +77236,9 @@ type ClientWithResponsesInterface interface {
 
 	// BoxesListWithResponse List Boxes
 	//
-	// List all boxes.
+	// Returns a paginated list (`skip`, `limit`) of boxes in the current mode
+	// (test or live), filterable with `search`. Each item is the full box
+	// object. Use `GET /boxes/{id}` to fetch one box by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76566,7 +77291,9 @@ type ClientWithResponsesInterface interface {
 
 	// BoxesDeleteWithResponse Cancel Box
 	//
-	// Cancel a box by ID (cannot be undone).
+	// Cancel a box by ID so it is not printed or mailed. A box can only be
+	// cancelled before it is printed. This cannot be undone. Returns the
+	// cancelled box.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76575,7 +77302,9 @@ type ClientWithResponsesInterface interface {
 
 	// BoxesGetWithResponse Get Box
 	//
-	// Retrieve a box by ID.
+	// Retrieve a single box by ID. Returns the full box object, including its
+	// current `status`. Use this to check progress after creating it, or rely
+	// on webhooks to be notified of status changes.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76650,7 +77379,9 @@ type ClientWithResponsesInterface interface {
 
 	// CampaignsGetWithResponse Get Campaign
 	//
-	// Retrieve a specific campaign by its ID.
+	// Retrieve a single campaign by ID, including its current `status`, its
+	// `mailingList` and the order (letter, postcard, etc.) it sends. Use this
+	// to track a campaign's progress after creating it.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76707,7 +77438,9 @@ type ClientWithResponsesInterface interface {
 
 	// ChequesListWithResponse List Cheques
 	//
-	// Get a list of cheques.
+	// Returns a paginated list (`skip`, `limit`) of cheques in the current mode
+	// (test or live), filterable with `search`. Each item is the full cheque
+	// object. Use `GET /cheques/{id}` to fetch one cheque by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76791,7 +77524,14 @@ type ClientWithResponsesInterface interface {
 
 	// ChequesGetWithResponse Get Cheque
 	//
-	// Retrieve a cheque by ID.
+	// Retrieve a single cheque by ID. Returns the full cheque object, including
+	// its current `status` and a preview `url` once it is rendered. Use this to
+	// check progress after creating it, or rely on webhooks to be notified of
+	// status changes.
+	//
+	// This returns the cheque resource itself. For a customer-facing preview
+	// link use `GET /cheques/{id}/url`, and for the deposit-ready PDF of a
+	// digital-only cheque use `GET /cheques/{id}/with_deposit_ready_pdf`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76836,7 +77576,11 @@ type ClientWithResponsesInterface interface {
 
 	// ChequesGetURLWithResponse Get Cheque Preview
 	//
-	// Retrieve a cheque preview URL.
+	// Retrieve a cheque preview URL: a hosted link to the rendered cheque for
+	// showing to your own customers. Unlike `GET /cheques/{id}`, it returns
+	// only the preview link, not the full cheque. It is not the deposit-ready
+	// PDF used to deposit a digital-only cheque; use
+	// `GET /cheques/{id}/with_deposit_ready_pdf` for that.
 	//
 	// This is only available for customers with our document management addon, which offers
 	// document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -76849,7 +77593,10 @@ type ClientWithResponsesInterface interface {
 
 	// ChequesGetDepositReadyPDFWithResponse Retrieve Cheque Deposit-Ready PDF (Digital Only)
 	//
-	// Retrieve the deposit-ready PDF for a digital-only cheque. The endpoint can only be called by users with 'Admin' role.
+	// Retrieve the deposit-ready PDF for a digital-only cheque: the file you
+	// deposit with your bank. Returns the cheque with a `depositReadyPDFURL`.
+	// This is not the customer-facing preview from `GET /cheques/{id}/url`.
+	// Only users with the 'Admin' role can call it.
 	// In test mode, the preview PDF of the digitalOnly cheque and the deposit-ready PDF are the same.
 	// In live mode, the deposit-ready will have the full account number.
 	//
@@ -76860,7 +77607,9 @@ type ClientWithResponsesInterface interface {
 
 	// ContactsListWithResponse List Contacts
 	//
-	// Get a list of contacts.
+	// Returns a paginated list (`skip`, `limit`) of contacts in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// contact object. Use `GET /contacts/{id}` to fetch one contact by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76904,7 +77653,8 @@ type ClientWithResponsesInterface interface {
 
 	// ContactsGetWithResponse Get Contact
 	//
-	// Retrieve a contact.
+	// Retrieve a single contact by ID. Returns the contact's name, company,
+	// address and its address verification `addressStatus`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76913,7 +77663,10 @@ type ClientWithResponsesInterface interface {
 
 	// CustomEnvelopesListWithResponse List Custom Envelopes
 	//
-	// Gets a list of custom envelopes for the user.
+	// Returns a paginated list (`skip`, `limit`) of custom envelopes in the
+	// current mode (test or live), filterable with `search`. Each item is the
+	// full custom envelope object. Use `GET /custom_envelopes/{id}` to fetch
+	// one custom envelope by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -76958,7 +77711,9 @@ type ClientWithResponsesInterface interface {
 
 	// CustomEnvelopesListOrdersWithResponse List Custom Envelope Orders
 	//
-	// Gets a list of orders for the custom envelope by `id`.
+	// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+	// for the custom envelope with the given `id`. Each item is a custom
+	// envelope order, not a mail order that uses the envelope.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77073,7 +77828,9 @@ type ClientWithResponsesInterface interface {
 
 	// DocumentsListWithResponse List Documents
 	//
-	// Gets a list of documents for the user.
+	// Returns a paginated list (`skip`, `limit`) of documents in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// document object. Use `GET /documents/{id}` to fetch one document by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77110,7 +77867,11 @@ type ClientWithResponsesInterface interface {
 
 	// EventsListWithResponse List Events
 	//
-	// Retrieve a paginated list of Events.
+	// Returns a paginated list (`skip`, `limit`) of events in the current mode
+	// (test or live). Each event records one change, such as an order's status
+	// changing, and holds the changed resource in `data`. These are the same
+	// events delivered to your webhooks, so use this to backfill missed webhook
+	// deliveries.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77119,7 +77880,9 @@ type ClientWithResponsesInterface interface {
 
 	// LettersListWithResponse List Letters
 	//
-	// Get a list of letters.
+	// Returns a paginated list (`skip`, `limit`) of letters in the current mode
+	// (test or live), filterable with `search`. Each item is the full letter
+	// object. Use `GET /letters/{id}` to fetch one letter by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77167,7 +77930,13 @@ type ClientWithResponsesInterface interface {
 
 	// LettersGetWithResponse Get Letter
 	//
-	// Retrieve a letter by ID.
+	// Retrieve a single letter by ID. Returns the full letter object, including
+	// its current `status` and a preview `url` once it is rendered. Use this to
+	// check progress after creating it, or rely on webhooks to be notified of
+	// status changes.
+	//
+	// This returns the letter resource itself. For a customer-facing preview
+	// link only, use `GET /letters/{id}/url`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77212,7 +77981,9 @@ type ClientWithResponsesInterface interface {
 
 	// LettersGetURLWithResponse Get Letter Preview
 	//
-	// Retrieve a letter preview URL.
+	// Retrieve a letter preview URL: a hosted link to the rendered letter for
+	// showing to your own customers. Unlike `GET /letters/{id}`, it returns
+	// only the preview link, not the full letter.
 	//
 	// This is only available for customers with our document management addon, which offers
 	// document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -77273,7 +78044,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListImportsGetWithResponse Get Mailing List Import
 	//
-	// Retrieve a specific mailing list import by its ID.
+	// Retrieve a single mailing list import by ID, including its processing
+	// `status`, `validRowCount` and `invalidRowCount`. Poll this after creating
+	// an import until it finishes processing.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77282,7 +78055,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListImportsUpdateWithBodyWithResponse Update Mailing List Import
 	//
-	// Update an existing mailing list import.
+	// Update the `description` or `metadata` of an existing mailing list
+	// import. The import's file and processing are not affected. Returns the
+	// updated import.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -77291,7 +78066,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListImportsUpdateWithResponse Update Mailing List Import
 	//
-	// Update an existing mailing list import.
+	// Update the `description` or `metadata` of an existing mailing list
+	// import. The import's file and processing are not affected. Returns the
+	// updated import.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -77312,7 +78089,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListsCreateWithBodyWithResponse Create Mailing List
 	//
-	// Create a new mailing list.
+	// Create a new, empty mailing list. Add contacts to it from a mailing list
+	// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+	// list.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -77321,7 +78100,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListsCreateWithResponse Create Mailing List
 	//
-	// Create a new mailing list.
+	// Create a new, empty mailing list. Add contacts to it from a mailing list
+	// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+	// list.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -77342,7 +78123,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListsGetWithResponse Get Mailing List
 	//
-	// Retrieve a specific mailing list by its ID.
+	// Retrieve a single mailing list by ID, including its `status` and any
+	// `errors`. Poll this after starting a job on the list until the job has
+	// finished.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77351,7 +78134,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListsUpdateWithBodyWithResponse Update Mailing List
 	//
-	// Update an existing mailing list.
+	// Update the `description` or `metadata` of an existing mailing list. This
+	// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+	// that. Returns the updated mailing list.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -77360,7 +78145,9 @@ type ClientWithResponsesInterface interface {
 
 	// MailingListsUpdateWithResponse Update Mailing List
 	//
-	// Update an existing mailing list.
+	// Update the `description` or `metadata` of an existing mailing list. This
+	// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+	// that. Returns the updated mailing list.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -77407,7 +78194,11 @@ type ClientWithResponsesInterface interface {
 
 	// PostcardsListWithResponse List Postcards
 	//
-	// Get a list of postcards.
+	// Returns a paginated list (`skip`, `limit`) of postcard records in the
+	// current mode (test or live), filterable with `search`. Each item is the
+	// full postcard object. Use `GET /postcards/{id}` to fetch one postcard by
+	// ID. To show one postcard to your own customers, use
+	// `GET /postcards/{id}/url` instead.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77455,7 +78246,13 @@ type ClientWithResponsesInterface interface {
 
 	// PostcardsGetWithResponse Get Postcard
 	//
-	// Retrieve a postcard by ID.
+	// Retrieve a single postcard by ID. Returns the full postcard object,
+	// including its current `status` and a preview `url` once it is rendered.
+	// Use this to check progress after creating it, or rely on webhooks to be
+	// notified of status changes.
+	//
+	// This returns the postcard resource itself. For a customer-facing preview
+	// link only, use `GET /postcards/{id}/url`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77500,7 +78297,10 @@ type ClientWithResponsesInterface interface {
 
 	// PostcardsGetURLWithResponse Get Postcard Preview
 	//
-	// Retrieve a postcard preview URL.
+	// Retrieve a postcard preview URL: a hosted link to one rendered postcard
+	// for showing to your own customers. Unlike `GET /postcards` and
+	// `GET /postcards/{id}`, it returns only the preview link of a single
+	// postcard, not postcard records.
 	//
 	// This is only available for customers with our document management addon, which offers
 	// document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -77513,7 +78313,9 @@ type ClientWithResponsesInterface interface {
 
 	// ReportsListReportsWithResponse List Saved Reports
 	//
-	// Retrieve a list of saved reports for your organization.
+	// Returns a paginated list (`skip`, `limit`) of the saved reports (stored
+	// SQL queries) in your organization. Use `GET /reports/{id}` for one
+	// report, and its samples or exports endpoints to run it.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77600,7 +78402,9 @@ type ClientWithResponsesInterface interface {
 
 	// ReportsGetReportWithResponse Retrieve Saved Report
 	//
-	// Retrieve the details of a specific saved report by its ID.
+	// Retrieve a single saved report by ID, including its SQL query. This does
+	// not run the query; use the report's samples or exports endpoints for
+	// results.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77700,7 +78504,10 @@ type ClientWithResponsesInterface interface {
 
 	// ReturnEnvelopesListWithResponse List Return Envelopes
 	//
-	// Gets a list of return envelopes for the user.
+	// Returns a paginated list (`skip`, `limit`) of return envelopes in the
+	// current mode (test or live), filterable with `search`. Each item is the
+	// full return envelope object. Use `GET /return_envelopes/{id}` to fetch
+	// one return envelope by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77741,7 +78548,9 @@ type ClientWithResponsesInterface interface {
 
 	// ReturnEnvelopesListOrdersWithResponse List Return Envelope Orders
 	//
-	// Gets a list of orders for the return envelope by `id`.
+	// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+	// for the return envelope with the given `id`. Each item is a return
+	// envelope order, not a mail order that includes the envelope.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77804,7 +78613,10 @@ type ClientWithResponsesInterface interface {
 
 	// SelfMailersListWithResponse List Self Mailers
 	//
-	// Get a list of self-mailers.
+	// Returns a paginated list (`skip`, `limit`) of self-mailers in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// self-mailer object. Use `GET /self_mailers/{id}` to fetch one self-mailer
+	// by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77852,7 +78664,10 @@ type ClientWithResponsesInterface interface {
 
 	// SelfMailersGetWithResponse Get Self Mailer
 	//
-	// Retrieve a self-mailer by ID.
+	// Retrieve a single self-mailer by ID. Returns the full self-mailer object,
+	// including its current `status` and a preview `url` once it is rendered.
+	// Use this to check progress after creating it, or rely on webhooks to be
+	// notified of status changes.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77888,7 +78703,9 @@ type ClientWithResponsesInterface interface {
 
 	// SnapPacksListWithResponse List Snap Packs
 	//
-	// Get a list of snap packs.
+	// Returns a paginated list (`skip`, `limit`) of snap packs in the current
+	// mode (test or live), filterable with `search`. Each item is the full snap
+	// pack object. Use `GET /snap_packs/{id}` to fetch one snap pack by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77946,7 +78763,10 @@ type ClientWithResponsesInterface interface {
 
 	// SnapPacksGetWithResponse Get Snap Pack
 	//
-	// Retrieve a snap pack by ID.
+	// Retrieve a single snap pack by ID. Returns the full snap pack object,
+	// including its current `status` and a preview `url` once it is rendered.
+	// Use this to check progress after creating it, or rely on webhooks to be
+	// notified of status changes.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77968,6 +78788,11 @@ type ClientWithResponsesInterface interface {
 	SnapPacksProgressWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*SnapPacksProgressResponse, error)
 
 	// SubOrganizationsListWithResponse List sub-organizations.
+	//
+	// Returns a paginated list (`skip`, `limit`) of your organization's
+	// sub-organizations, newest first. Sub-organizations must be enabled for
+	// your organization. Only a structured (JSON) `search` filters the results;
+	// plain-text `search` is ignored.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -77998,12 +78823,20 @@ type ClientWithResponsesInterface interface {
 
 	// SubOrganizationsGetWithResponse Get a sub-organization.
 	//
+	// Retrieve a single sub-organization by ID. Sub-organizations must be
+	// enabled for your organization.
+	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /print-mail/v1/sub_organizations/{id} (the `SubOrganizationsGet` operationId).
 	SubOrganizationsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*SubOrganizationsGetResponse, error)
 
 	// SubOrganizationsListUsersWithResponse List users for a sub-organization.
+	//
+	// Returns a paginated list (`skip`, `limit`) of the users of the
+	// sub-organization with the given `id`, newest first. API keys are not
+	// included. Only a structured (JSON) `search` filters the results;
+	// plain-text `search` is ignored.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78076,7 +78909,9 @@ type ClientWithResponsesInterface interface {
 
 	// TargetedListBuildsGetWithResponse Get Targeted List Build
 	//
-	// Retrieve a specific targeted list build by its ID.
+	// Retrieve a single targeted list build by ID, including its `status`,
+	// `quote` and `buildProgressPercent`. Poll this after creating a build
+	// until it is ready to confirm.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78121,7 +78956,8 @@ type ClientWithResponsesInterface interface {
 
 	// TemplateEditorSessionsListWithResponse List Sessions
 	//
-	// Retrieve a paginated list of Template Editor Sessions.
+	// Returns a paginated list (`skip`, `limit`) of the template editor
+	// sessions you have created.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78130,7 +78966,10 @@ type ClientWithResponsesInterface interface {
 
 	// TemplateEditorSessionsCreateWithBodyWithResponse Create Session
 	//
-	// Create a Template Editor Session.
+	// Create a Template Editor Session for an existing template. Returns the
+	// session with a `url` you can embed in an `iframe` or redirect your user to
+	// so they can edit that template in PostGrid's editor. The session expires
+	// after 24 hours. Saving in the editor overwrites the template's content.
 	//
 	// Note that if no `backURL` is supplied, PostGrid removes the Back button
 	// from the editor page. This is ideal for when you `iframe` the editor.
@@ -78142,7 +78981,10 @@ type ClientWithResponsesInterface interface {
 
 	// TemplateEditorSessionsCreateWithResponse Create Session
 	//
-	// Create a Template Editor Session.
+	// Create a Template Editor Session for an existing template. Returns the
+	// session with a `url` you can embed in an `iframe` or redirect your user to
+	// so they can edit that template in PostGrid's editor. The session expires
+	// after 24 hours. Saving in the editor overwrites the template's content.
 	//
 	// Note that if no `backURL` is supplied, PostGrid removes the Back button
 	// from the editor page. This is ideal for when you `iframe` the editor.
@@ -78154,7 +78996,8 @@ type ClientWithResponsesInterface interface {
 
 	// TemplateEditorSessionsDeleteWithResponse Delete Session
 	//
-	// Delete a Template Editor Session by ID.
+	// Delete a template editor session by ID. This does not delete the template
+	// it edits.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78163,7 +79006,9 @@ type ClientWithResponsesInterface interface {
 
 	// TemplatesListWithResponse List Templates
 	//
-	// Get a list of templates.
+	// Returns a paginated list (`skip`, `limit`) of templates in the current
+	// mode (test or live), filterable with `search`. Each item is the full
+	// template object. Use `GET /templates/{id}` to fetch one template by ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78199,7 +79044,8 @@ type ClientWithResponsesInterface interface {
 
 	// TemplatesGetWithResponse Get Template
 	//
-	// Retrieve a template by ID.
+	// Retrieve a single template by ID, including its `html`. Use this to check
+	// a template's content before using it in an order.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78208,7 +79054,8 @@ type ClientWithResponsesInterface interface {
 
 	// TemplatesUpdateWithBodyWithResponse Update Template
 	//
-	// Update a template by ID.
+	// Update a template's `html`, `description` or `metadata`. Returns the
+	// updated template.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78217,7 +79064,8 @@ type ClientWithResponsesInterface interface {
 
 	// TemplatesUpdateWithResponse Update Template
 	//
-	// Update a template by ID.
+	// Update a template's `html`, `description` or `metadata`. Returns the
+	// updated template.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78284,7 +79132,9 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersListWithResponse List Trackers
 	//
-	// Retrieve a paginated list of Trackers.
+	// Returns a paginated list (`skip`, `limit`) of trackers with their
+	// `visitCount` and `uniqueVisitCount`. Use `GET /trackers/{id}/visits` for
+	// individual visits.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78293,7 +79143,9 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersCreateWithBodyWithResponse Create Tracker
 	//
-	// Create a Tracker.
+	// Create a tracker: a personalized URL (PURL) or QR code you can print on
+	// mail to count visits. Visitors are sent to the tracker's
+	// `redirectURLTemplate`. Returns the created tracker.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78302,7 +79154,9 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersCreateWithResponse Create Tracker
 	//
-	// Create a Tracker.
+	// Create a tracker: a personalized URL (PURL) or QR code you can print on
+	// mail to count visits. Visitors are sent to the tracker's
+	// `redirectURLTemplate`. Returns the created tracker.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78320,7 +79174,8 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersGetWithResponse Get Tracker
 	//
-	// Retrieve a Tracker by ID.
+	// Retrieve a single tracker by ID, including its `redirectURLTemplate`,
+	// `visitCount` and `uniqueVisitCount`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78329,7 +79184,9 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersUpdateWithBodyWithResponse Update Tracker
 	//
-	// Update a Tracker by ID.
+	// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+	// `description` or `metadata`. Visits recorded so far are kept. Returns the
+	// updated tracker.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78338,7 +79195,9 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersUpdateWithResponse Update Tracker
 	//
-	// Update a Tracker by ID.
+	// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+	// `description` or `metadata`. Visits recorded so far are kept. Returns the
+	// updated tracker.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78347,7 +79206,9 @@ type ClientWithResponsesInterface interface {
 
 	// TrackersListVisitsWithResponse List Tracker Visits
 	//
-	// Retrieve a paginated list of visits for a Tracker.
+	// Returns a paginated list (`skip`, `limit`) of the individual visits
+	// recorded for a tracker. Each visit includes the `orderID` it came from
+	// and the visitor's `device`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78394,6 +79255,9 @@ type ClientWithResponsesInterface interface {
 
 	// VirtualMailboxesRetrieveWithResponse Retrieve Virtual Mailbox
 	//
+	// Retrieve a single virtual mailbox by ID, including its status. A live
+	// mailbox can't receive mail until our team has assigned and activated it.
+	//
 	// Returns a wrapper object for the known response body format(s).
 	//
 	// Corresponds with GET /print-mail/v1/virtual_mailboxes/{id} (the `VirtualMailboxesRetrieve` operationId).
@@ -78401,7 +79265,8 @@ type ClientWithResponsesInterface interface {
 
 	// VirtualMailboxesRetrieveAddressWithResponse Retrieve Physical Address
 	//
-	// Retrieves the physical address of the virtual mailbox.
+	// Retrieve the physical mailing address of a virtual mailbox: the address
+	// to give senders so their mail arrives in this mailbox.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78410,7 +79275,9 @@ type ClientWithResponsesInterface interface {
 
 	// VirtualMailboxesListItemsWithResponse List Virtual Mailbox Items
 	//
-	// Lists items for a virtual mailbox.
+	// Returns a paginated list (`skip`, `limit`) of the mail items received by
+	// a virtual mailbox. Use `GET /virtual_mailboxes/{id}/items/{itemID}` for
+	// one item.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78439,7 +79306,8 @@ type ClientWithResponsesInterface interface {
 
 	// VirtualMailboxesRetrieveItemWithResponse Retrieve Virtual Mailbox Item
 	//
-	// Retrieves a single item for a virtual mailbox.
+	// Retrieve a single mail item received by a virtual mailbox, by the mailbox
+	// ID and the item ID.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78448,7 +79316,8 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksListWithResponse List Webhooks
 	//
-	// Retrieve a paginated list of Webhooks.
+	// Returns a paginated list (`skip`, `limit`) of webhooks in the current
+	// mode (test or live).
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78457,7 +79326,8 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksCreateWithBodyWithResponse Create Webhook
 	//
-	// Create a Webhook.
+	// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+	// event of the types in `enabledEvents`. Returns the created webhook.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78466,7 +79336,8 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksCreateWithResponse Create Webhook
 	//
-	// Create a Webhook.
+	// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+	// event of the types in `enabledEvents`. Returns the created webhook.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78484,7 +79355,7 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksGetWithResponse Get Webhook
 	//
-	// Retrieve a Webhook by ID.
+	// Retrieve a single webhook by ID, including its `url` and `enabledEvents`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78493,7 +79364,8 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksUpdateWithBodyWithResponse Update Webhook
 	//
-	// Update a Webhook by ID.
+	// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+	// `enabled` flag. Returns the updated webhook.
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78502,7 +79374,8 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksUpdateWithResponse Update Webhook
 	//
-	// Update a Webhook by ID.
+	// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+	// `enabled` flag. Returns the updated webhook.
 	//
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
@@ -78511,7 +79384,9 @@ type ClientWithResponsesInterface interface {
 
 	// WebhooksListInvocationsWithResponse List Webhook Invocations
 	//
-	// Retrieve a paginated list of invocations for a Webhook.
+	// Returns a paginated list (`skip`, `limit`) of the deliveries
+	// (invocations) PostGrid has made to a webhook, with the HTTP `statusCode`
+	// your endpoint returned. Use this to debug failed deliveries.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78555,7 +79430,9 @@ type ClientWithResponsesInterface interface {
 
 	// AccuracyStatementsGetWithResponse Get Accuracy Statement
 	//
-	// Retrieve a specific accuracy statement by its ID.
+	// Retrieve a specific accuracy statement by its ID. Use this to poll a
+	// statement's `status` after generating it, and to get the `file` URL once
+	// it is `generated`.
 	//
 	// Returns a wrapper object for the known response body format(s).
 	//
@@ -78575,7 +79452,7 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /v1/accuracy_statements/{id}/generate (the `AccuracyStatementsGenerate` operationId).
 	AccuracyStatementsGenerateWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*AccuracyStatementsGenerateResponse, error)
 
-	// StandardAPIGetLookupInfoWithResponse performs a GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId) request.
+	// StandardAPIGetLookupInfoWithResponse Get lookup usage and plan information
 	//
 	// Returns your organization's current lookup usage and plan information.
 	// Useful for checking how many lookups you have consumed and whether you
@@ -78583,10 +79460,11 @@ type ClientWithResponsesInterface interface {
 	// limit will fail — use this endpoint to check your remaining lookups.
 	//
 	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId).
 	StandardAPIGetLookupInfoWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*StandardAPIGetLookupInfoResponse, error)
 
-	// StandardAPILookupCityCountyWithBodyWithResponse performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPILookupCityCountyWithBodyWithResponse Look up cities and counties for a postal code
 	//
 	// Looks up city, county, and other location metadata for a given US or
 	// Canadian postal code or ZIP code.
@@ -78596,11 +79474,12 @@ type ClientWithResponsesInterface interface {
 	//
 	// - Uses 1 lookup.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 	StandardAPILookupCityCountyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPILookupCityCountyResponse, error)
 
-	// StandardAPILookupCityCountyWithResponse performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// StandardAPILookupCityCountyWithResponse Look up cities and counties for a postal code
 	//
 	// Looks up city, county, and other location metadata for a given US or
 	// Canadian postal code or ZIP code.
@@ -78609,9 +79488,13 @@ type ClientWithResponsesInterface interface {
 	// several towns), so the response is an array.
 	//
 	// - Uses 1 lookup.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 	StandardAPILookupCityCountyWithResponse(ctx context.Context, body StandardAPILookupCityCountyJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPILookupCityCountyResponse, error)
 
-	// StandardAPIGetCompletionPreviewsWithResponse performs a GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId) request.
+	// StandardAPIGetCompletionPreviewsWithResponse Get address autocomplete previews
 	//
 	// Returns address completion previews for a partial street address, suitable
 	// for populating an autocomplete dropdown without consuming a lookup per keystroke.
@@ -78624,10 +79507,11 @@ type ClientWithResponsesInterface interface {
 	// - Use `POST /completions` to resolve a full address once the user selects a result.
 	//
 	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId).
 	StandardAPIGetCompletionPreviewsWithResponse(ctx context.Context, params *StandardAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*StandardAPIGetCompletionPreviewsResponse, error)
 
-	// StandardAPICompleteWithBodyWithResponse performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPICompleteWithBodyWithResponse Complete a partial address into full addresses
 	//
 	// Resolves a partial street address into a list of full address candidates,
 	// optionally selecting a specific candidate by index and verifying it.
@@ -78643,11 +79527,12 @@ type ClientWithResponsesInterface interface {
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding a result).
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 	StandardAPICompleteWithBodyWithResponse(ctx context.Context, params *StandardAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPICompleteResponse, error)
 
-	// StandardAPICompleteWithResponse performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// StandardAPICompleteWithResponse Complete a partial address into full addresses
 	//
 	// Resolves a partial street address into a list of full address candidates,
 	// optionally selecting a specific candidate by index and verifying it.
@@ -78662,10 +79547,13 @@ type ClientWithResponsesInterface interface {
 	// through the USPS/Canada Post verifier and returns a `StandardVerifiedAddress`.
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding a result).
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 	StandardAPICompleteWithResponse(ctx context.Context, params *StandardAPICompleteParams, body StandardAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPICompleteResponse, error)
 
-	// StandardAPIParseAddressWithBodyWithResponse performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPIParseAddressWithBodyWithResponse Parse a freeform address into components
 	//
 	// Parses a freeform address string into its individual components
 	// (house number, street name, city, state, postal code, etc.).
@@ -78675,11 +79563,12 @@ type ClientWithResponsesInterface interface {
 	//
 	// - Uses 1 lookup.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 	StandardAPIParseAddressWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPIParseAddressResponse, error)
 
-	// StandardAPIParseAddressWithResponse performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// StandardAPIParseAddressWithResponse Parse a freeform address into components
 	//
 	// Parses a freeform address string into its individual components
 	// (house number, street name, city, state, postal code, etc.).
@@ -78688,10 +79577,13 @@ type ClientWithResponsesInterface interface {
 	// running a full verification.
 	//
 	// - Uses 1 lookup.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 	StandardAPIParseAddressWithResponse(ctx context.Context, body StandardAPIParseAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIParseAddressResponse, error)
 
-	// StandardAPISuggestAddressWithBodyWithResponse performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPISuggestAddressWithBodyWithResponse Suggest corrected addresses for an input address
 	//
 	// Returns up to 3 verified address suggestions for a given input address.
 	//
@@ -78703,11 +79595,12 @@ type ClientWithResponsesInterface interface {
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding).
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 	StandardAPISuggestAddressWithBodyWithResponse(ctx context.Context, params *StandardAPISuggestAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPISuggestAddressResponse, error)
 
-	// StandardAPISuggestAddressWithResponse performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// StandardAPISuggestAddressWithResponse Suggest corrected addresses for an input address
 	//
 	// Returns up to 3 verified address suggestions for a given input address.
 	//
@@ -78718,10 +79611,13 @@ type ClientWithResponsesInterface interface {
 	// Accepts the same freeform or structured input formats as `POST /verifications`.
 	//
 	// - Uses 1 lookup per call (plus 1 more if geocoding).
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 	StandardAPISuggestAddressWithResponse(ctx context.Context, params *StandardAPISuggestAddressParams, body StandardAPISuggestAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPISuggestAddressResponse, error)
 
-	// StandardAPIVerifyAddressWithBodyWithResponse performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPIVerifyAddressWithBodyWithResponse Verify a US or Canadian address
 	//
 	// 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 	// 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
@@ -78729,21 +79625,25 @@ type ClientWithResponsesInterface interface {
 	// - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 	// - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 	StandardAPIVerifyAddressWithBodyWithResponse(ctx context.Context, params *StandardAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPIVerifyAddressResponse, error)
 
-	// StandardAPIVerifyAddressWithResponse performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// StandardAPIVerifyAddressWithResponse Verify a US or Canadian address
 	//
 	// 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 	// 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
 	//
 	// - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 	// - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 	StandardAPIVerifyAddressWithResponse(ctx context.Context, params *StandardAPIVerifyAddressParams, body StandardAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIVerifyAddressResponse, error)
 
-	// StandardAPIVerifyBatchWithBodyWithResponse performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request,
-	// with any type of body and a specified content type.
+	// StandardAPIVerifyBatchWithBodyWithResponse Verify a batch of US or Canadian addresses
 	//
 	// Verify a batch of US or Canadian addresses in a single request.
 	// Each item is either a freeform string or the structured address fields
@@ -78764,11 +79664,12 @@ type ClientWithResponsesInterface interface {
 	// `exclude`). Accuracy statements require a live API key and the feature
 	// to be enabled for your organization.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
 	StandardAPIVerifyBatchWithBodyWithResponse(ctx context.Context, params *StandardAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPIVerifyBatchResponse, error)
 
-	// StandardAPIVerifyBatchWithResponse performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// StandardAPIVerifyBatchWithResponse Verify a batch of US or Canadian addresses
 	//
 	// Verify a batch of US or Canadian addresses in a single request.
 	// Each item is either a freeform string or the structured address fields
@@ -78788,53 +79689,68 @@ type ClientWithResponsesInterface interface {
 	// with `inputID` and `accuracyStatementInclusion` (`include` or
 	// `exclude`). Accuracy statements require a live API key and the feature
 	// to be enabled for your organization.
-	StandardAPIVerifyBatchWithResponse(ctx context.Context, params *StandardAPIVerifyBatchParams, body StandardAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIVerifyBatchResponse, error)
-
-	// StandardAPILookupZipCodesWithBodyWithResponse performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request,
-	// with any type of body and a specified content type.
 	//
-	// Looks up all ZIP codes that correspond to a given US city and state.
-	//
-	// - Currently only supported for US addresses (`countryCode: "US"`).
-	// - Uses 1 lookup.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	StandardAPILookupZipCodesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPILookupZipCodesResponse, error)
-
-	// StandardAPILookupZipCodesWithResponse performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request.
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
+	// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
+	StandardAPIVerifyBatchWithResponse(ctx context.Context, params *StandardAPIVerifyBatchParams, body StandardAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIVerifyBatchResponse, error)
+
+	// StandardAPILookupZipCodesWithBodyWithResponse Look up ZIP codes for a US city and state
+	//
 	// Looks up all ZIP codes that correspond to a given US city and state.
 	//
 	// - Currently only supported for US addresses (`countryCode: "US"`).
 	// - Uses 1 lookup.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
+	StandardAPILookupZipCodesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPILookupZipCodesResponse, error)
+
+	// StandardAPILookupZipCodesWithResponse Look up ZIP codes for a US city and state
+	//
+	// Looks up all ZIP codes that correspond to a given US city and state.
+	//
+	// - Currently only supported for US addresses (`countryCode: "US"`).
+	// - Uses 1 lookup.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
 	StandardAPILookupZipCodesWithResponse(ctx context.Context, body StandardAPILookupZipCodesJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPILookupZipCodesResponse, error)
 
-	// BulkVerificationListListsWithResponse performs a GET /v1/addver_lists (the `BulkVerificationListLists` operationId) request.
+	// BulkVerificationListListsWithResponse List bulk verification lists
 	//
-	// Retrieve a list of your bulk verification lists.
+	// Retrieve a paginated list of the bulk verification lists you have
+	// uploaded. Use `GET /addver_lists/{id}` to fetch a single
+	// list and its output CSV.
 	//
 	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/addver_lists (the `BulkVerificationListLists` operationId).
 	BulkVerificationListListsWithResponse(ctx context.Context, params *BulkVerificationListListsParams, reqEditors ...RequestEditorFn) (*BulkVerificationListListsResponse, error)
 
-	// BulkVerificationUploadListWithBodyWithResponse performs a POST /v1/addver_lists (the `BulkVerificationUploadList` operationId) request,
-	// with any type of body and a specified content type.
+	// BulkVerificationUploadListWithBodyWithResponse Upload a CSV of addresses for bulk verification
 	//
 	// Upload a CSV file of addresses to be verified in bulk. Supply a `mappings`
 	// object describing which CSV columns correspond to which address fields.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/addver_lists (the `BulkVerificationUploadList` operationId).
 	BulkVerificationUploadListWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BulkVerificationUploadListResponse, error)
 
-	// BulkVerificationRetrieveListWithResponse performs a GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId) request.
+	// BulkVerificationRetrieveListWithResponse Get a bulk verification list
 	//
 	// Retrieve a single bulk verification list by ID, including its processing
 	// status and — once processed — a link to the output CSV.
 	//
 	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId).
 	BulkVerificationRetrieveListWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*BulkVerificationRetrieveListResponse, error)
 
-	// InternationalAPIGetCompletionPreviewsWithResponse performs a GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId) request.
+	// InternationalAPIGetCompletionPreviewsWithResponse Get international address autocomplete previews
 	//
 	// Returns address completion previews for a partial address string, suitable
 	// for populating an autocomplete dropdown.
@@ -78856,10 +79772,11 @@ type ClientWithResponsesInterface interface {
 	// - Does not consume a lookup.
 	//
 	// Returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId).
 	InternationalAPIGetCompletionPreviewsWithResponse(ctx context.Context, params *InternationalAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*InternationalAPIGetCompletionPreviewsResponse, error)
 
-	// InternationalAPICompleteWithBodyWithResponse performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request,
-	// with any type of body and a specified content type.
+	// InternationalAPICompleteWithBodyWithResponse Resolve an international address preview into a full address
 	//
 	// Resolves an address preview `id` (from `GET /completions`) into a full address.
 	//
@@ -78870,11 +79787,12 @@ type ClientWithResponsesInterface interface {
 	// - When `verify=true` resolves a US or CA address, the response will be a
 	// `VerifiedAddress` instead of an `IntlAddressCompletion`.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 	InternationalAPICompleteWithBodyWithResponse(ctx context.Context, params *InternationalAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPICompleteResponse, error)
 
-	// InternationalAPICompleteWithResponse performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// InternationalAPICompleteWithResponse Resolve an international address preview into a full address
 	//
 	// Resolves an address preview `id` (from `GET /completions`) into a full address.
 	//
@@ -78884,10 +79802,13 @@ type ClientWithResponsesInterface interface {
 	// - Uses 1 lookup per call.
 	// - When `verify=true` resolves a US or CA address, the response will be a
 	// `VerifiedAddress` instead of an `IntlAddressCompletion`.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 	InternationalAPICompleteWithResponse(ctx context.Context, params *InternationalAPICompleteParams, body InternationalAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPICompleteResponse, error)
 
-	// InternationalAPIVerifyAddressWithBodyWithResponse performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request,
-	// with any type of body and a specified content type.
+	// InternationalAPIVerifyAddressWithBodyWithResponse Verify an international address
 	//
 	// Verify and standardize an international address. Accepts two input formats:
 	//
@@ -78897,11 +79818,12 @@ type ClientWithResponsesInterface interface {
 	// - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 	// - Uses 1 lookup.
 	//
-	// Returns a wrapper object for the known response body format(s).
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
 	InternationalAPIVerifyAddressWithBodyWithResponse(ctx context.Context, params *InternationalAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyAddressResponse, error)
 
-	// InternationalAPIVerifyAddressWithResponse performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request.
-	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	// InternationalAPIVerifyAddressWithResponse Verify an international address
 	//
 	// Verify and standardize an international address. Accepts two input formats:
 	//
@@ -78910,31 +79832,14 @@ type ClientWithResponsesInterface interface {
 	//
 	// - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 	// - Uses 1 lookup.
-	InternationalAPIVerifyAddressWithResponse(ctx context.Context, params *InternationalAPIVerifyAddressParams, body InternationalAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyAddressResponse, error)
-
-	// InternationalAPIVerifyBatchWithBodyWithResponse performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request,
-	// with any type of body and a specified content type.
 	//
-	// Verify a batch of international addresses in a single request.
-	// Each address is either a freeform string or the structured address fields
-	// themselves.
-	//
-	// - Accepts up to 2,000 addresses per request.
-	// - Uses 1 lookup per address.
-	// - Requires a secret API key.
-	// - Returns results in the same order as the input addresses.
-	// - If an individual address fails, its result will contain an `error` field
-	// rather than a `verifiedAddress`.
-	// - If you are not subscribed and the batch would exceed your remaining free
-	// lookups, the entire batch fails (nothing is verified). Size your batch to
-	// the number of lookups you have left.
-	//
-	// Returns a wrapper object for the known response body format(s).
-	InternationalAPIVerifyBatchWithBodyWithResponse(ctx context.Context, params *InternationalAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyBatchResponse, error)
-
-	// InternationalAPIVerifyBatchWithResponse performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request.
 	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 	//
+	// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
+	InternationalAPIVerifyAddressWithResponse(ctx context.Context, params *InternationalAPIVerifyAddressParams, body InternationalAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyAddressResponse, error)
+
+	// InternationalAPIVerifyBatchWithBodyWithResponse Verify a batch of international addresses
+	//
 	// Verify a batch of international addresses in a single request.
 	// Each address is either a freeform string or the structured address fields
 	// themselves.
@@ -78948,6 +79853,31 @@ type ClientWithResponsesInterface interface {
 	// - If you are not subscribed and the batch would exceed your remaining free
 	// lookups, the entire batch fails (nothing is verified). Size your batch to
 	// the number of lookups you have left.
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
+	InternationalAPIVerifyBatchWithBodyWithResponse(ctx context.Context, params *InternationalAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyBatchResponse, error)
+
+	// InternationalAPIVerifyBatchWithResponse Verify a batch of international addresses
+	//
+	// Verify a batch of international addresses in a single request.
+	// Each address is either a freeform string or the structured address fields
+	// themselves.
+	//
+	// - Accepts up to 2,000 addresses per request.
+	// - Uses 1 lookup per address.
+	// - Requires a secret API key.
+	// - Returns results in the same order as the input addresses.
+	// - If an individual address fails, its result will contain an `error` field
+	// rather than a `verifiedAddress`.
+	// - If you are not subscribed and the batch would exceed your remaining free
+	// lookups, the entire batch fails (nothing is verified). Size your batch to
+	// the number of lookups you have left.
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
 	InternationalAPIVerifyBatchWithResponse(ctx context.Context, params *InternationalAPIVerifyBatchParams, body InternationalAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyBatchResponse, error)
 }
 
@@ -104649,7 +105579,9 @@ func (c *ClientWithResponses) BankAccountsGetWithResponse(ctx context.Context, i
 
 // BoxesListWithResponse List Boxes
 //
-// List all boxes.
+// Returns a paginated list (`skip`, `limit`) of boxes in the current mode
+// (test or live), filterable with `search`. Each item is the full box
+// object. Use `GET /boxes/{id}` to fetch one box by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -104720,7 +105652,9 @@ func (c *ClientWithResponses) BoxesCreateWithResponse(ctx context.Context, body 
 
 // BoxesDeleteWithResponse Cancel Box
 //
-// Cancel a box by ID (cannot be undone).
+// Cancel a box by ID so it is not printed or mailed. A box can only be
+// cancelled before it is printed. This cannot be undone. Returns the
+// cancelled box.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -104735,7 +105669,9 @@ func (c *ClientWithResponses) BoxesDeleteWithResponse(ctx context.Context, id st
 
 // BoxesGetWithResponse Get Box
 //
-// Retrieve a box by ID.
+// Retrieve a single box by ID. Returns the full box object, including its
+// current `status`. Use this to check progress after creating it, or rely
+// on webhooks to be notified of status changes.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -104846,7 +105782,9 @@ func (c *ClientWithResponses) CampaignsDeleteWithResponse(ctx context.Context, i
 
 // CampaignsGetWithResponse Get Campaign
 //
-// Retrieve a specific campaign by its ID.
+// Retrieve a single campaign by ID, including its current `status`, its
+// `mailingList` and the order (letter, postcard, etc.) it sends. Use this
+// to track a campaign's progress after creating it.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -104933,7 +105871,9 @@ func (c *ClientWithResponses) CampaignsSendWithResponse(ctx context.Context, id 
 
 // ChequesListWithResponse List Cheques
 //
-// Get a list of cheques.
+// Returns a paginated list (`skip`, `limit`) of cheques in the current mode
+// (test or live), filterable with `search`. Each item is the full cheque
+// object. Use `GET /cheques/{id}` to fetch one cheque by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105043,7 +105983,14 @@ func (c *ClientWithResponses) ChequesDeleteWithResponse(ctx context.Context, id 
 
 // ChequesGetWithResponse Get Cheque
 //
-// Retrieve a cheque by ID.
+// Retrieve a single cheque by ID. Returns the full cheque object, including
+// its current `status` and a preview `url` once it is rendered. Use this to
+// check progress after creating it, or rely on webhooks to be notified of
+// status changes.
+//
+// This returns the cheque resource itself. For a customer-facing preview
+// link use `GET /cheques/{id}/url`, and for the deposit-ready PDF of a
+// digital-only cheque use `GET /cheques/{id}/with_deposit_ready_pdf`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105112,7 +106059,11 @@ func (c *ClientWithResponses) ChequesProgressWithResponse(ctx context.Context, i
 
 // ChequesGetURLWithResponse Get Cheque Preview
 //
-// Retrieve a cheque preview URL.
+// Retrieve a cheque preview URL: a hosted link to the rendered cheque for
+// showing to your own customers. Unlike `GET /cheques/{id}`, it returns
+// only the preview link, not the full cheque. It is not the deposit-ready
+// PDF used to deposit a digital-only cheque; use
+// `GET /cheques/{id}/with_deposit_ready_pdf` for that.
 //
 // This is only available for customers with our document management addon, which offers
 // document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -105131,7 +106082,10 @@ func (c *ClientWithResponses) ChequesGetURLWithResponse(ctx context.Context, id 
 
 // ChequesGetDepositReadyPDFWithResponse Retrieve Cheque Deposit-Ready PDF (Digital Only)
 //
-// Retrieve the deposit-ready PDF for a digital-only cheque. The endpoint can only be called by users with 'Admin' role.
+// Retrieve the deposit-ready PDF for a digital-only cheque: the file you
+// deposit with your bank. Returns the cheque with a `depositReadyPDFURL`.
+// This is not the customer-facing preview from `GET /cheques/{id}/url`.
+// Only users with the 'Admin' role can call it.
 // In test mode, the preview PDF of the digitalOnly cheque and the deposit-ready PDF are the same.
 // In live mode, the deposit-ready will have the full account number.
 //
@@ -105148,7 +106102,9 @@ func (c *ClientWithResponses) ChequesGetDepositReadyPDFWithResponse(ctx context.
 
 // ContactsListWithResponse List Contacts
 //
-// Get a list of contacts.
+// Returns a paginated list (`skip`, `limit`) of contacts in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// contact object. Use `GET /contacts/{id}` to fetch one contact by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105216,7 +106172,8 @@ func (c *ClientWithResponses) ContactsDeleteWithResponse(ctx context.Context, id
 
 // ContactsGetWithResponse Get Contact
 //
-// Retrieve a contact.
+// Retrieve a single contact by ID. Returns the contact's name, company,
+// address and its address verification `addressStatus`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105231,7 +106188,10 @@ func (c *ClientWithResponses) ContactsGetWithResponse(ctx context.Context, id st
 
 // CustomEnvelopesListWithResponse List Custom Envelopes
 //
-// Gets a list of custom envelopes for the user.
+// Returns a paginated list (`skip`, `limit`) of custom envelopes in the
+// current mode (test or live), filterable with `search`. Each item is the
+// full custom envelope object. Use `GET /custom_envelopes/{id}` to fetch
+// one custom envelope by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105300,7 +106260,9 @@ func (c *ClientWithResponses) CustomEnvelopesGetWithResponse(ctx context.Context
 
 // CustomEnvelopesListOrdersWithResponse List Custom Envelope Orders
 //
-// Gets a list of orders for the custom envelope by `id`.
+// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+// for the custom envelope with the given `id`. Each item is a custom
+// envelope order, not a mail order that uses the envelope.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105475,7 +106437,9 @@ func (c *ClientWithResponses) CustomEnvelopesSetThresholdWithResponse(ctx contex
 
 // DocumentsListWithResponse List Documents
 //
-// Gets a list of documents for the user.
+// Returns a paginated list (`skip`, `limit`) of documents in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// document object. Use `GET /documents/{id}` to fetch one document by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105536,7 +106500,11 @@ func (c *ClientWithResponses) DocumentsGetWithResponse(ctx context.Context, id s
 
 // EventsListWithResponse List Events
 //
-// Retrieve a paginated list of Events.
+// Returns a paginated list (`skip`, `limit`) of events in the current mode
+// (test or live). Each event records one change, such as an order's status
+// changing, and holds the changed resource in `data`. These are the same
+// events delivered to your webhooks, so use this to backfill missed webhook
+// deliveries.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105551,7 +106519,9 @@ func (c *ClientWithResponses) EventsListWithResponse(ctx context.Context, params
 
 // LettersListWithResponse List Letters
 //
-// Get a list of letters.
+// Returns a paginated list (`skip`, `limit`) of letters in the current mode
+// (test or live), filterable with `search`. Each item is the full letter
+// object. Use `GET /letters/{id}` to fetch one letter by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105623,7 +106593,13 @@ func (c *ClientWithResponses) LettersDeleteWithResponse(ctx context.Context, id 
 
 // LettersGetWithResponse Get Letter
 //
-// Retrieve a letter by ID.
+// Retrieve a single letter by ID. Returns the full letter object, including
+// its current `status` and a preview `url` once it is rendered. Use this to
+// check progress after creating it, or rely on webhooks to be notified of
+// status changes.
+//
+// This returns the letter resource itself. For a customer-facing preview
+// link only, use `GET /letters/{id}/url`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105692,7 +106668,9 @@ func (c *ClientWithResponses) LettersProgressWithResponse(ctx context.Context, i
 
 // LettersGetURLWithResponse Get Letter Preview
 //
-// Retrieve a letter preview URL.
+// Retrieve a letter preview URL: a hosted link to the rendered letter for
+// showing to your own customers. Unlike `GET /letters/{id}`, it returns
+// only the preview link, not the full letter.
 //
 // This is only available for customers with our document management addon, which offers
 // document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -105783,7 +106761,9 @@ func (c *ClientWithResponses) MailingListImportsDeleteWithResponse(ctx context.C
 
 // MailingListImportsGetWithResponse Get Mailing List Import
 //
-// Retrieve a specific mailing list import by its ID.
+// Retrieve a single mailing list import by ID, including its processing
+// `status`, `validRowCount` and `invalidRowCount`. Poll this after creating
+// an import until it finishes processing.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105798,7 +106778,9 @@ func (c *ClientWithResponses) MailingListImportsGetWithResponse(ctx context.Cont
 
 // MailingListImportsUpdateWithBodyWithResponse Update Mailing List Import
 //
-// Update an existing mailing list import.
+// Update the `description` or `metadata` of an existing mailing list
+// import. The import's file and processing are not affected. Returns the
+// updated import.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -105813,7 +106795,9 @@ func (c *ClientWithResponses) MailingListImportsUpdateWithBodyWithResponse(ctx c
 
 // MailingListImportsUpdateWithResponse Update Mailing List Import
 //
-// Update an existing mailing list import.
+// Update the `description` or `metadata` of an existing mailing list
+// import. The import's file and processing are not affected. Returns the
+// updated import.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -105846,7 +106830,9 @@ func (c *ClientWithResponses) MailingListsListWithResponse(ctx context.Context, 
 
 // MailingListsCreateWithBodyWithResponse Create Mailing List
 //
-// Create a new mailing list.
+// Create a new, empty mailing list. Add contacts to it from a mailing list
+// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+// list.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -105861,7 +106847,9 @@ func (c *ClientWithResponses) MailingListsCreateWithBodyWithResponse(ctx context
 
 // MailingListsCreateWithResponse Create Mailing List
 //
-// Create a new mailing list.
+// Create a new, empty mailing list. Add contacts to it from a mailing list
+// import with `POST /mailing_lists/{id}/jobs`. Returns the created mailing
+// list.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -105894,7 +106882,9 @@ func (c *ClientWithResponses) MailingListsDeleteWithResponse(ctx context.Context
 
 // MailingListsGetWithResponse Get Mailing List
 //
-// Retrieve a specific mailing list by its ID.
+// Retrieve a single mailing list by ID, including its `status` and any
+// `errors`. Poll this after starting a job on the list until the job has
+// finished.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -105909,7 +106899,9 @@ func (c *ClientWithResponses) MailingListsGetWithResponse(ctx context.Context, i
 
 // MailingListsUpdateWithBodyWithResponse Update Mailing List
 //
-// Update an existing mailing list.
+// Update the `description` or `metadata` of an existing mailing list. This
+// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+// that. Returns the updated mailing list.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -105924,7 +106916,9 @@ func (c *ClientWithResponses) MailingListsUpdateWithBodyWithResponse(ctx context
 
 // MailingListsUpdateWithResponse Update Mailing List
 //
-// Update an existing mailing list.
+// Update the `description` or `metadata` of an existing mailing list. This
+// does not change its contacts; use `POST /mailing_lists/{id}/jobs` for
+// that. Returns the updated mailing list.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -105989,7 +106983,11 @@ func (c *ClientWithResponses) MailingListsMailingListJobsWithResponse(ctx contex
 
 // PostcardsListWithResponse List Postcards
 //
-// Get a list of postcards.
+// Returns a paginated list (`skip`, `limit`) of postcard records in the
+// current mode (test or live), filterable with `search`. Each item is the
+// full postcard object. Use `GET /postcards/{id}` to fetch one postcard by
+// ID. To show one postcard to your own customers, use
+// `GET /postcards/{id}/url` instead.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106061,7 +107059,13 @@ func (c *ClientWithResponses) PostcardsDeleteWithResponse(ctx context.Context, i
 
 // PostcardsGetWithResponse Get Postcard
 //
-// Retrieve a postcard by ID.
+// Retrieve a single postcard by ID. Returns the full postcard object,
+// including its current `status` and a preview `url` once it is rendered.
+// Use this to check progress after creating it, or rely on webhooks to be
+// notified of status changes.
+//
+// This returns the postcard resource itself. For a customer-facing preview
+// link only, use `GET /postcards/{id}/url`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106130,7 +107134,10 @@ func (c *ClientWithResponses) PostcardsProgressWithResponse(ctx context.Context,
 
 // PostcardsGetURLWithResponse Get Postcard Preview
 //
-// Retrieve a postcard preview URL.
+// Retrieve a postcard preview URL: a hosted link to one rendered postcard
+// for showing to your own customers. Unlike `GET /postcards` and
+// `GET /postcards/{id}`, it returns only the preview link of a single
+// postcard, not postcard records.
 //
 // This is only available for customers with our document management addon, which offers
 // document generation and hosting capabilities. This endpoint has a much higher rate limit
@@ -106149,7 +107156,9 @@ func (c *ClientWithResponses) PostcardsGetURLWithResponse(ctx context.Context, i
 
 // ReportsListReportsWithResponse List Saved Reports
 //
-// Retrieve a list of saved reports for your organization.
+// Returns a paginated list (`skip`, `limit`) of the saved reports (stored
+// SQL queries) in your organization. Use `GET /reports/{id}` for one
+// report, and its samples or exports endpoints to run it.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106284,7 +107293,9 @@ func (c *ClientWithResponses) ReportsDeleteReportWithResponse(ctx context.Contex
 
 // ReportsGetReportWithResponse Retrieve Saved Report
 //
-// Retrieve the details of a specific saved report by its ID.
+// Retrieve a single saved report by ID, including its SQL query. This does
+// not run the query; use the report's samples or exports endpoints for
+// results.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106444,7 +107455,10 @@ func (c *ClientWithResponses) ReportsGetReportExportWithResponse(ctx context.Con
 
 // ReturnEnvelopesListWithResponse List Return Envelopes
 //
-// Gets a list of return envelopes for the user.
+// Returns a paginated list (`skip`, `limit`) of return envelopes in the
+// current mode (test or live), filterable with `search`. Each item is the
+// full return envelope object. Use `GET /return_envelopes/{id}` to fetch
+// one return envelope by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106509,7 +107523,9 @@ func (c *ClientWithResponses) ReturnEnvelopesGetWithResponse(ctx context.Context
 
 // ReturnEnvelopesListOrdersWithResponse List Return Envelope Orders
 //
-// Gets a list of orders for the return envelope by `id`.
+// Returns a paginated list (`skip`, `limit`) of the inventory orders placed
+// for the return envelope with the given `id`. Each item is a return
+// envelope order, not a mail order that includes the envelope.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106608,7 +107624,10 @@ func (c *ClientWithResponses) ReturnEnvelopesFillTestOrderWithResponse(ctx conte
 
 // SelfMailersListWithResponse List Self Mailers
 //
-// Get a list of self-mailers.
+// Returns a paginated list (`skip`, `limit`) of self-mailers in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// self-mailer object. Use `GET /self_mailers/{id}` to fetch one self-mailer
+// by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106680,7 +107699,10 @@ func (c *ClientWithResponses) SelfMailersDeleteWithResponse(ctx context.Context,
 
 // SelfMailersGetWithResponse Get Self Mailer
 //
-// Retrieve a self-mailer by ID.
+// Retrieve a single self-mailer by ID. Returns the full self-mailer object,
+// including its current `status` and a preview `url` once it is rendered.
+// Use this to check progress after creating it, or rely on webhooks to be
+// notified of status changes.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106734,7 +107756,9 @@ func (c *ClientWithResponses) SelfMailersGetURLWithResponse(ctx context.Context,
 
 // SnapPacksListWithResponse List Snap Packs
 //
-// Get a list of snap packs.
+// Returns a paginated list (`skip`, `limit`) of snap packs in the current
+// mode (test or live), filterable with `search`. Each item is the full snap
+// pack object. Use `GET /snap_packs/{id}` to fetch one snap pack by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106822,7 +107846,10 @@ func (c *ClientWithResponses) SnapPacksCancelWithResponse(ctx context.Context, i
 
 // SnapPacksGetWithResponse Get Snap Pack
 //
-// Retrieve a snap pack by ID.
+// Retrieve a single snap pack by ID. Returns the full snap pack object,
+// including its current `status` and a preview `url` once it is rendered.
+// Use this to check progress after creating it, or rely on webhooks to be
+// notified of status changes.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106856,6 +107883,11 @@ func (c *ClientWithResponses) SnapPacksProgressWithResponse(ctx context.Context,
 }
 
 // SubOrganizationsListWithResponse List sub-organizations.
+//
+// Returns a paginated list (`skip`, `limit`) of your organization's
+// sub-organizations, newest first. Sub-organizations must be enabled for
+// your organization. Only a structured (JSON) `search` filters the results;
+// plain-text `search` is ignored.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -106904,6 +107936,9 @@ func (c *ClientWithResponses) SubOrganizationsCreateWithResponse(ctx context.Con
 
 // SubOrganizationsGetWithResponse Get a sub-organization.
 //
+// Retrieve a single sub-organization by ID. Sub-organizations must be
+// enabled for your organization.
+//
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /print-mail/v1/sub_organizations/{id} (the `SubOrganizationsGet` operationId).
@@ -106916,6 +107951,11 @@ func (c *ClientWithResponses) SubOrganizationsGetWithResponse(ctx context.Contex
 }
 
 // SubOrganizationsListUsersWithResponse List users for a sub-organization.
+//
+// Returns a paginated list (`skip`, `limit`) of the users of the
+// sub-organization with the given `id`, newest first. API keys are not
+// included. Only a structured (JSON) `search` filters the results;
+// plain-text `search` is ignored.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107030,7 +108070,9 @@ func (c *ClientWithResponses) TargetedListBuildsDeleteWithResponse(ctx context.C
 
 // TargetedListBuildsGetWithResponse Get Targeted List Build
 //
-// Retrieve a specific targeted list build by its ID.
+// Retrieve a single targeted list build by ID, including its `status`,
+// `quote` and `buildProgressPercent`. Poll this after creating a build
+// until it is ready to confirm.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107099,7 +108141,8 @@ func (c *ClientWithResponses) TargetedListBuildsConfirmWithResponse(ctx context.
 
 // TemplateEditorSessionsListWithResponse List Sessions
 //
-// Retrieve a paginated list of Template Editor Sessions.
+// Returns a paginated list (`skip`, `limit`) of the template editor
+// sessions you have created.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107114,7 +108157,10 @@ func (c *ClientWithResponses) TemplateEditorSessionsListWithResponse(ctx context
 
 // TemplateEditorSessionsCreateWithBodyWithResponse Create Session
 //
-// Create a Template Editor Session.
+// Create a Template Editor Session for an existing template. Returns the
+// session with a `url` you can embed in an `iframe` or redirect your user to
+// so they can edit that template in PostGrid's editor. The session expires
+// after 24 hours. Saving in the editor overwrites the template's content.
 //
 // Note that if no `backURL` is supplied, PostGrid removes the Back button
 // from the editor page. This is ideal for when you `iframe` the editor.
@@ -107132,7 +108178,10 @@ func (c *ClientWithResponses) TemplateEditorSessionsCreateWithBodyWithResponse(c
 
 // TemplateEditorSessionsCreateWithResponse Create Session
 //
-// Create a Template Editor Session.
+// Create a Template Editor Session for an existing template. Returns the
+// session with a `url` you can embed in an `iframe` or redirect your user to
+// so they can edit that template in PostGrid's editor. The session expires
+// after 24 hours. Saving in the editor overwrites the template's content.
 //
 // Note that if no `backURL` is supplied, PostGrid removes the Back button
 // from the editor page. This is ideal for when you `iframe` the editor.
@@ -107150,7 +108199,8 @@ func (c *ClientWithResponses) TemplateEditorSessionsCreateWithResponse(ctx conte
 
 // TemplateEditorSessionsDeleteWithResponse Delete Session
 //
-// Delete a Template Editor Session by ID.
+// Delete a template editor session by ID. This does not delete the template
+// it edits.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107165,7 +108215,9 @@ func (c *ClientWithResponses) TemplateEditorSessionsDeleteWithResponse(ctx conte
 
 // TemplatesListWithResponse List Templates
 //
-// Get a list of templates.
+// Returns a paginated list (`skip`, `limit`) of templates in the current
+// mode (test or live), filterable with `search`. Each item is the full
+// template object. Use `GET /templates/{id}` to fetch one template by ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107225,7 +108277,8 @@ func (c *ClientWithResponses) TemplatesDeleteWithResponse(ctx context.Context, i
 
 // TemplatesGetWithResponse Get Template
 //
-// Retrieve a template by ID.
+// Retrieve a single template by ID, including its `html`. Use this to check
+// a template's content before using it in an order.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107240,7 +108293,8 @@ func (c *ClientWithResponses) TemplatesGetWithResponse(ctx context.Context, id s
 
 // TemplatesUpdateWithBodyWithResponse Update Template
 //
-// Update a template by ID.
+// Update a template's `html`, `description` or `metadata`. Returns the
+// updated template.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107255,7 +108309,8 @@ func (c *ClientWithResponses) TemplatesUpdateWithBodyWithResponse(ctx context.Co
 
 // TemplatesUpdateWithResponse Update Template
 //
-// Update a template by ID.
+// Update a template's `html`, `description` or `metadata`. Returns the
+// updated template.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107346,7 +108401,9 @@ func (c *ClientWithResponses) ThumbnailsGetWithResponse(ctx context.Context, par
 
 // TrackersListWithResponse List Trackers
 //
-// Retrieve a paginated list of Trackers.
+// Returns a paginated list (`skip`, `limit`) of trackers with their
+// `visitCount` and `uniqueVisitCount`. Use `GET /trackers/{id}/visits` for
+// individual visits.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107361,7 +108418,9 @@ func (c *ClientWithResponses) TrackersListWithResponse(ctx context.Context, para
 
 // TrackersCreateWithBodyWithResponse Create Tracker
 //
-// Create a Tracker.
+// Create a tracker: a personalized URL (PURL) or QR code you can print on
+// mail to count visits. Visitors are sent to the tracker's
+// `redirectURLTemplate`. Returns the created tracker.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107376,7 +108435,9 @@ func (c *ClientWithResponses) TrackersCreateWithBodyWithResponse(ctx context.Con
 
 // TrackersCreateWithResponse Create Tracker
 //
-// Create a Tracker.
+// Create a tracker: a personalized URL (PURL) or QR code you can print on
+// mail to count visits. Visitors are sent to the tracker's
+// `redirectURLTemplate`. Returns the created tracker.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107406,7 +108467,8 @@ func (c *ClientWithResponses) TrackersDeleteWithResponse(ctx context.Context, id
 
 // TrackersGetWithResponse Get Tracker
 //
-// Retrieve a Tracker by ID.
+// Retrieve a single tracker by ID, including its `redirectURLTemplate`,
+// `visitCount` and `uniqueVisitCount`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107421,7 +108483,9 @@ func (c *ClientWithResponses) TrackersGetWithResponse(ctx context.Context, id st
 
 // TrackersUpdateWithBodyWithResponse Update Tracker
 //
-// Update a Tracker by ID.
+// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+// `description` or `metadata`. Visits recorded so far are kept. Returns the
+// updated tracker.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107436,7 +108500,9 @@ func (c *ClientWithResponses) TrackersUpdateWithBodyWithResponse(ctx context.Con
 
 // TrackersUpdateWithResponse Update Tracker
 //
-// Update a Tracker by ID.
+// Update a tracker's `redirectURLTemplate`, `urlExpireAfterDays`,
+// `description` or `metadata`. Visits recorded so far are kept. Returns the
+// updated tracker.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107451,7 +108517,9 @@ func (c *ClientWithResponses) TrackersUpdateWithResponse(ctx context.Context, id
 
 // TrackersListVisitsWithResponse List Tracker Visits
 //
-// Retrieve a paginated list of visits for a Tracker.
+// Returns a paginated list (`skip`, `limit`) of the individual visits
+// recorded for a tracker. Each visit includes the `orderID` it came from
+// and the visitor's `device`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107522,6 +108590,9 @@ func (c *ClientWithResponses) VirtualMailboxesCreateWithResponse(ctx context.Con
 
 // VirtualMailboxesRetrieveWithResponse Retrieve Virtual Mailbox
 //
+// Retrieve a single virtual mailbox by ID, including its status. A live
+// mailbox can't receive mail until our team has assigned and activated it.
+//
 // Returns a wrapper object for the known response body format(s).
 //
 // Corresponds with GET /print-mail/v1/virtual_mailboxes/{id} (the `VirtualMailboxesRetrieve` operationId).
@@ -107535,7 +108606,8 @@ func (c *ClientWithResponses) VirtualMailboxesRetrieveWithResponse(ctx context.C
 
 // VirtualMailboxesRetrieveAddressWithResponse Retrieve Physical Address
 //
-// Retrieves the physical address of the virtual mailbox.
+// Retrieve the physical mailing address of a virtual mailbox: the address
+// to give senders so their mail arrives in this mailbox.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107550,7 +108622,9 @@ func (c *ClientWithResponses) VirtualMailboxesRetrieveAddressWithResponse(ctx co
 
 // VirtualMailboxesListItemsWithResponse List Virtual Mailbox Items
 //
-// Lists items for a virtual mailbox.
+// Returns a paginated list (`skip`, `limit`) of the mail items received by
+// a virtual mailbox. Use `GET /virtual_mailboxes/{id}/items/{itemID}` for
+// one item.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107597,7 +108671,8 @@ func (c *ClientWithResponses) VirtualMailboxesCreateTestItemWithResponse(ctx con
 
 // VirtualMailboxesRetrieveItemWithResponse Retrieve Virtual Mailbox Item
 //
-// Retrieves a single item for a virtual mailbox.
+// Retrieve a single mail item received by a virtual mailbox, by the mailbox
+// ID and the item ID.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107612,7 +108687,8 @@ func (c *ClientWithResponses) VirtualMailboxesRetrieveItemWithResponse(ctx conte
 
 // WebhooksListWithResponse List Webhooks
 //
-// Retrieve a paginated list of Webhooks.
+// Returns a paginated list (`skip`, `limit`) of webhooks in the current
+// mode (test or live).
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107627,7 +108703,8 @@ func (c *ClientWithResponses) WebhooksListWithResponse(ctx context.Context, para
 
 // WebhooksCreateWithBodyWithResponse Create Webhook
 //
-// Create a Webhook.
+// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+// event of the types in `enabledEvents`. Returns the created webhook.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107642,7 +108719,8 @@ func (c *ClientWithResponses) WebhooksCreateWithBodyWithResponse(ctx context.Con
 
 // WebhooksCreateWithResponse Create Webhook
 //
-// Create a Webhook.
+// Create a webhook. PostGrid will send an HTTP `POST` to its `url` for each
+// event of the types in `enabledEvents`. Returns the created webhook.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107672,7 +108750,7 @@ func (c *ClientWithResponses) WebhooksDeleteWithResponse(ctx context.Context, id
 
 // WebhooksGetWithResponse Get Webhook
 //
-// Retrieve a Webhook by ID.
+// Retrieve a single webhook by ID, including its `url` and `enabledEvents`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107687,7 +108765,8 @@ func (c *ClientWithResponses) WebhooksGetWithResponse(ctx context.Context, id st
 
 // WebhooksUpdateWithBodyWithResponse Update Webhook
 //
-// Update a Webhook by ID.
+// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+// `enabled` flag. Returns the updated webhook.
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107702,7 +108781,8 @@ func (c *ClientWithResponses) WebhooksUpdateWithBodyWithResponse(ctx context.Con
 
 // WebhooksUpdateWithResponse Update Webhook
 //
-// Update a Webhook by ID.
+// Update any of a webhook's settings, such as its `url`, `enabledEvents` or
+// `enabled` flag. Returns the updated webhook.
 //
 // Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
 //
@@ -107717,7 +108797,9 @@ func (c *ClientWithResponses) WebhooksUpdateWithResponse(ctx context.Context, id
 
 // WebhooksListInvocationsWithResponse List Webhook Invocations
 //
-// Retrieve a paginated list of invocations for a Webhook.
+// Returns a paginated list (`skip`, `limit`) of the deliveries
+// (invocations) PostGrid has made to a webhook, with the HTTP `statusCode`
+// your endpoint returned. Use this to debug failed deliveries.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107785,7 +108867,9 @@ func (c *ClientWithResponses) AccuracyStatementsCreateWithResponse(ctx context.C
 
 // AccuracyStatementsGetWithResponse Get Accuracy Statement
 //
-// Retrieve a specific accuracy statement by its ID.
+// Retrieve a specific accuracy statement by its ID. Use this to poll a
+// statement's `status` after generating it, and to get the `file` URL once
+// it is `generated`.
 //
 // Returns a wrapper object for the known response body format(s).
 //
@@ -107817,7 +108901,7 @@ func (c *ClientWithResponses) AccuracyStatementsGenerateWithResponse(ctx context
 	return ParseAccuracyStatementsGenerateResponse(rsp)
 }
 
-// StandardAPIGetLookupInfoWithResponse performs a GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId) request.
+// StandardAPIGetLookupInfoWithResponse Get lookup usage and plan information
 //
 // Returns your organization's current lookup usage and plan information.
 // Useful for checking how many lookups you have consumed and whether you
@@ -107825,6 +108909,8 @@ func (c *ClientWithResponses) AccuracyStatementsGenerateWithResponse(ctx context
 // limit will fail — use this endpoint to check your remaining lookups.
 //
 // Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/addver/ (the `StandardAPIGetLookupInfo` operationId).
 func (c *ClientWithResponses) StandardAPIGetLookupInfoWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*StandardAPIGetLookupInfoResponse, error) {
 	rsp, err := c.StandardAPIGetLookupInfo(ctx, reqEditors...)
 	if err != nil {
@@ -107833,8 +108919,7 @@ func (c *ClientWithResponses) StandardAPIGetLookupInfoWithResponse(ctx context.C
 	return ParseStandardAPIGetLookupInfoResponse(rsp)
 }
 
-// StandardAPILookupCityCountyWithBodyWithResponse performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPILookupCityCountyWithBodyWithResponse Look up cities and counties for a postal code
 //
 // Looks up city, county, and other location metadata for a given US or
 // Canadian postal code or ZIP code.
@@ -107844,7 +108929,9 @@ func (c *ClientWithResponses) StandardAPIGetLookupInfoWithResponse(ctx context.C
 //
 // - Uses 1 lookup.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 func (c *ClientWithResponses) StandardAPILookupCityCountyWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPILookupCityCountyResponse, error) {
 	rsp, err := c.StandardAPILookupCityCountyWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -107853,8 +108940,7 @@ func (c *ClientWithResponses) StandardAPILookupCityCountyWithBodyWithResponse(ct
 	return ParseStandardAPILookupCityCountyResponse(rsp)
 }
 
-// StandardAPILookupCityCountyWithResponse performs a POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPILookupCityCountyWithResponse Look up cities and counties for a postal code
 //
 // Looks up city, county, and other location metadata for a given US or
 // Canadian postal code or ZIP code.
@@ -107863,6 +108949,10 @@ func (c *ClientWithResponses) StandardAPILookupCityCountyWithBodyWithResponse(ct
 // several towns), so the response is an array.
 //
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/city_states (the `StandardAPILookupCityCounty` operationId).
 func (c *ClientWithResponses) StandardAPILookupCityCountyWithResponse(ctx context.Context, body StandardAPILookupCityCountyJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPILookupCityCountyResponse, error) {
 	rsp, err := c.StandardAPILookupCityCounty(ctx, body, reqEditors...)
 	if err != nil {
@@ -107871,7 +108961,7 @@ func (c *ClientWithResponses) StandardAPILookupCityCountyWithResponse(ctx contex
 	return ParseStandardAPILookupCityCountyResponse(rsp)
 }
 
-// StandardAPIGetCompletionPreviewsWithResponse performs a GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId) request.
+// StandardAPIGetCompletionPreviewsWithResponse Get address autocomplete previews
 //
 // Returns address completion previews for a partial street address, suitable
 // for populating an autocomplete dropdown without consuming a lookup per keystroke.
@@ -107884,6 +108974,8 @@ func (c *ClientWithResponses) StandardAPILookupCityCountyWithResponse(ctx contex
 // - Use `POST /completions` to resolve a full address once the user selects a result.
 //
 // Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/addver/completions (the `StandardAPIGetCompletionPreviews` operationId).
 func (c *ClientWithResponses) StandardAPIGetCompletionPreviewsWithResponse(ctx context.Context, params *StandardAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*StandardAPIGetCompletionPreviewsResponse, error) {
 	rsp, err := c.StandardAPIGetCompletionPreviews(ctx, params, reqEditors...)
 	if err != nil {
@@ -107892,8 +108984,7 @@ func (c *ClientWithResponses) StandardAPIGetCompletionPreviewsWithResponse(ctx c
 	return ParseStandardAPIGetCompletionPreviewsResponse(rsp)
 }
 
-// StandardAPICompleteWithBodyWithResponse performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPICompleteWithBodyWithResponse Complete a partial address into full addresses
 //
 // Resolves a partial street address into a list of full address candidates,
 // optionally selecting a specific candidate by index and verifying it.
@@ -107909,7 +109000,9 @@ func (c *ClientWithResponses) StandardAPIGetCompletionPreviewsWithResponse(ctx c
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding a result).
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 func (c *ClientWithResponses) StandardAPICompleteWithBodyWithResponse(ctx context.Context, params *StandardAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPICompleteResponse, error) {
 	rsp, err := c.StandardAPICompleteWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -107918,8 +109011,7 @@ func (c *ClientWithResponses) StandardAPICompleteWithBodyWithResponse(ctx contex
 	return ParseStandardAPICompleteResponse(rsp)
 }
 
-// StandardAPICompleteWithResponse performs a POST /v1/addver/completions (the `StandardAPIComplete` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPICompleteWithResponse Complete a partial address into full addresses
 //
 // Resolves a partial street address into a list of full address candidates,
 // optionally selecting a specific candidate by index and verifying it.
@@ -107934,6 +109026,10 @@ func (c *ClientWithResponses) StandardAPICompleteWithBodyWithResponse(ctx contex
 // through the USPS/Canada Post verifier and returns a `StandardVerifiedAddress`.
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding a result).
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/completions (the `StandardAPIComplete` operationId).
 func (c *ClientWithResponses) StandardAPICompleteWithResponse(ctx context.Context, params *StandardAPICompleteParams, body StandardAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPICompleteResponse, error) {
 	rsp, err := c.StandardAPIComplete(ctx, params, body, reqEditors...)
 	if err != nil {
@@ -107942,8 +109038,7 @@ func (c *ClientWithResponses) StandardAPICompleteWithResponse(ctx context.Contex
 	return ParseStandardAPICompleteResponse(rsp)
 }
 
-// StandardAPIParseAddressWithBodyWithResponse performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPIParseAddressWithBodyWithResponse Parse a freeform address into components
 //
 // Parses a freeform address string into its individual components
 // (house number, street name, city, state, postal code, etc.).
@@ -107953,7 +109048,9 @@ func (c *ClientWithResponses) StandardAPICompleteWithResponse(ctx context.Contex
 //
 // - Uses 1 lookup.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 func (c *ClientWithResponses) StandardAPIParseAddressWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPIParseAddressResponse, error) {
 	rsp, err := c.StandardAPIParseAddressWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -107962,8 +109059,7 @@ func (c *ClientWithResponses) StandardAPIParseAddressWithBodyWithResponse(ctx co
 	return ParseStandardAPIParseAddressResponse(rsp)
 }
 
-// StandardAPIParseAddressWithResponse performs a POST /v1/addver/parses (the `StandardAPIParseAddress` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPIParseAddressWithResponse Parse a freeform address into components
 //
 // Parses a freeform address string into its individual components
 // (house number, street name, city, state, postal code, etc.).
@@ -107972,6 +109068,10 @@ func (c *ClientWithResponses) StandardAPIParseAddressWithBodyWithResponse(ctx co
 // running a full verification.
 //
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/parses (the `StandardAPIParseAddress` operationId).
 func (c *ClientWithResponses) StandardAPIParseAddressWithResponse(ctx context.Context, body StandardAPIParseAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIParseAddressResponse, error) {
 	rsp, err := c.StandardAPIParseAddress(ctx, body, reqEditors...)
 	if err != nil {
@@ -107980,8 +109080,7 @@ func (c *ClientWithResponses) StandardAPIParseAddressWithResponse(ctx context.Co
 	return ParseStandardAPIParseAddressResponse(rsp)
 }
 
-// StandardAPISuggestAddressWithBodyWithResponse performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPISuggestAddressWithBodyWithResponse Suggest corrected addresses for an input address
 //
 // Returns up to 3 verified address suggestions for a given input address.
 //
@@ -107993,7 +109092,9 @@ func (c *ClientWithResponses) StandardAPIParseAddressWithResponse(ctx context.Co
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding).
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 func (c *ClientWithResponses) StandardAPISuggestAddressWithBodyWithResponse(ctx context.Context, params *StandardAPISuggestAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPISuggestAddressResponse, error) {
 	rsp, err := c.StandardAPISuggestAddressWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -108002,8 +109103,7 @@ func (c *ClientWithResponses) StandardAPISuggestAddressWithBodyWithResponse(ctx 
 	return ParseStandardAPISuggestAddressResponse(rsp)
 }
 
-// StandardAPISuggestAddressWithResponse performs a POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPISuggestAddressWithResponse Suggest corrected addresses for an input address
 //
 // Returns up to 3 verified address suggestions for a given input address.
 //
@@ -108014,6 +109114,10 @@ func (c *ClientWithResponses) StandardAPISuggestAddressWithBodyWithResponse(ctx 
 // Accepts the same freeform or structured input formats as `POST /verifications`.
 //
 // - Uses 1 lookup per call (plus 1 more if geocoding).
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/suggestions (the `StandardAPISuggestAddress` operationId).
 func (c *ClientWithResponses) StandardAPISuggestAddressWithResponse(ctx context.Context, params *StandardAPISuggestAddressParams, body StandardAPISuggestAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPISuggestAddressResponse, error) {
 	rsp, err := c.StandardAPISuggestAddress(ctx, params, body, reqEditors...)
 	if err != nil {
@@ -108022,8 +109126,7 @@ func (c *ClientWithResponses) StandardAPISuggestAddressWithResponse(ctx context.
 	return ParseStandardAPISuggestAddressResponse(rsp)
 }
 
-// StandardAPIVerifyAddressWithBodyWithResponse performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPIVerifyAddressWithBodyWithResponse Verify a US or Canadian address
 //
 // 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 // 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
@@ -108031,7 +109134,9 @@ func (c *ClientWithResponses) StandardAPISuggestAddressWithResponse(ctx context.
 // - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 // - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 func (c *ClientWithResponses) StandardAPIVerifyAddressWithBodyWithResponse(ctx context.Context, params *StandardAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPIVerifyAddressResponse, error) {
 	rsp, err := c.StandardAPIVerifyAddressWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -108040,14 +109145,17 @@ func (c *ClientWithResponses) StandardAPIVerifyAddressWithBodyWithResponse(ctx c
 	return ParseStandardAPIVerifyAddressResponse(rsp)
 }
 
-// StandardAPIVerifyAddressWithResponse performs a POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPIVerifyAddressWithResponse Verify a US or Canadian address
 //
 // 1. **Structured Address** — Verify and standardize a structured address (e.g., with `line1`, `city`, etc.).
 // 2. **Freeform Address** — Verify and standardize a freeform address written on one line. For best results, append the ISO 2-letter country code (e.g., `US`, `CA`) to the end of the line.
 //
 // - Specifying `includeDetails=true` will provide additional output as documented in the `Details` schema.
 // - Uses 1 lookup for verification, and 1 more if geocoding (unless your contract says otherwise).
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/verifications (the `StandardAPIVerifyAddress` operationId).
 func (c *ClientWithResponses) StandardAPIVerifyAddressWithResponse(ctx context.Context, params *StandardAPIVerifyAddressParams, body StandardAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIVerifyAddressResponse, error) {
 	rsp, err := c.StandardAPIVerifyAddress(ctx, params, body, reqEditors...)
 	if err != nil {
@@ -108056,8 +109164,7 @@ func (c *ClientWithResponses) StandardAPIVerifyAddressWithResponse(ctx context.C
 	return ParseStandardAPIVerifyAddressResponse(rsp)
 }
 
-// StandardAPIVerifyBatchWithBodyWithResponse performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPIVerifyBatchWithBodyWithResponse Verify a batch of US or Canadian addresses
 //
 // Verify a batch of US or Canadian addresses in a single request.
 // Each item is either a freeform string or the structured address fields
@@ -108078,7 +109185,9 @@ func (c *ClientWithResponses) StandardAPIVerifyAddressWithResponse(ctx context.C
 // `exclude`). Accuracy statements require a live API key and the feature
 // to be enabled for your organization.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
 func (c *ClientWithResponses) StandardAPIVerifyBatchWithBodyWithResponse(ctx context.Context, params *StandardAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPIVerifyBatchResponse, error) {
 	rsp, err := c.StandardAPIVerifyBatchWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -108087,8 +109196,7 @@ func (c *ClientWithResponses) StandardAPIVerifyBatchWithBodyWithResponse(ctx con
 	return ParseStandardAPIVerifyBatchResponse(rsp)
 }
 
-// StandardAPIVerifyBatchWithResponse performs a POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPIVerifyBatchWithResponse Verify a batch of US or Canadian addresses
 //
 // Verify a batch of US or Canadian addresses in a single request.
 // Each item is either a freeform string or the structured address fields
@@ -108108,6 +109216,10 @@ func (c *ClientWithResponses) StandardAPIVerifyBatchWithBodyWithResponse(ctx con
 // with `inputID` and `accuracyStatementInclusion` (`include` or
 // `exclude`). Accuracy statements require a live API key and the feature
 // to be enabled for your organization.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/verifications/batch (the `StandardAPIVerifyBatch` operationId).
 func (c *ClientWithResponses) StandardAPIVerifyBatchWithResponse(ctx context.Context, params *StandardAPIVerifyBatchParams, body StandardAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPIVerifyBatchResponse, error) {
 	rsp, err := c.StandardAPIVerifyBatch(ctx, params, body, reqEditors...)
 	if err != nil {
@@ -108116,15 +109228,16 @@ func (c *ClientWithResponses) StandardAPIVerifyBatchWithResponse(ctx context.Con
 	return ParseStandardAPIVerifyBatchResponse(rsp)
 }
 
-// StandardAPILookupZipCodesWithBodyWithResponse performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request,
-// with any type of body and a specified content type.
+// StandardAPILookupZipCodesWithBodyWithResponse Look up ZIP codes for a US city and state
 //
 // Looks up all ZIP codes that correspond to a given US city and state.
 //
 // - Currently only supported for US addresses (`countryCode: "US"`).
 // - Uses 1 lookup.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
 func (c *ClientWithResponses) StandardAPILookupZipCodesWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*StandardAPILookupZipCodesResponse, error) {
 	rsp, err := c.StandardAPILookupZipCodesWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -108133,13 +109246,16 @@ func (c *ClientWithResponses) StandardAPILookupZipCodesWithBodyWithResponse(ctx 
 	return ParseStandardAPILookupZipCodesResponse(rsp)
 }
 
-// StandardAPILookupZipCodesWithResponse performs a POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// StandardAPILookupZipCodesWithResponse Look up ZIP codes for a US city and state
 //
 // Looks up all ZIP codes that correspond to a given US city and state.
 //
 // - Currently only supported for US addresses (`countryCode: "US"`).
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver/zip_codes (the `StandardAPILookupZipCodes` operationId).
 func (c *ClientWithResponses) StandardAPILookupZipCodesWithResponse(ctx context.Context, body StandardAPILookupZipCodesJSONRequestBody, reqEditors ...RequestEditorFn) (*StandardAPILookupZipCodesResponse, error) {
 	rsp, err := c.StandardAPILookupZipCodes(ctx, body, reqEditors...)
 	if err != nil {
@@ -108148,11 +109264,15 @@ func (c *ClientWithResponses) StandardAPILookupZipCodesWithResponse(ctx context.
 	return ParseStandardAPILookupZipCodesResponse(rsp)
 }
 
-// BulkVerificationListListsWithResponse performs a GET /v1/addver_lists (the `BulkVerificationListLists` operationId) request.
+// BulkVerificationListListsWithResponse List bulk verification lists
 //
-// Retrieve a list of your bulk verification lists.
+// Retrieve a paginated list of the bulk verification lists you have
+// uploaded. Use `GET /addver_lists/{id}` to fetch a single
+// list and its output CSV.
 //
 // Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/addver_lists (the `BulkVerificationListLists` operationId).
 func (c *ClientWithResponses) BulkVerificationListListsWithResponse(ctx context.Context, params *BulkVerificationListListsParams, reqEditors ...RequestEditorFn) (*BulkVerificationListListsResponse, error) {
 	rsp, err := c.BulkVerificationListLists(ctx, params, reqEditors...)
 	if err != nil {
@@ -108161,13 +109281,14 @@ func (c *ClientWithResponses) BulkVerificationListListsWithResponse(ctx context.
 	return ParseBulkVerificationListListsResponse(rsp)
 }
 
-// BulkVerificationUploadListWithBodyWithResponse performs a POST /v1/addver_lists (the `BulkVerificationUploadList` operationId) request,
-// with any type of body and a specified content type.
+// BulkVerificationUploadListWithBodyWithResponse Upload a CSV of addresses for bulk verification
 //
 // Upload a CSV file of addresses to be verified in bulk. Supply a `mappings`
 // object describing which CSV columns correspond to which address fields.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/addver_lists (the `BulkVerificationUploadList` operationId).
 func (c *ClientWithResponses) BulkVerificationUploadListWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*BulkVerificationUploadListResponse, error) {
 	rsp, err := c.BulkVerificationUploadListWithBody(ctx, contentType, body, reqEditors...)
 	if err != nil {
@@ -108176,12 +109297,14 @@ func (c *ClientWithResponses) BulkVerificationUploadListWithBodyWithResponse(ctx
 	return ParseBulkVerificationUploadListResponse(rsp)
 }
 
-// BulkVerificationRetrieveListWithResponse performs a GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId) request.
+// BulkVerificationRetrieveListWithResponse Get a bulk verification list
 //
 // Retrieve a single bulk verification list by ID, including its processing
 // status and — once processed — a link to the output CSV.
 //
 // Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/addver_lists/{id} (the `BulkVerificationRetrieveList` operationId).
 func (c *ClientWithResponses) BulkVerificationRetrieveListWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*BulkVerificationRetrieveListResponse, error) {
 	rsp, err := c.BulkVerificationRetrieveList(ctx, id, reqEditors...)
 	if err != nil {
@@ -108190,7 +109313,7 @@ func (c *ClientWithResponses) BulkVerificationRetrieveListWithResponse(ctx conte
 	return ParseBulkVerificationRetrieveListResponse(rsp)
 }
 
-// InternationalAPIGetCompletionPreviewsWithResponse performs a GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId) request.
+// InternationalAPIGetCompletionPreviewsWithResponse Get international address autocomplete previews
 //
 // Returns address completion previews for a partial address string, suitable
 // for populating an autocomplete dropdown.
@@ -108212,6 +109335,8 @@ func (c *ClientWithResponses) BulkVerificationRetrieveListWithResponse(ctx conte
 // - Does not consume a lookup.
 //
 // Returns a wrapper object for the known response body format(s).
+//
+// Corresponds with GET /v1/intl_addver/completions (the `InternationalAPIGetCompletionPreviews` operationId).
 func (c *ClientWithResponses) InternationalAPIGetCompletionPreviewsWithResponse(ctx context.Context, params *InternationalAPIGetCompletionPreviewsParams, reqEditors ...RequestEditorFn) (*InternationalAPIGetCompletionPreviewsResponse, error) {
 	rsp, err := c.InternationalAPIGetCompletionPreviews(ctx, params, reqEditors...)
 	if err != nil {
@@ -108220,8 +109345,7 @@ func (c *ClientWithResponses) InternationalAPIGetCompletionPreviewsWithResponse(
 	return ParseInternationalAPIGetCompletionPreviewsResponse(rsp)
 }
 
-// InternationalAPICompleteWithBodyWithResponse performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request,
-// with any type of body and a specified content type.
+// InternationalAPICompleteWithBodyWithResponse Resolve an international address preview into a full address
 //
 // Resolves an address preview `id` (from `GET /completions`) into a full address.
 //
@@ -108232,7 +109356,9 @@ func (c *ClientWithResponses) InternationalAPIGetCompletionPreviewsWithResponse(
 // - When `verify=true` resolves a US or CA address, the response will be a
 // `VerifiedAddress` instead of an `IntlAddressCompletion`.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 func (c *ClientWithResponses) InternationalAPICompleteWithBodyWithResponse(ctx context.Context, params *InternationalAPICompleteParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPICompleteResponse, error) {
 	rsp, err := c.InternationalAPICompleteWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -108241,8 +109367,7 @@ func (c *ClientWithResponses) InternationalAPICompleteWithBodyWithResponse(ctx c
 	return ParseInternationalAPICompleteResponse(rsp)
 }
 
-// InternationalAPICompleteWithResponse performs a POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// InternationalAPICompleteWithResponse Resolve an international address preview into a full address
 //
 // Resolves an address preview `id` (from `GET /completions`) into a full address.
 //
@@ -108252,6 +109377,10 @@ func (c *ClientWithResponses) InternationalAPICompleteWithBodyWithResponse(ctx c
 // - Uses 1 lookup per call.
 // - When `verify=true` resolves a US or CA address, the response will be a
 // `VerifiedAddress` instead of an `IntlAddressCompletion`.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/intl_addver/completions (the `InternationalAPIComplete` operationId).
 func (c *ClientWithResponses) InternationalAPICompleteWithResponse(ctx context.Context, params *InternationalAPICompleteParams, body InternationalAPICompleteJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPICompleteResponse, error) {
 	rsp, err := c.InternationalAPIComplete(ctx, params, body, reqEditors...)
 	if err != nil {
@@ -108260,8 +109389,7 @@ func (c *ClientWithResponses) InternationalAPICompleteWithResponse(ctx context.C
 	return ParseInternationalAPICompleteResponse(rsp)
 }
 
-// InternationalAPIVerifyAddressWithBodyWithResponse performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request,
-// with any type of body and a specified content type.
+// InternationalAPIVerifyAddressWithBodyWithResponse Verify an international address
 //
 // Verify and standardize an international address. Accepts two input formats:
 //
@@ -108271,7 +109399,9 @@ func (c *ClientWithResponses) InternationalAPICompleteWithResponse(ctx context.C
 // - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 // - Uses 1 lookup.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
 func (c *ClientWithResponses) InternationalAPIVerifyAddressWithBodyWithResponse(ctx context.Context, params *InternationalAPIVerifyAddressParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyAddressResponse, error) {
 	rsp, err := c.InternationalAPIVerifyAddressWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -108280,8 +109410,7 @@ func (c *ClientWithResponses) InternationalAPIVerifyAddressWithBodyWithResponse(
 	return ParseInternationalAPIVerifyAddressResponse(rsp)
 }
 
-// InternationalAPIVerifyAddressWithResponse performs a POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// InternationalAPIVerifyAddressWithResponse Verify an international address
 //
 // Verify and standardize an international address. Accepts two input formats:
 //
@@ -108290,6 +109419,10 @@ func (c *ClientWithResponses) InternationalAPIVerifyAddressWithBodyWithResponse(
 //
 // - Specify `includeDetails=true` to get additional details as per the `IntlDetails` schema.
 // - Uses 1 lookup.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/intl_addver/verifications (the `InternationalAPIVerifyAddress` operationId).
 func (c *ClientWithResponses) InternationalAPIVerifyAddressWithResponse(ctx context.Context, params *InternationalAPIVerifyAddressParams, body InternationalAPIVerifyAddressJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyAddressResponse, error) {
 	rsp, err := c.InternationalAPIVerifyAddress(ctx, params, body, reqEditors...)
 	if err != nil {
@@ -108298,8 +109431,7 @@ func (c *ClientWithResponses) InternationalAPIVerifyAddressWithResponse(ctx cont
 	return ParseInternationalAPIVerifyAddressResponse(rsp)
 }
 
-// InternationalAPIVerifyBatchWithBodyWithResponse performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request,
-// with any type of body and a specified content type.
+// InternationalAPIVerifyBatchWithBodyWithResponse Verify a batch of international addresses
 //
 // Verify a batch of international addresses in a single request.
 // Each address is either a freeform string or the structured address fields
@@ -108315,7 +109447,9 @@ func (c *ClientWithResponses) InternationalAPIVerifyAddressWithResponse(ctx cont
 // lookups, the entire batch fails (nothing is verified). Size your batch to
 // the number of lookups you have left.
 //
-// Returns a wrapper object for the known response body format(s).
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
 func (c *ClientWithResponses) InternationalAPIVerifyBatchWithBodyWithResponse(ctx context.Context, params *InternationalAPIVerifyBatchParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyBatchResponse, error) {
 	rsp, err := c.InternationalAPIVerifyBatchWithBody(ctx, params, contentType, body, reqEditors...)
 	if err != nil {
@@ -108324,8 +109458,7 @@ func (c *ClientWithResponses) InternationalAPIVerifyBatchWithBodyWithResponse(ct
 	return ParseInternationalAPIVerifyBatchResponse(rsp)
 }
 
-// InternationalAPIVerifyBatchWithResponse performs a POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId) request.
-// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+// InternationalAPIVerifyBatchWithResponse Verify a batch of international addresses
 //
 // Verify a batch of international addresses in a single request.
 // Each address is either a freeform string or the structured address fields
@@ -108340,6 +109473,10 @@ func (c *ClientWithResponses) InternationalAPIVerifyBatchWithBodyWithResponse(ct
 // - If you are not subscribed and the batch would exceed your remaining free
 // lookups, the entire batch fails (nothing is verified). Size your batch to
 // the number of lookups you have left.
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /v1/intl_addver/verifications/batch (the `InternationalAPIVerifyBatch` operationId).
 func (c *ClientWithResponses) InternationalAPIVerifyBatchWithResponse(ctx context.Context, params *InternationalAPIVerifyBatchParams, body InternationalAPIVerifyBatchJSONRequestBody, reqEditors ...RequestEditorFn) (*InternationalAPIVerifyBatchResponse, error) {
 	rsp, err := c.InternationalAPIVerifyBatch(ctx, params, body, reqEditors...)
 	if err != nil {

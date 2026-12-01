@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.3.2, 2026-12-01
+
+- Documentation only. The regenerated `client.gen.go` adds doc comments from the upstream spec to the `Skip` and `Limit` fields of the `*ListParams` types, saying what each parameter does and its default (`Skip` defaults to 0, `Limit` to 10).
+- Added doc comments to the `IdempotencyKey` field of the `*CreateParams` types, such as `CampaignsCreateParams` and `ChequesCreateParams`. They explain that a repeated key returns the original result and that keys last at least 24 hours.
+- No exported identifiers were added, removed or changed.
+
 ## v0.3.1, 2026-11-18
 
 - Added the optional `ImbEvents *[]OrderIMBEvent` and `StatusEvents *[]OrderStatusEvent` fields to `Letter`, `Postcard`, `Cheque`, `Box`, `SelfMailer` and `SnapPack`. They list every IMB scan and every status change of an order, oldest first. They are not included when listing orders.
