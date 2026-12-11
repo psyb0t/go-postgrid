@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.3.3, 2026-12-11
+
+- Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12 and updated the development image in `Dockerfile.dev` to `golang:1.26.12-trixie`. This fixes the `net/http` vulnerabilities GO-2026-7049, GO-2026-7051 and GO-2026-7052 found by govulncheck.
+- No exported identifiers were added, removed or changed.
+
 ## v0.3.2, 2026-12-01
 
 - Documentation only. The regenerated `client.gen.go` adds doc comments from the upstream spec to the `Skip` and `Limit` fields of the `*ListParams` types, saying what each parameter does and its default (`Skip` defaults to 0, `Limit` to 10).
