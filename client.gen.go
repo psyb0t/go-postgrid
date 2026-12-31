@@ -34333,9 +34333,14 @@ type SubOrganization struct {
 	// Object Always `sub_org`.
 	Object SubOrganizationObject `json:"object"`
 
-	// Spend The current rolling charge for the sub-organization for the month, in
+	// Spend What the sub-organization has been charged in USD so far this month, in
 	// cents.
 	Spend int `json:"spend"`
+
+	// SpendByCurrency What the sub-organization has been charged so far this month in each
+	// currency it has a wallet in. Empty if it has no wallet, such as when
+	// your organization pays for its mail.
+	SpendByCurrency []SubOrganizationCurrencySpend `json:"spendByCurrency"`
 
 	// UpdatedAt The UTC time at which this resource was last update.
 	UpdatedAt time.Time `json:"updatedAt"`
@@ -34367,6 +34372,15 @@ type SubOrganizationCreate struct {
 	// PhoneNumber The phone number of the user to be created alongside the
 	// sub-organization.
 	PhoneNumber *string `json:"phoneNumber,omitempty"`
+}
+
+// SubOrganizationCurrencySpend What a sub-organization has been charged in one currency so far this month.
+type SubOrganizationCurrencySpend struct {
+	// Amount In the currency's smallest unit (e.g. cents).
+	Amount int `json:"amount"`
+
+	// Currency An ISO 4217 code such as `USD`.
+	Currency string `json:"currency"`
 }
 
 // SubOrganizationList defines model for SubOrganizationList.

@@ -2,6 +2,13 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.4.0, 2026-12-31
+
+- Added the `SpendByCurrency []SubOrganizationCurrencySpend` field to `SubOrganization`. It lists what the sub-organization has been charged this month in each currency it has a wallet in, and is empty if it has no wallet.
+- Added the `SubOrganizationCurrencySpend` type with `Amount int` (smallest currency unit, such as cents) and `Currency string` (ISO 4217 code) fields.
+- Breaking: `SubOrganization` now contains a slice, so it is no longer comparable. Code that compares `SubOrganization` values with `==`, or uses them as map keys, must change.
+- Updated the doc comment of `SubOrganization.Spend` to say it is the amount charged in USD so far this month, in cents.
+
 ## v0.3.3, 2026-12-11
 
 - Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12 and updated the development image in `Dockerfile.dev` to `golang:1.26.12-trixie`. This fixes the `net/http` vulnerabilities GO-2026-7049, GO-2026-7051 and GO-2026-7052 found by govulncheck.
